@@ -37,7 +37,10 @@
     "中国网": "China.org.cn",
     "中国新闻网上海频道": "China News Service Shanghai-Kanal",
     "上海资讯周报": "Shanghai Informationswochenblatt",
-    "浦东发布": "Pudong Veröffentlichung"
+    "浦东发布": "Pudong Veröffentlichung",
+    "澎湃新闻": "澎湃新闻",
+    "新民晚报": "新民晚报",
+    "经济观察网": "经济观察网"
   },
   "labels": {
     "place": "Ort",
@@ -214,6 +217,41 @@
       "place": "Pudong New Area · Zhangjiang",
       "amount": "F&E-Zentrum",
       "summary": "Das Zentrum ist ein von BeiGene eigenständig aufgebautes F&E-Zentrum, das mit umliegenden Forschungseinrichtungen, Industrie-partnern entlang der Wertschöpfungskette und professionellen Dienstleistern zusammenarbeitet, um ein vollständiges Ökosystem von der Grundlagenforschung bis zur Industrialisierung zu fördern."
+    },
+    "2026-12-08-rd34647711": {
+      "type": "Vertragsunterzeichnung",
+      "title": "Lingang unterzeichnet 12 Projekte aus Kultur, Handel, Tourismus und Sport",
+      "place": "Gebiet Lingang",
+      "amount": "",
+      "summary": "2026 fand der Themensalon „Shanglv Linjuli“ im Gebiet Lingang statt, bei dem 12 Schlüsselprojekte aus den vier großen Bereichen Kultur, Handel, Tourismus und Sport gebündelt unterzeichnet wurden. Sie umfassen kommerziellen Konsum, Breitensport, Hotellerie und Kulturtourismus, Bildungstourismus, Film- und Kreativwirtschaft sowie Veranstaltungsformate und bringen Erstgeschäfte, Erstaufführungen und Erstvorstellungen. Haimu Film und Meiyin Studio arbeiten gemeinsam an der IP-Reihe „Fengshen zu Neujahr“, deren gesamte Animationsproduktion in Lingang angesiedelt wird."
+    },
+    "2026-12-05-910396html": {
+      "type": "Betriebsstart",
+      "title": "Robosen eröffnet weltweit ersten Markenerlebnisladen im Jing'an Joy City",
+      "place": "Bezirk Jing'an · Joy City",
+      "amount": "",
+      "summary": "Am 5. Dezember startete Robosen den Testbetrieb seines weltweit ersten Markenerlebnisladens im B1-Geschoss des Südgebäudes des Jing'an Joy City; die offizielle Eröffnung erfolgte am 12. Dezember. Der Laden umfasst vier Funktionsbereiche – Ausstellung der gesamten Produktpalette, interaktiver Erlebnisbereich, Robotik-Kursraum und Maker-DIY-Bereich – und bietet sieben immersive Erlebnisse. Die Betreibergesellschaft des Ladens wird als Ostchina-Hauptsitz von Robosen im internationalen Wissenschafts- und Innovationsviertel Shibei angesiedelt und bildet damit eine zweiseitige Struktur aus „Handel im Süden, Forschung im Norden“."
+    },
+    "2026-12-01-32002shtml": {
+      "type": "Baubeginn",
+      "title": "Baubeginn der globalen Micro-LED-Zentrale von Yanshan in Pudong",
+      "place": "Stadtbezirk Pudong · Zhangjiang",
+      "amount": "Fläche von rund 43,37 Mu",
+      "summary": "Am 1. Dezember begann im Shanghaier Stadtbezirk Pudong das Projekt für die globale Zentrale und Produktionsbasis von Yanshan Future Display. Geplant ist eine Fertigungslinie für Silizium-MicroLED-Displaymodule, die Modulfertigung, Verpackung und Tests umfasst. Die erste Phase sieht rund 43,37 Mu Fläche und eine Gesamtbaufläche von 52.870,01 Quadratmetern vor; der Bau erfolgt in mehreren Phasen. Nach vollständiger Fertigstellung wird eine Jahreskapazität von über 200 Millionen Stück und nach Erreichen der Vollproduktion ein Jahresproduktionswert von über 10 Milliarden Yuan erwartet."
+    },
+    "2026-12-01-rd34602156": {
+      "type": "Ansiedlung",
+      "title": "Oriental Securities schließt Übernahme von 100% der Shanghai Securities ab",
+      "place": "Gesamtstadt · Shanghai",
+      "amount": "251,20 Milliarden Yuan",
+      "summary": "Oriental Securities hat die Übernahme von 100% der Shanghai Securities für 251,20 Milliarden Yuan abgeschlossen, davon 235,50 Milliarden Yuan in Aktien und 15,70 Milliarden Yuan in bar, mit Ausgabe von 2,289 Milliarden neuen A-Aktien. Nach der Transaktion steigt das Grundkapital auf 10,785 Milliarden Aktien, die Bilanzsumme dürfte 650 Milliarden Yuan übersteigen, das Filialnetz wird auf rund 250 erweitert und die Wertpapierniederlassungen in Shanghai erreichen 77."
+    },
+    "2026-12-04-13627shtml": {
+      "type": "Ankündigung",
+      "title": "Shiseido verlegt Shanghaier F&E-Zentrum an neuen Standort und nimmt 2027 Betrieb auf",
+      "place": "Bezirk Pudong · Pilot-Freihandelszone China (Shanghai)",
+      "amount": "",
+      "summary": "Shiseido hat angekündigt, die Produktion im Shanghaier Werk Ende Dezember 2026 einzustellen und die Fertigung an globale Werke sowie an lokale Auftragsfertiger zu verlagern; das chinesische F&E-Zentrum im selben Park wird den Betrieb nicht einstellen, sondern in Shanghai einen neuen Standort suchen und voraussichtlich in der zweiten Jahreshälfte 2027 den Betrieb aufnehmen, um lokale Talente zu gewinnen, die externe Zusammenarbeit auszuweiten und die Grundlagen- und Anwendungsforschung zu stärken."
     }
   }
 }

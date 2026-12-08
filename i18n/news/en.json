@@ -37,7 +37,10 @@
     "中国网": "China.org.cn",
     "中国新闻网上海频道": "China News Service Shanghai Channel",
     "上海资讯周报": "Shanghai Information Weekly",
-    "浦东发布": "Pudong Release"
+    "浦东发布": "Pudong Release",
+    "澎湃新闻": "澎湃新闻",
+    "新民晚报": "新民晚报",
+    "经济观察网": "经济观察网"
   },
   "items": {
     "2026-12-01-yanshan": {
@@ -207,6 +210,41 @@
       "place": "Pudong New Area · Zhangjiang",
       "amount": "R&D center",
       "summary": "The center is a self-built R&D hub by BeiGene that will collaborate with nearby research institutions, industry partners across the value chain, and professional service providers to advance a full-chain ecosystem from basic research to industrialization."
+    },
+    "2026-12-08-rd34647711": {
+      "type": "Signing",
+      "title": "Lingang signs 12 culture, commerce, tourism and sports projects",
+      "place": "Lingang",
+      "amount": "",
+      "summary": "The 2026 Lingang \"Shanglv Linjuli\" themed salon was held, where 12 key projects across the four major sectors of culture, commerce, tourism and sports were signed, covering commercial consumption, public fitness, hotel and cultural tourism, educational tourism, film and cultural creativity, and performance events, and will introduce first stores, first shows and first performances. Haimu Film and Meiyin Studio are collaborating on the \"Watch Fengshen at New Year\" IP series, with all animation production located in Lingang."
+    },
+    "2026-12-05-910396html": {
+      "type": "Operations",
+      "title": "Robosen opens world's first brand experience store at Jing'an Joy City",
+      "place": "Jing'an District · Joy City",
+      "amount": "",
+      "summary": "On December 5, Robosen began a trial run of its world's first brand experience store on floor B1 of the South Building of Jing'an Joy City, with the official opening on December 12. The store features four functional zones—a full product display area, an interactive experience area, a robotics classroom and a maker DIY area—and offers seven immersive experiences. The store's operating company is established as Robosen's East China business headquarters in the Shibei International Science and Innovation District, forming a two-way layout of \"commerce in the south, R&D in the north.\""
+    },
+    "2026-12-01-32002shtml": {
+      "type": "Construction start",
+      "title": "Yanshan Micro-LED global HQ base breaks ground in Pudong",
+      "place": "Pudong New Area · Zhangjiang",
+      "amount": "About 43.37 mu of land",
+      "summary": "On December 1, Yanshan Future Display broke ground on its global headquarters and production base project in Pudong New Area, Shanghai. The project will build a silicon-based MicroLED display module line covering module manufacturing, packaging and testing. Phase one plans about 43.37 mu of land with total floor area of 52,870.01 square meters, developed in multiple phases; annual capacity is expected to exceed 200 million units and annual output value to surpass 10 billion yuan once fully operational."
+    },
+    "2026-12-01-rd34602156": {
+      "type": "Landing",
+      "title": "Oriental Securities completes acquisition of 100% of Shanghai Securities",
+      "place": "Citywide · Shanghai",
+      "amount": "RMB 25.120 billion",
+      "summary": "Oriental Securities has completed the acquisition of 100% of Shanghai Securities for RMB 25.120 billion, comprising RMB 23.550 billion in shares and RMB 1.570 billion in cash, with 2.289 billion new A-shares issued. Post-transaction, total share capital rises to 10.785 billion shares, total assets are expected to exceed RMB 650 billion, the branch network expands to about 250, and securities offices in Shanghai reach 77."
+    },
+    "2026-12-04-13627shtml": {
+      "type": "Upcoming",
+      "title": "Shiseido to Relocate Shanghai R&D Center to New Site in 2027",
+      "place": "Pudong New Area · China (Shanghai) Pilot Free Trade Zone",
+      "amount": "",
+      "summary": "Shiseido announced that its Shanghai plant will cease production at the end of December 2026, with manufacturing transferred to global factories and local contract manufacturers; the China R&D center in the same park will not stop operating and will seek a new site in Shanghai, expected to open in the second half of 2027 to attract local talent, expand external collaboration and strengthen basic and applied research."
     }
   }
 }

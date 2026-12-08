@@ -623,10 +623,7 @@ td .tag {
   position: relative;
 }
 .news-card:hover { border-color: var(--gold); box-shadow: var(--shadow); transform: translateY(-1px); }
-.news-card.is-fresh::after {
-  content: ""; position: absolute; top: 14px; right: 14px;
-  width: 6px; height: 6px; border-radius: 50%; background: var(--red);
-}
+.news-card.is-fresh { border-left-color: var(--gold); }
 .news-head { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; margin-bottom: 9px; }
 .ntag {
   font-size: 11px; letter-spacing: .06em; padding: 2px 8px; border-radius: 2px;
@@ -638,6 +635,7 @@ td .tag {
 .ntag--policy { background: rgba(165, 36, 44, .08); border-color: rgba(165, 36, 44, .26); color: #8c1f26; }
 .ntag--forecast { background: #fff; border-style: dashed; border-color: var(--line-2); color: var(--ink-3); }
 .ntag--foreign { background: #fff; border-color: var(--navy-3); color: var(--navy-3); }
+.ntag--new { background: #fff; border-color: var(--gold); color: #7a5f2c; font-weight: 600; }
 .nind { font-size: 11px; color: var(--ink-3); letter-spacing: .06em; }
 .nind::before { content: "／"; margin-right: 6px; color: var(--line-2); }
 

@@ -181,6 +181,9 @@ fs.writeFileSync(path.join(DIST, '_headers'),
   Cache-Control: public, max-age=604800
   X-Content-Type-Options: nosniff
 
+/data/*
+  Cache-Control: public, max-age=0, must-revalidate
+
 /*.html
   Cache-Control: public, max-age=0, must-revalidate
 

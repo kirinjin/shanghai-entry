@@ -17,7 +17,8 @@
   var AREA = {
     pudong: '浦东新区', minhang: '闵行区', baoshan: '宝山区',
     lingang: '临港新片区', hongqiao: '虹桥国际中央商务区',
-    hongkou: '虹口区', citywide: '全市'
+    hongkou: '虹口区', songjiang: '松江区', jinshan: '金山区',
+    fengxian: '奉贤区', citywide: '全市'
   };
   var TYPE_CLASS = {
     '签约': 'sign', '认定': 'sign', '落地': 'sign',

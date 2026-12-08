@@ -56,6 +56,18 @@ const TYPE_MAP = {
   预告: { en: 'Upcoming', ja: '予告', ko: '예고', es: 'Anuncio', pt: 'Anúncio', de: 'Ankündigung', 'zh-hant': '預告' }
 };
 
+/* 枚举 code → 中文名。新增区域或产业时在此补一行，脚本会自动翻译到七种语言，
+   同时要同步 scripts/update-news.js 的白名单与 assets/news.js 的默认映射。 */
+const AREA_ZH = {
+  pudong: '浦东新区', minhang: '闵行区', baoshan: '宝山区',
+  lingang: '临港新片区', hongqiao: '虹桥国际中央商务区', hongkou: '虹口区',
+  songjiang: '松江区', jinshan: '金山区', fengxian: '奉贤区', citywide: '全市'
+};
+const IND_ZH = {
+  ic: '集成电路', bio: '生物医药', ai: '人工智能', energy: '新能源与绿色低碳',
+  mfg: '高端装备与智能制造', digital: '数字经济', service: '专业服务', mixed: '综合'
+};
+
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 function loadData() {
@@ -141,6 +153,20 @@ async function translateSources(names, langs) {
   return await chat([{ role: 'system', content: sys }, { role: 'user', content: user }], 1200);
 }
 
+/* 新增区域/产业枚举 → 各语言译名，返回 {语言: {中文名: 译名}} */
+async function translateEnums(areaCodes, indCodes, langs) {
+  const names = [...areaCodes.map((c) => AREA_ZH[c]), ...indCodes.map((c) => IND_ZH[c])].filter(Boolean);
+  if (!names.length) return {};
+  const sys = `把给定的上海区域名与产业分类名翻译成指定语言。
+区域名用当地通行音译，保留行政层级含义（如 District / Bezirk / 구）；产业名用行业通用术语。
+返回 JSON：{语言代码: {中文名: 译名}}。不得出现汉字（繁體中文与日本語除外）。`;
+  const user = `名单：${names.join('、')}
+
+语言：
+${Object.keys(langs).map((k) => `- ${k}: ${langs[k]}`).join('\n')}`;
+  return await chat([{ role: 'system', content: sys }, { role: 'user', content: user }], 1500);
+}
+
 async function main() {
   const args = process.argv.slice(2);
   const dry = args.includes('--dry');
@@ -166,12 +192,49 @@ async function main() {
   }
 
   const todo = items.filter((it) => Object.keys(LANGS).some((l) => force || !files[l].items[it.id]));
-  if (!todo.length) {
-    console.log('所有条目均已翻译，无需处理。');
-    return;
-  }
+
   if (dry) {
     todo.forEach((it) => console.log('  · ' + it.date + ' ' + it.title.slice(0, 40)));
+    return;
+  }
+
+  /* 0. 新区域/产业枚举：有的语言缺译名时一次性补齐 */
+  const langKeys = Object.keys(LANGS);
+  const areaCodes = [...new Set(items.map((i) => i.area).filter(Boolean))]
+    .filter((c) => langKeys.some((l) => !(files[l].area || {})[c]));
+  const indCodes = [...new Set(items.map((i) => i.ind).filter(Boolean))]
+    .filter((c) => langKeys.some((l) => !(files[l].ind || {})[c]));
+  const unknownEnum = [...areaCodes.filter((c) => !AREA_ZH[c]), ...indCodes.filter((c) => !IND_ZH[c])];
+  if (unknownEnum.length) {
+    console.log('⚠ 这些枚举未在 AREA_ZH / IND_ZH 登记，已跳过：' + unknownEnum.join(', '));
+  }
+
+  let enumDirty = false;
+  const usableAreas = areaCodes.filter((c) => AREA_ZH[c]);
+  const usableInds = indCodes.filter((c) => IND_ZH[c]);
+  if (usableAreas.length || usableInds.length) {
+    try {
+      const tr = await translateEnums(usableAreas, usableInds, LANGS);
+      for (const l of langKeys) {
+        files[l].area = files[l].area || {};
+        files[l].ind = files[l].ind || {};
+        usableAreas.forEach((c) => { files[l].area[c] = tr[l]?.[AREA_ZH[c]] || AREA_ZH[c]; });
+        usableInds.forEach((c) => { files[l].ind[c] = tr[l]?.[IND_ZH[c]] || IND_ZH[c]; });
+      }
+      enumDirty = true;
+      console.log('补全新枚举：' + [...usableAreas, ...usableInds].join(', '));
+    } catch (e) {
+      console.log('枚举翻译失败（保留中文占位）：' + e.message);
+    }
+  }
+
+  if (!todo.length) {
+    if (enumDirty) {
+      for (const l of langKeys) saveLangFile(l, files[l]);
+      console.log('本次仅补全枚举，已保存。');
+    } else {
+      console.log('所有条目均已翻译，无需处理。');
+    }
     return;
   }
 

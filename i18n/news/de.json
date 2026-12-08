@@ -16,7 +16,10 @@
     "lingang": "Sonderzone Lingang",
     "hongqiao": "Geschäftsviertel Hongqiao",
     "hongkou": "Bezirk Hongkou",
-    "citywide": "Stadtweit"
+    "citywide": "Stadtweit",
+    "songjiang": "Bezirk Songjiang",
+    "jinshan": "Bezirk Jinshan",
+    "fengxian": "Bezirk Fengxian"
   },
   "sources": {
     "新浪财经": "Sina Finance",
@@ -31,7 +34,10 @@
     "上海市人民政府": "Stadtregierung Shanghai",
     "央广网": "China National Radio",
     "人民网上海": "Renmin Ribao Shanghai",
-    "中国网": "China.org.cn"
+    "中国网": "China.org.cn",
+    "中国新闻网上海频道": "China News Service Shanghai-Kanal",
+    "上海资讯周报": "Shanghai Informationswochenblatt",
+    "浦东发布": "Pudong Veröffentlichung"
   },
   "labels": {
     "place": "Ort",
@@ -166,6 +172,48 @@
       "place": "Shanghai",
       "amount": "1,2 Milliarden Yuan",
       "summary": "Es ist die größte Einzelinvestition von ZEISS in Infrastruktur in China. Der Greater-China-Chef von ZEISS erklärte, China sei inzwischen der größte Markt des Unternehmens weltweit; die hochqualifizierten Fachkräfte in Shanghai stützten die weitere Expansion in den Bereichen Gesundheit, künstliche Intelligenz und fortschrittliche Fertigung."
+    },
+    "2026-12-04-lingang-commercial": {
+      "type": "Vertragsunterzeichnung",
+      "title": "Konzentrierte Unterzeichnung von Kultur-, Handels-, Tourismus- und Sportprojekten in Lin-gang",
+      "place": "Neue Zone Lin-gang · Dishui-See",
+      "amount": "Konzentrierte Unterzeichnung der vier Bereiche",
+      "summary": "Am 4. Dezember fand am Ufer des Dishui-Sees der Themensalon „Shanglv Lin Juli“ statt, bei dem Projekte aus den vier Bereichen Handel, Sport, Tourismus und Kultur vor Ort unterzeichnet wurden, darunter Handelskomplexe, Breitensport, Hotel- und Kulturtourismus, Film- und Kreativwirtschaft sowie Veranstaltungen. Der Science-Fiction-Freizeitpark „Nantianmen-Plan“ Shanghai 288 Basis soll im August 2027 den Betrieb aufnehmen."
+    },
+    "2026-12-03-yanmu": {
+      "type": "Baubeginn",
+      "title": "Atomares Optikprojekt von Yanmu Guangdian in Songjiang gestartet, Gesamtinvestition rund 1,162 Milliarden Yuan",
+      "place": "Bezirk Songjiang · Wirtschafts- und Technologieentwicklungsgebiet Songjiang",
+      "amount": "Gesamtinvestition 1,162 Milliarden Yuan",
+      "summary": "Das Projekt wurde im Wirtschafts- und Technologieentwicklungsgebiet Songjiang feierlich begonnen und wird hochstandardisierte Reinräume der Klassen 100 und 1000 errichten. Der Schwerpunkt liegt auf Produkten wie optischen Planspiegeln mit großem Durchmesser, Kollimatoren und asphärischen Reflektoren. Nach Fertigstellung wird eine Jahresproduktion von 3.084 Einheiten hochpräziser optischer Produkte erwartet; nach Erreichen der Vollkapazität wird ein Jahresproduktionswert von rund 830 Millionen Yuan prognostiziert."
+    },
+    "2026-12-02-igus": {
+      "type": "Ansiedlung",
+      "title": "Neues Werk der igus Asien-Pazifik-Zentrale in Fengxian eröffnet",
+      "place": "Bezirk Fengxian · Shanghai Integrated Industrial Development Zone",
+      "amount": "Asien-Pazifik-Zentrale",
+      "summary": "Das neue Werk der igus Asien-Pazifik-Zentrale hat den Umzug in den Shanghai Integrated Industrial Development Zone abgeschlossen und die operativen Funktionen der regionalen Zentrale offiziell in Fengxian angesiedelt. Das Werk folgt dem Modell „Industrie im Hochhaus“ und vereint intelligente Produktion, Forschungs- und Büroflächen, Ausstellung sowie Serviceeinrichtungen."
+    },
+    "2026-12-02-jlg": {
+      "type": "Betriebsstart",
+      "title": "JLG Asien-Bonded-Reparaturzentrum nimmt Betrieb in der Sonderzollzone Yangshan auf",
+      "place": "Neue Lingang-Zone · Sonderzollzone Yangshan",
+      "amount": "Inbetriebnahme 3 Monate nach Vertragsunterzeichnung",
+      "summary": "Das Zentrum, das von JLG und Shanghai Carloha Haishang Technology gemeinsam errichtet wurde, hat den Bonded-Reparaturbetrieb für die ersten Scheren- und elektrischen Teleskoparbeitsbühnen aufgenommen. Das Projekt wurde im August unterzeichnet und weniger als drei Monate später in Betrieb genommen; beide Parteien werden ihre jeweiligen Ressourcen nutzen, um ein Ökosystem für den Handel mit Gebrauchtgeräten aufzubauen."
+    },
+    "2026-12-02-pulcra": {
+      "type": "Produktionsstart",
+      "title": "Kekai Chemical eröffnet neues Werk in Jinshan im Industrie park Carbon Valley Green Bay",
+      "place": "Bezirk Jinshan · Industrie park Carbon Valley Green Bay",
+      "amount": "Fläche 40 Mu · Investition 250 Millionen Yuan",
+      "summary": "Das Projekt umfasst eine Fläche von 40 Mu und eine Gesamtinvestition von 250 Millionen Yuan. Es nutzt intelligente und umweltfreundliche Fertigungsverfahren, produziert jährlich 60.000 Tonnen Additive und soll nach Erreichen der vollen Kapazität einen Jahresproduktionswert von 780 Millionen Yuan erzielen. Es ist als zentraler Fertigungshub und technologisches Innovationszentrum der Kekai-Lieferkette im asiatisch-pazifischen Raum positioniert."
+    },
+    "2026-12-02-beigene": {
+      "type": "Inbetriebnahme",
+      "title": "BeiGene eröffnet Innovationszentrum in Shanghai, Zhangjiang",
+      "place": "Pudong New Area · Zhangjiang",
+      "amount": "F&E-Zentrum",
+      "summary": "Das Zentrum ist ein von BeiGene eigenständig aufgebautes F&E-Zentrum, das mit umliegenden Forschungseinrichtungen, Industrie-partnern entlang der Wertschöpfungskette und professionellen Dienstleistern zusammenarbeitet, um ein vollständiges Ökosystem von der Grundlagenforschung bis zur Industrialisierung zu fördern."
     }
   }
 }

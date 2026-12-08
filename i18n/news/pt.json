@@ -16,7 +16,10 @@
     "lingang": "Nova Área de Lingang",
     "hongqiao": "Distrito Empresarial de Hongqiao",
     "hongkou": "Distrito de Hongkou",
-    "citywide": "Toda a cidade"
+    "citywide": "Toda a cidade",
+    "songjiang": "Distrito de Songjiang",
+    "jinshan": "Distrito de Jinshan",
+    "fengxian": "Distrito de Fengxian"
   },
   "sources": {
     "新浪财经": "Sina Finance",
@@ -31,7 +34,10 @@
     "上海市人民政府": "Governo Municipal de Xangai",
     "央广网": "CNR",
     "人民网上海": "People's Daily Online Xangai",
-    "中国网": "China.org.cn"
+    "中国网": "China.org.cn",
+    "中国新闻网上海频道": "Canal de Xangai do China News Service",
+    "上海资讯周报": "Semanário de Informação de Xangai",
+    "浦东发布": "Publicação de Pudong"
   },
   "labels": {
     "place": "Local",
@@ -166,6 +172,48 @@
       "place": "Xangai",
       "amount": "1,2 bilhão de yuans",
       "summary": "É o maior investimento individual da Zeiss em infraestrutura na China. O presidente da Zeiss para a Grande China afirmou que a China já é o maior mercado global da empresa e que os profissionais qualificados de Xangai sustentam a expansão contínua em saúde, inteligência artificial e manufatura avançada."
+    },
+    "2026-12-04-lingang-commercial": {
+      "type": "Assinatura",
+      "title": "Assinatura concentrada de projetos culturais, comerciais, turísticos e esportivos em Lin-gang",
+      "place": "Nova Área de Lin-gang · Lago Dishui",
+      "amount": "Assinatura concentrada dos quatro setores",
+      "summary": "Em 4 de dezembro, o salão temático «Shanglv Lin Juli» foi realizado às margens do Lago Dishui, com a assinatura de projetos dos quatro setores: comercial, esportivo, turístico e cultural, abrangendo complexos comerciais, fitness para todos, hotéis e turismo cultural, produção audiovisual e eventos artísticos. O parque temático de ficção científica «Plano Nantianmen» Base 288 de Xangai tem previsão de início de operação em agosto de 2027."
+    },
+    "2026-12-03-yanmu": {
+      "type": "Início das obras",
+      "title": "Projeto óptico atômico da Yanmu Guangdian inicia obras em Songjiang com investimento total de cerca de 1,162 bilhão de yuans",
+      "place": "Distrito de Songjiang · Zona de Desenvolvimento Econômico e Tecnológico de Songjiang",
+      "amount": "Investimento total 1,162 bilhão de yuans",
+      "summary": "O projeto lançou a pedra fundamental na Zona de Desenvolvimento Econômico e Tecnológico de Songjiang e construirá salas limpas de alto padrão classe 100 e classe 1000, com foco em produtos como espelhos planos ópticos de grande diâmetro, colimadores e espelhos refletores asféricos. Após a conclusão, estima-se uma produção anual de 3.084 unidades de produtos ópticos de ultra-alta precisão, com valor de produção anual de aproximadamente 830 milhões de yuans ao atingir a plena capacidade."
+    },
+    "2026-12-02-igus": {
+      "type": "Instalação",
+      "title": "Nova fábrica da sede Ásia-Pacífico da igus em Fengxian",
+      "place": "Distrito de Fengxian · Parque Industrial Integrado de Xangai",
+      "amount": "Sede Ásia-Pacífico",
+      "summary": "A nova fábrica da sede Ásia-Pacífico da igus concluiu a mudança para o Parque Industrial Integrado de Xangai, estabelecendo oficialmente as funções operacionais de sua sede regional em Fengxian. A planta adota o modelo de «indústria verticalizada» e integra produção inteligente, escritórios de P&D, exposição e serviços de apoio."
+    },
+    "2026-12-02-jlg": {
+      "type": "Operação",
+      "title": "Centro de reparo em regime de entreposto aduaneiro da JLG Ásia entra em operação na Zona Especial de Supervisão Aduaneira de Yangshan",
+      "place": "Nova Área de Lingang · Zona Especial de Supervisão Aduaneira de Yangshan",
+      "amount": "Em operação 3 meses após a assinatura",
+      "summary": "O centro, construído em conjunto pela JLG e pela Shanghai Carloha Haishang Technology, iniciou as operações de reparo em regime de entreposto aduaneiro das primeiras plataformas elevatórias de tesoura e de braço elétrico. O projeto foi assinado em agosto e entrou em operação em menos de três meses; ambas as partes utilizarão seus respectivos recursos para criar um ecossistema de circulação de equipamentos usados."
+    },
+    "2026-12-02-pulcra": {
+      "type": "Início da produção",
+      "title": "Nova fábrica da Kekai Chemical em Jinshan entra em operação no parque industrial Carbon Valley Green Bay",
+      "place": "Distrito de Jinshan · Parque industrial Carbon Valley Green Bay",
+      "amount": "Área de 40 mu · Investimento de 250 milhões de yuans",
+      "summary": "O projeto ocupa 40 mu e tem investimento total de 250 milhões de yuans, utiliza processos de fabricação inteligentes e verdes, produz 60.000 toneladas anuais de aditivos e espera-se gerar um valor de produção anual de 780 milhões de yuans após atingir a capacidade total. Está posicionado como o centro de fabricação central e polo de inovação tecnológica da cadeia de suprimentos da Kekai na Ásia-Pacífico."
+    },
+    "2026-12-02-beigene": {
+      "type": "Entrada em operação",
+      "title": "BeiGene inaugura centro de inovação em Xangai, em Zhangjiang",
+      "place": "Distrito de Pudong · Zhangjiang",
+      "amount": "Centro de P&D",
+      "summary": "O centro é um centro de P&D criado pela BeiGene que atuará em conjunto com instituições de pesquisa próximas, parceiros industriais da cadeia de valor e prestadores de serviços profissionais para promover um ecossistema completo, desde a pesquisa básica até a industrialização."
     }
   }
 }

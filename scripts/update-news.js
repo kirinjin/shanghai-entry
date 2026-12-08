@@ -41,7 +41,7 @@ const DATA_FILE = path.join(ROOT, 'data', 'news.js');
 
 const TYPES = ['签约', '拿地', '开工', '投产', '启用', '开园', '运营', '落地', '认定', '政策', '数据', '启动', '揭牌', '预告'];
 const INDS = ['ic', 'bio', 'ai', 'energy', 'mfg', 'digital', 'service', 'mixed'];
-const AREAS = ['pudong', 'minhang', 'baoshan', 'lingang', 'hongqiao', 'hongkou', 'citywide'];
+const AREAS = ['pudong', 'minhang', 'baoshan', 'lingang', 'hongqiao', 'hongkou', 'songjiang', 'jinshan', 'fengxian', 'citywide'];
 const REQUIRED = ['date', 'type', 'ind', 'area', 'title', 'summary'];
 
 function read() {

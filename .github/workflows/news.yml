@@ -1,0 +1,74 @@
+name: 投资动态自动更新
+
+on:
+  schedule:
+    # 每天 01:00 UTC = 北京时间 09:00
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: '本次最多新增条数'
+        required: false
+        default: '6'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: news-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 安装 Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: 安装依赖
+        run: npm ci
+
+      - name: 采集并结构化
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
+          DEEPSEEK_MODEL: ${{ vars.DEEPSEEK_MODEL || 'deepseek-chat' }}
+        run: node scripts/collect-news.js --limit ${{ github.event.inputs.limit || '6' }}
+
+      - name: 翻译为七种语言
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          DEEPSEEK_MODEL: ${{ vars.DEEPSEEK_MODEL || 'deepseek-chat' }}
+        run: node scripts/translate-news.js
+
+      - name: 重建全站
+        run: |
+          node scripts/i18n.js build
+          node scripts/build-dist.js
+          node scripts/seo.js
+
+      - name: 部署到 Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx wrangler pages deploy dist --project-name shanghai-entry --branch main
+
+      - name: 回写数据到仓库
+        run: |
+          git config user.name "shanghaientry-bot"
+          git config user.email "bot@shanghaientry.com"
+          git add data/news.js i18n/news
+          if git diff --staged --quiet; then
+            echo "没有新条目，跳过提交"
+          else
+            git commit -m "chore(news): 自动更新投资动态 $(TZ=Asia/Shanghai date +%F)"
+            git push
+          fi

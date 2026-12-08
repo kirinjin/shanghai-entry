@@ -1,0 +1,171 @@
+{
+  "ind": {
+    "ic": "Integrierte Schaltkreise",
+    "bio": "Biomedizin",
+    "ai": "Künstliche Intelligenz",
+    "energy": "Neue Energien und CO₂-arme Technologien",
+    "mfg": "Hochwertige Ausrüstung und intelligente Fertigung",
+    "digital": "Digitalwirtschaft",
+    "service": "Fachdienstleistungen",
+    "mixed": "Übergreifend"
+  },
+  "area": {
+    "pudong": "Neuer Stadtbezirk Pudong",
+    "minhang": "Bezirk Minhang",
+    "baoshan": "Bezirk Baoshan",
+    "lingang": "Sonderzone Lingang",
+    "hongqiao": "Geschäftsviertel Hongqiao",
+    "hongkou": "Bezirk Hongkou",
+    "citywide": "Stadtweit"
+  },
+  "sources": {
+    "新浪财经": "Sina Finance",
+    "腾讯新闻": "Tencent News",
+    "媒体报道": "Medienberichte",
+    "投资上海 InvestSH": "Invest Shanghai InvestSH",
+    "商务部": "Handelsministerium",
+    "中国经济网": "China Economic Net",
+    "浦东产业动态简报": "Pudong Industrie-Briefing",
+    "上海市政府新闻办": "Pressestelle der Stadtregierung Shanghai",
+    "上观新闻": "Shangguan News",
+    "上海市人民政府": "Stadtregierung Shanghai",
+    "央广网": "China National Radio",
+    "人民网上海": "Renmin Ribao Shanghai",
+    "中国网": "China.org.cn"
+  },
+  "labels": {
+    "place": "Ort",
+    "scale": "Umfang",
+    "source": "Quelle",
+    "n": " Einträge"
+  },
+  "issue": "Nr. $1",
+  "items": {
+    "2026-12-01-yanshan": {
+      "type": "Baubeginn",
+      "title": "Yanshan Technology beginnt in Pudong mit dem Bau des globalen Hauptsitzes und Produktionsstandorts für Micro-LED",
+      "place": "Neuer Stadtbezirk Pudong · Zhangjiang",
+      "amount": "Grundstück 43,37 Mu",
+      "summary": "In der ersten Phase sind rund 43,37 Mu Grundfläche und 52.870 m² Gesamtfläche vorgesehen; gebaut wird eine Fertigungslinie für siliziumbasierte MicroLED-Displaymodule, die Modulfertigung, Packaging und Test abdeckt. Nach vollständiger Fertigstellung soll die Jahreskapazität 200 Millionen Stück überschreiten, der Jahresproduktionswert bei Vollauslastung 10 Milliarden Yuan übersteigen."
+    },
+    "2026-12-01-xiongbo": {
+      "type": "Baubeginn",
+      "title": "Xiongbo beginnt im High-Tech-Park Baoshan mit dem Bau des F&E- und Produktionshauptsitzes für augenmedizinische Geräte",
+      "place": "Bezirk Baoshan · High-Tech-Park Baoshan",
+      "amount": "210 Millionen Yuan",
+      "summary": "Das Projekt liegt in der Yejilu-Straße 800; bei einer Gesamtinvestition von 210 Millionen Yuan wird das bestehende Werksgelände umgebaut und erweitert: eine Halle bleibt erhalten, eine wird umgebaut, zwei Hallen sowie das Pförtnerhaus werden abgerissen und neu errichtet. Damit wird die gesamte Kette »Forschung – Produktion – Test« durchgängig verbunden und die Kapazität für optometrische Geräte und augenärztliche Diagnostikgeräte erweitert."
+    },
+    "2026-11-25-sugon": {
+      "type": "Grundstückskauf",
+      "title": "Sugon erwirbt 113 Mu Industriefläche in Zhangjiang für seine KI-Industrialisierungsbasis",
+      "place": "Neuer Stadtbezirk Pudong · Zhangjiang",
+      "amount": "113 Mu",
+      "summary": "Die geplante Gesamtfläche beträgt rund 350.600 m², davon rund 213.600 m² oberirdisch; Schwerpunkt ist die industrielle Fertigung, ergänzt um Forschung und wohnungsnahe Dienstleistungen. Das Projekt erweitert die Wertschöpfungskette für Rechenleistung von Forschung und Systemintegration bis zur Industrialisierung kompletter Systeme; Zulassung, Planung, Flächenerwerb und Vergabe wurden parallel bearbeitet."
+    },
+    "2026-11-25-shipping": {
+      "type": "Start",
+      "title": "Projekte des hochrangigen Schifffahrtsfunktionsclusters in Lingang gemeinsam gestartet",
+      "place": "Sonderzone Lingang",
+      "amount": "Funktionscluster",
+      "summary": "Internationale Crewbetreuung, Schifffahrtsausbildung, Hafenaufsicht und -sicherung, Betankung mit grünen Kraftstoffen sowie Logistik für den Autotransport zu Wasser werden in einem Gebiet koordiniert vorangetrieben. So entsteht ein integrierter Funktionscluster für Schifffahrtsdienstleistungen, der Lücken bei hochwertigen Schifffahrtsdiensten schließt."
+    },
+    "2026-11-20-prism": {
+      "type": "Parkeröffnung",
+      "title": "»Innovationsprisma« in Lingang eröffnet – rund 200.000 m² Nutzfläche",
+      "place": "Sonderzone Lingang",
+      "amount": "rund 200.000 m²",
+      "summary": "Die Flächen umfassen Forschung, Pilotmaßstab, Fertigung und Büroinfrastruktur und richten sich vor allem an Unternehmen der intelligenten Fertigung, der integrierten Schaltkreise und der neuen Energien. Für Zukunftsbranchen entsteht ein durchgängiger Raum von der technischen Validierung bis zur Serienproduktion."
+    },
+    "2026-11-20-lingang-plan": {
+      "type": "Politik",
+      "title": "Aktionsplan der Sonderzone Lingang zur Clusterentwicklung von Zukunftsbranchen im 15. Fünfjahresplan veröffentlicht",
+      "place": "Sonderzone Lingang",
+      "amount": "2030: 650 Milliarden Yuan",
+      "summary": "Bis 2030 soll der Bruttoproduktionswert der Industrie über der Größenklasse 650 Milliarden Yuan erreichen, das Volumen der IC-Industrie 120 Milliarden Yuan überschreiten und die Zahl der Fertigungscluster in Höhe von 100 Milliarden Yuan von einem auf drei steigen. Für integrierte Schaltkreise ist eine arbeitsteilige Raumordnung vorgesehen: Logik und Speicher sowie hochwertiges Packaging und Test im Nordbereich des »Oriental Chip Harbor«, spezielle Verfahren sowie Ausrüstung und Materialien im Südbereich, die Designindustrie rund um den See."
+    },
+    "2026-11-18-hq": {
+      "type": "Zertifizierung",
+      "title": "43. Runde der Zertifizierung von Regionalhauptsitzen und F&E-Zentren multinationaler Konzerne: 30 Hauptsitze, 15 F&E-Zentren",
+      "place": "Stadtweit",
+      "amount": "45 Unternehmen",
+      "summary": "Sieben davon sind Hauptsitze oder F&E-Zentren von Unternehmen der Fortune Global 500; Konzerne wie Costa Coffee aus dem Vereinigten Königreich und Arla Foods aus Dänemark haben China-Zentralen errichtet. Die Anerkennung als Hauptsitz oder F&E-Zentrum ist der zentrale Qualifikationsweg, über den ausländische Investoren in Shanghai Erleichterungen bei Fachkräften, Zollabfertigung und Kapital erhalten."
+    },
+    "2026-11-07-3m": {
+      "type": "Ankündigung",
+      "title": "3M errichtet im ersten Quartal 2027 ein Anwendungslabor für Rechenzentren in Shanghai",
+      "place": "Shanghai",
+      "amount": "Q1 2027",
+      "summary": "Der Chinachef von 3M, Ding Hongyu, stellte den Plan während der neunten CIIE vor. Passend dazu zeigt eine Umfrage von KPMG, dass 64 % der befragten multinationalen Unternehmen die Lokalisierung von Lieferketten und Logistik und 47 % die Lokalisierung von Forschung und Entwicklung vorantreiben."
+    },
+    "2026-11-bio-bgi": {
+      "type": "Eröffnung",
+      "title": "BeiGene eröffnet Shanghai-Innovationszentrum in Zhangjiang",
+      "place": "Neuer Stadtbezirk Pudong · Zhangjiang",
+      "amount": "F&E-Zentrum",
+      "summary": "Das global tätige Innovationsunternehmen für Onkologie BeiGene hat in Zhangjiang, Pudong, offiziell sein Shanghai-Innovationszentrum eröffnet. Damit vervollständigt es seine Forschungs- und klinische Verbundstruktur in Shanghai und ergänzt die bestehende Produktionsbasis durch eine klare Aufgabenteilung."
+    },
+    "2026-11-robot-lab": {
+      "type": "Enthüllung",
+      "title": "Labor Zhangjiang-Nan des Forschungsinstituts der Shanghai-Universität für spezielle humanoide Roboter enthüllt",
+      "place": "Neuer Stadtbezirk Pudong · Zhangjiang",
+      "amount": "gemeinsam getragene Plattform",
+      "summary": "Für den Bereich spezieller humanoider Roboter kommt in Zhangjiang eine weitere gemeinsam mit einer Hochschule getragene Plattform hinzu. Zuvor hatte Pudong bereits mehr als 100 Schlüsselunternehmen für embodied AI und über 800 Anbieter vertikaler Modelle versammelt."
+    },
+    "2026-10-boehringer": {
+      "type": "Eröffnung",
+      "title": "Boehringer Ingelheim eröffnet China-F&E-Zentrum in Zhangjiang",
+      "place": "Neuer Stadtbezirk Pudong · Zhangjiang",
+      "amount": "F&E-Zentrum",
+      "summary": "Der deutsche Pharmakonzern Boehringer Ingelheim hat in Zhangjiang sein China-Forschungszentrum eröffnet. Das Chinateam ist inzwischen an allen entscheidenden klinischen Studien des Unternehmens und an über 70 % der frühen klinischen Projekte beteiligt; China steht damit gleichrangig neben den USA und Europa."
+    },
+    "2026-09-24-danobat": {
+      "type": "Ansiedlung",
+      "title": "Danobat aus Spanien siedelt Asien-Pazifik-Hauptsitz sowie F&E- und Fertigungsbasis im Industriepark Xinzhuang an",
+      "place": "Bezirk Minhang · Industriepark Xinzhuang",
+      "amount": "100 Millionen Yuan",
+      "summary": "Bei einer Gesamtinvestition von 100 Millionen Yuan entstehen der Asien-Pazifik-Hauptsitz, eine F&E- und Fertigungsbasis sowie eine offene öffentliche Technologieplattform. Am 23. September wurde das Grundstück zugeschlagen, am 24. September die Baugenehmigung erteilt – »Grundstückskauf und Genehmigung in einem Zug«. Mit dem gegenüberliegenden Unternehmen Top Numerical Control ergibt sich eine technische Ergänzung."
+    },
+    "2026-09-15-elsewedy": {
+      "type": "Betrieb",
+      "title": "Elsewedy Electric aus Ägypten enthüllt China-Zentrale in Süd-Hongqiao und nimmt den Betrieb auf",
+      "place": "Bezirk Minhang · Süd-Hongqiao",
+      "amount": "Ansiedlung in 6 Monaten",
+      "summary": "Die erste China-Zentrale des ägyptischen Energieunternehmens Elsewedy Electric ist als chinesisches Beschaffungszentrum, als Plattform für Lieferkettenentwicklung und als Tor zum grenzüberschreitenden Handel positioniert. Vom ersten Kontakt bis zum regulären Betrieb vergingen nur sechs Monate – ausschlaggebend war die Knotenpunktlage mit zehn Minuten zum Flughafen und Bahnhof Hongqiao."
+    },
+    "2026-09-straumann": {
+      "type": "Produktionsstart",
+      "title": "Straumann aus der Schweiz nimmt Asien-Zentrum für Industrie-, Hochschul- und Forschungskooperation im Industriepark Xinzhuang voll in Betrieb",
+      "place": "Bezirk Minhang · Industriepark Xinzhuang",
+      "amount": "erste Basis im Ausland",
+      "summary": "Es ist die drittgrößte Produktionsbasis des Konzerns weltweit und die erste selbst errichtete im Ausland; die Auslieferung von Implantaten überschritt im Jahresverlauf eine Million Stück. Von Bau über Inbetriebnahme bis zur Validierung vergingen gut zwei Jahre – nach Unternehmensangaben die schnellste Ansiedlung eines hochwertigen Medizintechnikprojekts ausländischer Investoren."
+    },
+    "2026-07-minhang-energy": {
+      "type": "Daten",
+      "title": "39 neue Energieprojekte im ersten Halbjahr in Minhang gestartet oder angesiedelt – Gesamtinvestition nahezu 5 Milliarden Yuan",
+      "place": "Bezirk Minhang",
+      "amount": "39 Projekte / nahezu 5 Milliarden Yuan",
+      "summary": "Singularity Energy, Chinas Nummer eins bei Auslieferungen von Gewerbespeichern, hat sich in Minhang angesiedelt und baut dort eine integrierte Energiezentrale für das Yangtze-Delta; vom ersten Kontakt bis zur Ansiedlung vergingen nur 76 Tage. Das Volumen der Energieindustrie in Minhang überschritt 2025 die Marke von 170 Milliarden Yuan, 220 Unternehmen über der Größenklasse sind dort versammelt."
+    },
+    "2026-06-29-sjsemi": {
+      "type": "Baubeginn",
+      "title": "SJSemi beginnt mit dem Bau der 3D-Integrationschipfertigung (Phase I) in Lingang – Gesamtinvestition der ersten Phase 10 Milliarden Yuan",
+      "place": "Sonderzone Lingang",
+      "amount": "10 Milliarden Yuan",
+      "summary": "Ziel ist der Aufbau einer Serienfertigungskapazität für 3DIC; die Produkte richten sich an Hochleistungsrechnen, künstliche Intelligenz und Rechenzentren. Parallel wurde beim neuen Projekt in Jiangyin im Mai der Grundstein gelegt und im November die Hauptfertigungshalle fertiggestellt; beide Standorte treiben Kapazität und Technologie auf zwei Linien voran."
+    },
+    "2026-04-17-ivoclar": {
+      "type": "Vertragsunterzeichnung",
+      "title": "Ivoclar unterzeichnet Vertrag mit dem Industriepark Xinzhuang – 10 Millionen US-Dollar in der ersten Phase",
+      "place": "Bezirk Minhang · Industriepark Xinzhuang",
+      "amount": "10 Millionen US-Dollar",
+      "summary": "Der weltweit tätige Zahnmedizinkonzern Ivoclar mit über 100-jähriger Geschichte verlagert erstmals zentrale Fertigungsschritte aus Europa nach China und errichtet eine automatisierte Produktionslinie für zahnmedizinische Geräte. Schwerpunkte sind Füllungsmaterialien und Adhäsive; abgedeckt sind alle Anwendungen von Restauration über Prophylaxe bis Ästhetik."
+    },
+    "2026-02-zeiss": {
+      "type": "Baubeginn",
+      "title": "ZEISS beginnt früher als geplant mit dem Bau des Hauptsitzcampus für Greater China – Gesamtinvestition 1,2 Milliarden Yuan",
+      "place": "Shanghai",
+      "amount": "1,2 Milliarden Yuan",
+      "summary": "Es ist die größte Einzelinvestition von ZEISS in Infrastruktur in China. Der Greater-China-Chef von ZEISS erklärte, China sei inzwischen der größte Markt des Unternehmens weltweit; die hochqualifizierten Fachkräfte in Shanghai stützten die weitere Expansion in den Bereichen Gesundheit, künstliche Intelligenz und fortschrittliche Fertigung."
+    }
+  }
+}

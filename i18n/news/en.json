@@ -1,0 +1,164 @@
+{
+ "ind": {
+  "ic": "Integrated circuits",
+  "bio": "Biopharma",
+  "ai": "Artificial intelligence",
+  "energy": "New energy & low carbon",
+  "mfg": "High-end equipment & smart manufacturing",
+  "digital": "Digital economy",
+  "service": "Professional services",
+  "mixed": "General"
+ },
+ "area": {
+  "pudong": "Pudong",
+  "minhang": "Minhang",
+  "baoshan": "Baoshan",
+  "lingang": "Lin-gang",
+  "hongqiao": "Hongqiao CBD",
+  "hongkou": "Hongkou",
+  "citywide": "Citywide"
+ },
+ "sources": {
+  "新浪财经": "Sina Finance",
+  "腾讯新闻": "Tencent News",
+  "媒体报道": "Media reports",
+  "投资上海 InvestSH": "Invest Shanghai",
+  "商务部": "Ministry of Commerce",
+  "中国经济网": "China Economic Net",
+  "浦东产业动态简报": "Pudong Industry Briefing",
+  "上海市政府新闻办": "Shanghai municipal government information office",
+  "上观新闻": "Shangguan News",
+  "上海市人民政府": "Shanghai Municipal People's Government",
+  "央广网": "CNR News",
+  "人民网上海": "People's Daily Shanghai",
+  "中国网": "China.org.cn"
+ },
+ "items": {
+  "2026-12-01-yanshan": {
+   "type": "Groundbreaking",
+   "title": "Yanshan Technology breaks ground on global Micro-LED headquarters and plant in Pudong",
+   "place": "Pudong · Zhangjiang",
+   "amount": "43.37 mu",
+   "summary": "Phase one takes about 43.37 mu with 52,870 m² of floor space for silicon-based MicroLED display module lines covering assembly, packaging and testing. At full build-out annual capacity is expected to top 200 million units, with output value above RMB 10 billion."
+  },
+  "2026-12-01-xiongbo": {
+   "type": "Groundbreaking",
+   "title": "Xiongbo ophthalmic device R&D and manufacturing headquarters breaks ground in Baoshan",
+   "place": "Baoshan · Baoshan Hi-Tech Zone",
+   "amount": "RMB 210m",
+   "summary": "At 800 Yeji Road with RMB 210 million invested, the project rebuilds and extends the existing plant: one building retained, one converted, two demolished and rebuilt with the gatehouse. It closes the loop from R&D to production to testing and expands capacity for optometry instruments and ophthalmic diagnostic equipment."
+  },
+  "2026-11-25-sugon": {
+   "type": "Land award",
+   "title": "Sugon wins 113 mu of industrial land in Zhangjiang for AI industrialisation base",
+   "place": "Pudong · Zhangjiang",
+   "amount": "113 mu",
+   "summary": "Planned floor area is about 350,600 m², of which 213,600 m² above ground — mainly manufacturing, with R&D and staff services. The project extends the computing chain from R&D and system integration into complete-system production, with access, planning, land assembly and grant processed in parallel."
+  },
+  "2026-11-25-shipping": {
+   "type": "Launch",
+   "title": "Lin-gang launches high-level shipping services cluster",
+   "place": "Lin-gang Special Area",
+   "amount": "five functional clusters",
+   "summary": "International crew services, maritime education and training, port supervision, green fuel bunkering and vehicle shipping logistics are being coordinated in one area to form a comprehensive shipping services cluster and close gaps in high-end maritime services."
+  },
+  "2026-11-20-prism": {
+   "type": "Opening",
+   "title": "Lin-gang's “Sci-Tech Prism” opens with nearly 200,000 m² of space",
+   "place": "Lin-gang Special Area",
+   "amount": "~200,000 m²",
+   "summary": "The premises cover R&D, pilot production, manufacturing and offices, aimed at smart manufacturing, integrated circuit and new energy companies, offering continuous space from engineering validation through to volume production."
+  },
+  "2026-11-20-lingang-plan": {
+   "type": "Policy",
+   "title": "Lin-gang issues 15th Five-Year action plan for frontier industry clusters",
+   "place": "Lin-gang Special Area",
+   "amount": "RMB 650bn by 2030",
+   "summary": "Targets to 2030: RMB 650 billion in large-scale industrial output, integrated circuits above RMB 120 billion, and hundred-billion-yuan manufacturing clusters rising from one to three. Integrated circuits are laid out with logic memory and advanced packaging in the north of the Oriental Chip Port, specialty processes and equipment materials in the south, and design around the lake."
+  },
+  "2026-11-18-hq": {
+   "type": "Recognition",
+   "title": "Batch 43 headquarters certificates: 30 regional headquarters, 15 R&D centres",
+   "place": "Citywide",
+   "amount": "45 companies",
+   "summary": "Seven were set up by Fortune Global 500 companies, with UK-based Costa Coffee and Denmark's Arla Foods among those establishing China headquarters. Headquarters and R&D centre recognition is the core credential for foreign companies seeking talent, customs and funding facilitation in Shanghai."
+  },
+  "2026-11-07-3m": {
+   "type": "Announcement",
+   "title": "3M China data centre application lab to open in Shanghai in Q1 2027",
+   "place": "Shanghai",
+   "amount": "Q1 2027",
+   "summary": "3M China president Henry Ding disclosed the plan during the 9th CIIE. In a parallel signal, a KPMG survey found 64% of the multinationals surveyed are localising supply chain logistics and 47% are localising R&D."
+  },
+  "2026-11-bio-bgi": {
+   "type": "Opened",
+   "title": "BeiGene opens Shanghai innovation centre in Zhangjiang",
+   "place": "Pudong · Zhangjiang",
+   "amount": "R&D centre",
+   "summary": "Global oncology company BeiGene officially opened its Shanghai innovation centre in Zhangjiang, extending its R&D and clinical collaboration in the city and dividing work with its existing manufacturing base."
+  },
+  "2026-11-robot-lab": {
+   "type": "Unveiled",
+   "title": "Shanghai University's special humanoid robot institute opens a Zhangjiang laboratory",
+   "place": "Pudong · Zhangjiang",
+   "amount": "Joint platform",
+   "summary": "Focused on special-purpose humanoid robots, another university co-built platform joins Zhangjiang's embodied AI map. Pudong already hosts more than 100 key embodied AI companies and over 800 vertical model companies."
+  },
+  "2026-10-boehringer": {
+   "type": "Opened",
+   "title": "Boehringer Ingelheim opens China R&D centre in Zhangjiang",
+   "place": "Pudong · Zhangjiang",
+   "amount": "R&D centre",
+   "summary": "The German pharmaceutical company opened its China R&D centre in Zhangjiang. Chinese teams now take part in all of the company's pivotal clinical studies and more than 70% of early-stage programmes, putting China on a par with the US and Europe."
+  },
+  "2026-09-24-danobat": {
+   "type": "Landed",
+   "title": "Spain's Danobat lands Asia-Pacific headquarters and manufacturing base in Xinzhuang",
+   "place": "Minhang · Xinzhuang Industrial Park",
+   "amount": "RMB 100m",
+   "summary": "RMB 100 million invested in an Asia-Pacific headquarters, an R&D and manufacturing base and an open public technology platform. Land was awarded on 23 September and the construction permit issued the next day — “licence on land award” — complementing Top Numerical Control across the road."
+  },
+  "2026-09-15-elsewedy": {
+   "type": "Operating",
+   "title": "Egypt's Elsewedy Electric opens China headquarters in South Hongqiao",
+   "place": "Minhang · South Hongqiao",
+   "amount": "6 months to open",
+   "summary": "The Egyptian energy leader's first China headquarters platform, positioned as a procurement centre, supply chain development platform and cross-border trade gateway. Six months from first contact to operation, drawn by a hub with Hongqiao airport and railway station ten minutes away."
+  },
+  "2026-09-straumann": {
+   "type": "In production",
+   "title": "Swiss Straumann's first overseas base reaches full production in Xinzhuang",
+   "place": "Minhang · Xinzhuang Industrial Park",
+   "amount": "first overseas base",
+   "summary": "The group's third-largest and first self-built overseas manufacturing base shipped more than one million implants during the year. From construction through commissioning to validation took just over two years — which the company calls the fastest landing for a high-end foreign medical device."
+  },
+  "2026-07-minhang-energy": {
+   "type": "Data",
+   "title": "Minhang adds 39 energy projects in the first half, nearly RMB 5bn invested",
+   "place": "Minhang District",
+   "amount": "39 projects / ~RMB 5bn",
+   "summary": "Singularity Energy, China's largest supplier of commercial and industrial storage, is building its Yangtze Delta integrated energy headquarters in Minhang, 76 days from first contact to landing. Minhang's energy industry passed RMB 170 billion in 2025, with 220 large-scale enterprises."
+  },
+  "2026-06-29-sjsemi": {
+   "type": "Groundbreaking",
+   "title": "SJSemi breaks ground on 3DIC plant in Lin-gang with RMB 10bn phase one",
+   "place": "Lin-gang Special Area",
+   "amount": "RMB 10bn",
+   "summary": "Aiming for volume 3DIC production for high-performance computing, AI and data centres. A parallel Jiangyin project held its foundation ceremony in May and topped out its main plant in November, advancing capacity and technology on two fronts."
+  },
+  "2026-04-17-ivoclar": {
+   "type": "Signed",
+   "title": "Ivoclar signs for a Xinzhuang site with a USD 10m first phase",
+   "place": "Minhang · Xinzhuang Industrial Park",
+   "amount": "USD 10m",
+   "summary": "The century-old dental company is moving core manufacturing out of Europe for the first time, building automated dental device lines for filling materials and adhesives across restorative, preventive and aesthetic dentistry."
+  },
+  "2026-02-zeiss": {
+   "type": "Groundbreaking",
+   "title": "ZEISS Greater China headquarters campus starts construction early, RMB 1.2bn total",
+   "place": "Shanghai",
+   "amount": "RMB 1.2bn",
+   "summary": "ZEISS's largest single infrastructure investment in China. Its Greater China president said China has become ZEISS's largest market worldwide, with Shanghai's skilled workforce supporting expansion in healthcare, AI and advanced manufacturing."
+  }
+ }
+}

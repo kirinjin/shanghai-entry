@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>投资动态 | Shanghai Entry</title>
+<meta name="description" content="每日更新的上海项目投资动态：外资总部认定、项目签约、土地摘牌、开工投产与产业政策，按产业与区域筛选，附官方实时信息源。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <div class="brand-mark"></div>
+      <div class="brand-text">
+        <strong>Shanghai Entry</strong>
+        <span>Invest Shanghai Guide</span>
+      </div>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="index.html">首页</a>
+      <a href="channels.html">宣传渠道</a>
+      <a href="industry.html">产业投资</a>
+      <a href="parks.html">载体园区</a>
+      <a href="news.html" class="is-active">投资动态</a>
+      <a href="departments.html">对接部门</a>
+      <a href="roadmap.html">落地路线</a>
+      <a href="contact.html" class="nav-cta">预约顾问</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="展开导航"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="wrap">
+    <div class="crumb"><a href="index.html">首页</a> / 投资动态</div>
+    <div class="eyebrow">Deal Flow · Updated Daily</div>
+    <h1>谁在投上海，投到了哪一步</h1>
+    <p>项目动态比政策文件更能说明一座城市在发生什么。这里按日收录上海的项目签约、土地摘牌、开工、投产与总部认定，每条都标注阶段、规模、所在地与信息来源，供你判断产业热度与自己的入场时机。</p>
+  </div>
+</section>
+
+<section class="section section--paper section--tight">
+  <div class="wrap">
+    <div class="news-status">
+      <div class="news-live"><i></i>数据更新于 <b id="statUpdated">—</b></div>
+      <div class="news-status-stats">
+        <span><em id="statTotal">—</em>条收录</span>
+        <span><em id="statRecent">—</em>条近 30 天</span>
+        <span><em id="statArea">—</em>个区域</span>
+        <span><em id="statForeign">—</em>个外资项目</span>
+      </div>
+      <div class="news-live" style="justify-content:flex-end;color:var(--ink-3)">按日期倒序</div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--paper" style="padding-top:0">
+  <div class="wrap">
+    <div class="news-layout">
+
+      <!-- ============ 信息流 ============ -->
+      <div>
+        <div class="filter-bar news-filter">
+          <div class="filter-top">
+            <span>筛选</span>
+            <span class="filter-count"><b id="newsCount">0</b> 条符合条件</span>
+          </div>
+          <div class="filter-line">
+            <span class="filter-key">产业</span>
+            <button class="filter-btn is-on" data-group="ind" data-value="all">全部</button>
+            <button class="filter-btn" data-group="ind" data-value="ic">集成电路</button>
+            <button class="filter-btn" data-group="ind" data-value="bio">生物医药</button>
+            <button class="filter-btn" data-group="ind" data-value="ai">人工智能</button>
+            <button class="filter-btn" data-group="ind" data-value="energy">新能源与低碳</button>
+            <button class="filter-btn" data-group="ind" data-value="mfg">高端装备</button>
+            <button class="filter-btn" data-group="ind" data-value="digital">数字经济</button>
+            <button class="filter-btn" data-group="ind" data-value="service">专业服务</button>
+            <button class="filter-btn" data-group="ind" data-value="mixed">综合</button>
+          </div>
+          <div class="filter-line">
+            <span class="filter-key">区域</span>
+            <button class="filter-btn is-on" data-group="area" data-value="all">全部</button>
+            <button class="filter-btn" data-group="area" data-value="pudong">浦东新区</button>
+            <button class="filter-btn" data-group="area" data-value="lingang">临港新片区</button>
+            <button class="filter-btn" data-group="area" data-value="minhang">闵行区</button>
+            <button class="filter-btn" data-group="area" data-value="baoshan">宝山区</button>
+            <button class="filter-btn" data-group="area" data-value="hongqiao">虹桥商务区</button>
+            <button class="filter-btn" data-group="area" data-value="citywide">全市</button>
+          </div>
+        </div>
+
+        <div class="news-feed" id="newsFeed"><!-- 由 assets/news.js 渲染 --></div>
+        <div class="empty-state" id="newsEmpty">当前筛选条件下暂无收录动态，可切换产业或区域查看。</div>
+
+        <p style="margin:26px 0 0;font-size:12px;color:var(--ink-3);line-height:1.8">
+          以上为按公开信息核对后的收录条目，日期为官方或媒体披露日，非项目实际发生日的情况已在描述中注明。
+          滚动更新中：新的签约、摘牌、开工与认定会持续补入本页。
+        </p>
+      </div>
+
+      <!-- ============ 侧栏 ============ -->
+      <aside class="news-side">
+        <div class="side-card">
+          <h4>每日更新的官方源</h4>
+          <p>本站条目为人工核对后的摘要，实时全量信息建议直接看这几个每天发布的口径。</p>
+          <ul class="src-list">
+            <li><a href="https://www.investsh.org.cn/" target="_blank" rel="noopener">投资上海 InvestSH <span>项目·政策</span></a></li>
+            <li><a href="https://invest.sheitc.sh.gov.cn/" target="_blank" rel="noopener">市投资促进服务平台 <span>地块·载体</span></a></li>
+            <li><a href="https://www.shanghai.gov.cn/" target="_blank" rel="noopener">上海市人民政府网 <span>要闻·动态</span></a></li>
+            <li><a href="https://sww.sh.gov.cn/" target="_blank" rel="noopener">上海市商务委员会 <span>外资·总部</span></a></li>
+            <li><a href="https://zwdt.sh.gov.cn/" target="_blank" rel="noopener">一网通办 <span>办事·进度</span></a></li>
+          </ul>
+          <p class="side-note">公众号「投资上海」「浦东发布」「张江发布」「临港新片区」是项目动态更新最快的渠道，通常早于网站 1—2 天。</p>
+        </div>
+
+        <div class="side-card">
+          <h4>怎么读一条动态</h4>
+          <ul class="how-list">
+            <li><b>先看阶段。</b>签约与摘牌只是意向，开工才是真金白银进场，投产才产生产能。</li>
+            <li><b>再看规模。</b>投资额、用地面积、达产产值是三个不同口径，混着比会误判。</li>
+            <li><b>看邻居。</b>同一园区短期内密集出现同产业项目，说明配套与供应链在成型。</li>
+            <li><b>看来源。</b>以政府发布与园区公告为准，媒体稿只当线索，不当作结论。</li>
+          </ul>
+        </div>
+
+        <div class="side-card">
+          <h4>本页收录口径</h4>
+          <p style="margin-bottom:10px">覆盖外资与内资项目，以外资总部、研发中心、先进制造与先导产业项目为主，不含房地产与纯贸易类注册。</p>
+          <p class="side-note" style="margin-top:0">已收录 <b id="statTotalSide">—</b> 条。若发现漏项，可按信息来源页核对后补入。</p>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ 更新机制 ============ -->
+<section class="section section--white">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">How It Updates</div>
+      <h2>这份动态是怎么保持每天的</h2>
+      <p>站点本身是静态页面，动态内容由一个独立的日期数据文件驱动。补入新条目后，页面上的统计、分组、筛选与首页推荐会自动重算，不需要改动任何页面结构。</p>
+    </div>
+
+    <div class="layout-grid">
+      <div class="layout-item">
+        <h4>01　数据与页面分离</h4>
+        <p>所有条目存在 <code>data/news.js</code>，页面只负责渲染。新增一条动态＝往数组里加一个对象，五秒完成。</p>
+      </div>
+      <div class="layout-item">
+        <h4>02　每天增量补入</h4>
+        <p>按日从官方渠道核对当日新项目，补入日期、阶段、规模与来源。近 7 天的条目在信息流中带红点标记。</p>
+      </div>
+      <div class="layout-item">
+        <h4>03　统计自动重算</h4>
+        <p>收录总数、近 30 天条数、覆盖区域、外资项目数与各分组条数，全部由脚本按日期实时计算，不会出现数字对不上的情况。</p>
+      </div>
+      <div class="layout-item">
+        <h4>04　可筛选可分享</h4>
+        <p>支持按产业与区域双维筛选，并可用 <code>news.html?ind=bio&amp;area=minhang</code> 这样的链接直接分享某个细分视图。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <strong>Shanghai Entry</strong>
+        <span>Foreign Investment Navigation</span>
+        <p>为境外投资者梳理上海的投资促进渠道与政务对接路径，并提供本地落地执行支持。内容依据政府公开信息整理，供决策参考。</p>
+      </div>
+      <div>
+        <h5>站点导航</h5>
+        <ul>
+          <li><a href="channels.html">对外宣传渠道</a></li>
+          <li><a href="industry.html">产业投资</a></li>
+          <li><a href="parks.html">载体园区</a></li>
+          <li><a href="news.html">投资动态</a></li>
+          <li><a href="departments.html">对接部门</a></li>
+          <li><a href="roadmap.html">落地路线图</a></li>
+          <li><a href="contact.html">预约顾问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>官方入口</h5>
+        <ul>
+          <li><a href="https://www.investsh.org.cn/" target="_blank" rel="noopener">投资上海</a></li>
+          <li><a href="https://invest.sheitc.sh.gov.cn/" target="_blank" rel="noopener">上海市投资促进服务平台</a></li>
+          <li><a href="https://sww.sh.gov.cn/" target="_blank" rel="noopener">上海市商务委员会</a></li>
+          <li><a href="https://zwdt.sh.gov.cn/" target="_blank" rel="noopener">一网通办</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>信息说明</h5>
+        <ul>
+          <li>资料核对时间：2026 年 12 月</li>
+          <li>来源：市政府新闻发布会、“十五五”产业规划、市投促服务平台等公开信息</li>
+          <li>政策以官方最新发布为准</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Shanghai Entry（示范项目站点）</span>
+      <span>本页不构成法律或投资建议</span>
+    </div>
+  </div>
+</footer>
+
+<script src="data/news.js"></script>
+<script src="data/site.js"></script>
+<script src="assets/main.js"></script>
+<script src="assets/news.js"></script>
+</body>
+</html>

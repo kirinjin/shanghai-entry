@@ -1,0 +1,171 @@
+{
+  "ind": {
+    "ic": "Circuitos integrados",
+    "bio": "Biofarmacêutica",
+    "ai": "Inteligência artificial",
+    "energy": "Nova energia e baixo carbono",
+    "mfg": "Equipamentos de alto padrão e manufatura inteligente",
+    "digital": "Economia digital",
+    "service": "Serviços profissionais",
+    "mixed": "Diversos"
+  },
+  "area": {
+    "pudong": "Novo Distrito de Pudong",
+    "minhang": "Distrito de Minhang",
+    "baoshan": "Distrito de Baoshan",
+    "lingang": "Nova Área de Lingang",
+    "hongqiao": "Distrito Empresarial de Hongqiao",
+    "hongkou": "Distrito de Hongkou",
+    "citywide": "Toda a cidade"
+  },
+  "sources": {
+    "新浪财经": "Sina Finance",
+    "腾讯新闻": "Tencent News",
+    "媒体报道": "Imprensa",
+    "投资上海 InvestSH": "Invest Shanghai InvestSH",
+    "商务部": "Ministério do Comércio",
+    "中国经济网": "China Economic Net",
+    "浦东产业动态简报": "Boletim de dinâmica industrial de Pudong",
+    "上海市政府新闻办": "Escritório de Informação do Governo Municipal de Xangai",
+    "上观新闻": "Shangguan News",
+    "上海市人民政府": "Governo Municipal de Xangai",
+    "央广网": "CNR",
+    "人民网上海": "People's Daily Online Xangai",
+    "中国网": "China.org.cn"
+  },
+  "labels": {
+    "place": "Local",
+    "scale": "Escala",
+    "source": "Fonte",
+    "n": " registros"
+  },
+  "issue": "nº $1",
+  "items": {
+    "2026-12-01-yanshan": {
+      "type": "Início das obras",
+      "title": "Yanshan Technology inicia em Pudong a sede global e a base de produção de Micro-LED",
+      "place": "Novo Distrito de Pudong · Zhangjiang",
+      "amount": "terreno de 43,37 mu",
+      "summary": "A primeira fase prevê cerca de 43,37 mu de terreno e 52.870 m² de área construída total, com linha de módulos de display MicroLED de base de silício que abrange fabricação de módulos, encapsulamento e teste. Concluída a obra, a capacidade anual deve superar 200 milhões de unidades, e o valor de produção anual na capacidade plena deve passar de 10 bilhões de yuans."
+    },
+    "2026-12-01-xiongbo": {
+      "type": "Início das obras",
+      "title": "Xiongbo inicia em Baoshan a sede de P&D e produção de dispositivos médicos oftalmológicos",
+      "place": "Distrito de Baoshan · Zona de Alta Tecnologia de Baoshan",
+      "amount": "210 milhões de yuans",
+      "summary": "O projeto fica na nº 800, Yejia Road, com investimento total de 210 milhões de yuans, e consiste na reforma e ampliação do terreno existente: um galpão é mantido, um é reformado e dois são demolidos e reconstruídos, além do portão. A obra integra toda a cadeia “P&D—produção—testes” e amplia a capacidade de instrumentos de optometria e equipamentos de diagnóstico oftalmológico."
+    },
+    "2026-11-25-sugon": {
+      "type": "Compra de terreno",
+      "title": "Base de industrialização de inteligência artificial da Sugon arremata 113 mu de terreno industrial em Zhangjiang",
+      "place": "Novo Distrito de Pudong · Zhangjiang",
+      "amount": "113 mu",
+      "summary": "Área construída total planejada de cerca de 350,6 mil m², dos quais cerca de 213,6 mil m² acima do solo, com predominância de manufatura industrial e apoio de P&D e serviços. O projeto estende a cadeia de capacidade computacional da P&D e da integração de sistemas à industrialização de máquinas completas, com acesso, planejamento, reserva de área e concessão tramitados em paralelo."
+    },
+    "2026-11-25-shipping": {
+      "type": "Lançamento",
+      "title": "Projetos do cluster de funções marítimas de alto nível de Lingang são lançados em conjunto",
+      "place": "Nova Área de Lingang",
+      "amount": "conjunto funcional",
+      "summary": "Reúne em um mesmo distrito serviços a tripulações internacionais, educação e capacitação marítima, fiscalização e apoio portuário, abastecimento de combustíveis verdes e logística de transporte de veículos por navio, formando um conjunto integrado de serviços marítimos e cobrindo lacunas dos serviços marítimos de alto padrão."
+    },
+    "2026-11-20-prism": {
+      "type": "Inauguração do parque",
+      "title": "“Prisma da Inovação” é inaugurado em Lingang, com quase 200 mil m² de área construída",
+      "place": "Nova Área de Lingang",
+      "amount": "quase 200 mil m²",
+      "summary": "O empreendimento abrange P&D, escala piloto, manufatura e apoio de escritórios e atende principalmente empresas de manufatura inteligente, circuitos integrados e nova energia, oferecendo às indústrias de fronteira um espaço contínuo da validação de engenharia à produção em série."
+    },
+    "2026-11-20-lingang-plan": {
+      "type": "Política",
+      "title": "É publicado o “Plano de Ação para o Desenvolvimento de Clusters de Indústrias de Fronteira da Nova Área de Lingang no 15º Quinquenal”",
+      "place": "Nova Área de Lingang",
+      "amount": "650 bilhões de yuans em 2030",
+      "summary": "Define metas para 2030: valor bruto de produção industrial de porte acima do mínimo de 650 bilhões de yuans, indústria de circuitos integrados superando 120 bilhões de yuans e clusters manufatureiros de escala centenária de bilhões passando de 1 para 3. Os circuitos integrados se distribuem com lógica e memória e encapsulamento avançado no distrito norte do “Vale Oriental de Semicondutores”, processos especiais, equipamentos e materiais no distrito sul e design no entorno do lago."
+    },
+    "2026-11-18-hq": {
+      "type": "Certificação",
+      "title": "43º lote de certificações de sedes regionais e centros de P&D de multinacionais: 30 sedes e 15 centros de P&D",
+      "place": "Toda a cidade",
+      "amount": "45 empresas",
+      "summary": "Sete delas são sedes ou centros de P&D de empresas do ranking Fortune Global 500, e grupos como a britânica Costa Coffee e a dinamarquesa Arla Foods criaram sedes para a China. O reconhecimento de sede e de centro de P&D é o principal canal de qualificação pelo qual o capital estrangeiro obtém em Xangai facilidades de talento, desembaraço aduaneiro e capital."
+    },
+    "2026-11-07-3m": {
+      "type": "Anúncio",
+      "title": "Laboratório de aplicações para data centers da 3M China será concluído em Xangai no primeiro trimestre de 2027",
+      "place": "Xangai",
+      "amount": "1º trimestre de 2027",
+      "summary": "O presidente da 3M China, Ding Hongyu, revelou o plano durante a 9ª CIIE. Em linha com isso, pesquisa da KPMG mostra que 64% das multinacionais entrevistadas estão localizando logística e cadeia de fornecedores e 47% estão localizando P&D."
+    },
+    "2026-11-bio-bgi": {
+      "type": "Inauguração",
+      "title": "Centro de Inovação de Xangai da BeiGene é inaugurado em Zhangjiang",
+      "place": "Novo Distrito de Pudong · Zhangjiang",
+      "amount": "centro de P&D",
+      "summary": "A BeiGene, empresa global de inovação em oncologia, inaugurou oficialmente em Zhangjiang, Pudong, seu Centro de Inovação de Xangai, ampliando a articulação entre P&D e pesquisa clínica na cidade e dividindo funções com a base de produção já existente."
+    },
+    "2026-11-robot-lab": {
+      "type": "Descerramento",
+      "title": "Laboratório Zhangjiang Nan do Instituto de Robôs Humanoides Especiais da Universidade de Xangai é descerrado",
+      "place": "Novo Distrito de Pudong · Zhangjiang",
+      "amount": "plataforma conjunta",
+      "summary": "Voltado a robôs humanoides especiais, o mapa de inteligência incorporada de Zhangjiang ganha mais uma plataforma construída em conjunto com uma universidade. Antes disso, Pudong já havia reunido mais de 100 empresas-chave de inteligência incorporada e mais de 800 empresas de modelos verticais."
+    },
+    "2026-10-boehringer": {
+      "type": "Inauguração",
+      "title": "Centro de P&D da Boehringer Ingelheim na China é inaugurado em Zhangjiang",
+      "place": "Novo Distrito de Pudong · Zhangjiang",
+      "amount": "centro de P&D",
+      "summary": "A farmacêutica alemã Boehringer Ingelheim inaugurou em Zhangjiang seu centro de P&D na China. Hoje a equipe chinesa participa de todos os estudos clínicos essenciais da empresa e de mais de 70% dos projetos de pesquisa clínica inicial, e a posição da China se equipara à dos Estados Unidos e da Europa."
+    },
+    "2026-09-24-danobat": {
+      "type": "Instalação",
+      "title": "Sede para a Ásia-Pacífico e base de P&D e manufatura da espanhola Danobat se instalam no parque industrial de Xinzhuang",
+      "place": "Distrito de Minhang · Parque Industrial de Xinzhuang",
+      "amount": "100 milhões de yuans",
+      "summary": "Com investimento total de 100 milhões de yuans, constrói a sede para a Ásia-Pacífico, a base de P&D e manufatura e uma plataforma tecnológica pública aberta ao exterior. O terreno foi arrematado em 23 de setembro e a licença de obra saiu em 24 de setembro, realizando o “licença na mesma data da aquisição do terreno”; a empresa complementa tecnologicamente a Topu CNC, do outro lado da rua."
+    },
+    "2026-09-15-elsewedy": {
+      "type": "Operação",
+      "title": "Sede chinesa da egípcia Elsewedy Electric é descerrada e entra em operação em Hongqiao Sul",
+      "place": "Distrito de Minhang · Hongqiao Sul",
+      "amount": "instalação em 6 meses",
+      "summary": "Primeira plataforma de sede na China criada pela Elsewedy Electric, líder egípcia do setor de energia, posicionada como centro de compras na China, plataforma de desenvolvimento de cadeia de fornecedores e porta de entrada para o comércio transfronteiriço. Do primeiro contato à operação plena passaram-se apenas 6 meses; o diferencial apontado foi a eficiência do hub, a dez minutos do aeroporto e da estação ferroviária de Hongqiao."
+    },
+    "2026-09-straumann": {
+      "type": "Início da produção",
+      "title": "Centro asiático de integração universidade-indústria da suíça Straumann entra em plena produção no parque industrial de Xinzhuang",
+      "place": "Distrito de Minhang · Parque Industrial de Xinzhuang",
+      "amount": "primeira base no exterior",
+      "summary": "Terceira maior base do grupo no mundo e primeira base de produção construída pela própria empresa no exterior, superou 1 milhão de implantes embarcados no ano. Foram mais de dois anos entre construção, comissionamento e validação, e a empresa o descreve como a instalação mais rápida de dispositivos médicos de alto padrão com capital estrangeiro."
+    },
+    "2026-07-minhang-energy": {
+      "type": "Dados",
+      "title": "Minhang registra 39 novos projetos do setor de energia iniciados ou instalados no primeiro semestre, com investimento total de quase 5 bilhões de yuans",
+      "place": "Distrito de Minhang",
+      "amount": "39 projetos / quase 5 bilhões de yuans",
+      "summary": "A Qidian Energy, primeira do país em embarques de armazenamento de energia para o setor industrial e comercial, instalou-se em Minhang para construir a base de sede de energia integrada do Delta do Yangtzé, do contato à instalação em apenas 76 dias. Em 2025, o setor de energia de Minhang superou 170 bilhões de yuans, com 220 empresas de porte acima do mínimo."
+    },
+    "2026-06-29-sjsemi": {
+      "type": "Início das obras",
+      "title": "Começa em Lingang a fabricação de chips de integração tridimensional da Shenghe Jingwei (fase 1), com investimento total de 10 bilhões de yuans na primeira fase",
+      "place": "Nova Área de Lingang",
+      "amount": "10 bilhões de yuans",
+      "summary": "O objetivo é construir capacidade de produção em escala de 3DIC, com produtos voltados a computação de alto desempenho, inteligência artificial e data centers. No mesmo período, o novo projeto de Jiangyin teve a pedra fundamental lançada em maio e a estrutura principal concluída em novembro, e as duas bases avançam em capacidade e tecnologia."
+    },
+    "2026-04-17-ivoclar": {
+      "type": "Assinatura",
+      "title": "Ivoclar assina contrato com o parque industrial de Xinzhuang, com investimento de 10 milhões de dólares na primeira fase",
+      "place": "Distrito de Minhang · Parque Industrial de Xinzhuang",
+      "amount": "10 milhões de dólares",
+      "summary": "A Ivoclar, empresa centenária global de odontologia, transfere pela primeira vez para fora da Europa sua etapa central de produção e a instala em Xangai, com uma linha automatizada de dispositivos odontológicos. Foca materiais de restauração e adesivos dentários e cobre todo o espectro de prótese, prevenção e estética bucal."
+    },
+    "2026-02-zeiss": {
+      "type": "Início das obras",
+      "title": "Complexo da sede da Zeiss para a Grande China começa antes do previsto, com investimento total de 1,2 bilhão de yuans",
+      "place": "Xangai",
+      "amount": "1,2 bilhão de yuans",
+      "summary": "É o maior investimento individual da Zeiss em infraestrutura na China. O presidente da Zeiss para a Grande China afirmou que a China já é o maior mercado global da empresa e que os profissionais qualificados de Xangai sustentam a expansão contínua em saúde, inteligência artificial e manufatura avançada."
+    }
+  }
+}

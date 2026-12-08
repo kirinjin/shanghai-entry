@@ -1,0 +1,23 @@
+node_modules/
+dist/
+.v/
+.workbuddy/
+.wrangler/
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
+
+# 构建产物：由 src/ + i18n/ 全量生成，不入库
+/*.html
+/de/
+/es/
+/ja/
+/ko/
+/pt/
+/zh-hans/
+/zh-hant/
+
+# 新闻多语言产物：由 i18n/news/*.json 生成
+/data/news.*.js

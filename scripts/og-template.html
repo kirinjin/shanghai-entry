@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>OG cover</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    background: #0b2f52;
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    color: #fff;
+    position: relative;
+  }
+  .bg {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(120% 90% at 82% 18%, rgba(176,141,79,.28) 0%, rgba(176,141,79,0) 55%),
+      linear-gradient(155deg, #0d3559 0%, #0b2f52 46%, #08243f 100%);
+  }
+  .grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px);
+    background-size: 60px 60px;
+    mask-image: linear-gradient(to bottom, rgba(0,0,0,.85), rgba(0,0,0,.15));
+  }
+  .skyline { position: absolute; right: 0; bottom: 0; width: 620px; opacity: .5; }
+  .content { position: absolute; left: 84px; top: 86px; width: 800px; }
+  .eyebrow {
+    display: flex; align-items: center; gap: 14px;
+    font-size: 15px; letter-spacing: .34em; text-transform: uppercase;
+    color: #d3ae74; font-weight: 700;
+  }
+  .eyebrow::before { content: ""; width: 46px; height: 2px; background: #b08d4f; }
+  h1 {
+    margin-top: 30px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 64px; line-height: 1.06; font-weight: 400;
+    letter-spacing: -.015em; white-space: nowrap;
+  }
+  h1 em { font-style: normal; color: #e6c894; display: block; }
+  p.sub {
+    margin-top: 24px; font-size: 20px; line-height: 1.55; color: #b9cbdd;
+    max-width: 660px; font-weight: 300;
+  }
+  .rule { position: absolute; left: 84px; bottom: 96px; width: 1032px; height: 1px; background: rgba(255,255,255,.16); }
+  .foot {
+    position: absolute; left: 84px; bottom: 52px; right: 84px;
+    display: flex; align-items: baseline; justify-content: space-between;
+    font-size: 20px; letter-spacing: .06em;
+  }
+  .foot .url { color: #e6c894; font-weight: 600; }
+  .foot .tag { color: #8fa6bd; font-size: 16px; letter-spacing: .18em; text-transform: uppercase; }
+</style>
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="grid"></div>
+
+  <svg class="skyline" viewBox="0 0 620 380" fill="none" aria-hidden="true">
+    <g opacity=".85" fill="#0a243c" stroke="#3d6b93" stroke-width="1.4">
+      <path d="M40 380V232h44v148z"/>
+      <path d="M96 380V186l16-30 16 30v194z"/>
+      <path d="M140 380V262h38v118z"/>
+      <path d="M190 380V206h30v174z"/>
+      <path d="M232 380V272h52v108z"/>
+      <path d="M296 380V148l22-26 22 26v232z"/>
+      <path d="M352 380V226h44v154z"/>
+      <path d="M408 380V254h34v126z"/>
+      <path d="M454 380V196l18-22 18 22v184z"/>
+      <path d="M502 380V268h46v112z"/>
+      <path d="M560 380V238h40v142z"/>
+    </g>
+    <g stroke="#b08d4f" stroke-width="2" opacity=".55">
+      <path d="M318 122v-34"/>
+      <path d="M472 174v-26"/>
+      <path d="M112 156v-22"/>
+    </g>
+    <circle cx="318" cy="80" r="3.5" fill="#e6c894"/>
+    <circle cx="472" cy="140" r="3" fill="#e6c894"/>
+    <circle cx="112" cy="126" r="3" fill="#e6c894"/>
+  </svg>
+
+  <div class="content">
+    <div class="eyebrow">Shanghai · Foreign Investment</div>
+    <h1>Invest in Shanghai,<br><em>through the right door.</em></h1>
+    <p class="sub">Promotion channels, the industrial map, parks and premises, the government bodies to engage — and someone to run the process.</p>
+  </div>
+
+  <div class="rule"></div>
+  <div class="foot">
+    <span class="url">shanghaientry.com</span>
+    <span class="tag">Independent advisory · Not a government body</span>
+  </div>
+</body>
+</html>

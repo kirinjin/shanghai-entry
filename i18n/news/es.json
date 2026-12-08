@@ -1,0 +1,164 @@
+{
+ "ind": {
+  "ic": "Circuitos integrados",
+  "bio": "Biofarmacia",
+  "ai": "Inteligencia artificial",
+  "energy": "Nueva energía y bajo carbono",
+  "mfg": "Equipos avanzados y fabricación inteligente",
+  "digital": "Economía digital",
+  "service": "Servicios profesionales",
+  "mixed": "General"
+ },
+ "area": {
+  "pudong": "Pudong",
+  "minhang": "Minhang",
+  "baoshan": "Baoshan",
+  "lingang": "Lingang",
+  "hongqiao": "Distrito de Hongqiao",
+  "hongkou": "Hongkou",
+  "citywide": "Toda la ciudad"
+ },
+ "sources": {
+  "新浪财经": "Sina Finance",
+  "腾讯新闻": "Tencent News",
+  "媒体报道": "Medios",
+  "投资上海 InvestSH": "Invest Shanghai",
+  "商务部": "Ministerio de Comercio",
+  "中国经济网": "China Economic Net",
+  "浦东产业动态简报": "Boletín industrial de Pudong",
+  "上海市政府新闻办": "Oficina de Información del Gobierno Municipal",
+  "上观新闻": "Shangguan News",
+  "上海市人民政府": "Gobierno Municipal de Shanghái",
+  "央广网": "CNR News",
+  "人民网上海": "People's Daily Shanghái",
+  "中国网": "China.org.cn"
+ },
+ "items": {
+  "2026-12-01-yanshan": {
+   "type": "Primera piedra",
+   "title": "Yanshan Technology inicia en Pudong su sede mundial y planta de Micro-LED",
+   "place": "Pudong · Zhangjiang",
+   "amount": "43,37 mu de suelo",
+   "summary": "La primera fase ocupa unos 43,37 mu con 52.870 m² para líneas de módulos de visualización MicroLED sobre silicio, que cubren ensamblaje, encapsulado y pruebas. A plena construcción, la capacidad anual superará los 200 millones de unidades y el valor de producción anual los 10.000 millones de CNY."
+  },
+  "2026-12-01-xiongbo": {
+   "type": "Primera piedra",
+   "title": "Xiongbo inicia en Baoshan su sede de I+D y fabricación de dispositivos oftálmicos",
+   "place": "Baoshan · Zona de Alta Tecnología",
+   "amount": "210 millones de CNY",
+   "summary": "En el n.º 800 de Yeji Road y con 210 millones de CNY, el proyecto reforma y amplía la planta existente: conserva un edificio, convierte otro y demuele y reconstruye dos más junto al cuerpo de acceso. Cierra el ciclo de I+D a producción y prueba, y amplía capacidad de instrumentos optométricos y equipos de diagnóstico oftálmico."
+  },
+  "2026-11-25-sugon": {
+   "type": "Adjudicación de suelo",
+   "title": "Sugon obtiene 113 mu de suelo industrial en Zhangjiang para su base de IA",
+   "place": "Pudong · Zhangjiang",
+   "amount": "113 mu",
+   "summary": "La superficie construida prevista es de unos 350.600 m², de los cuales 213.600 m² sobre rasante, principalmente fabricación con I+D y servicios al personal. El proyecto extiende la cadena de cómputo desde la I+D y la integración de sistemas hasta la producción de sistemas completos, con acceso, planeamiento, preparación del suelo y adjudicación tramitados en paralelo."
+  },
+  "2026-11-25-shipping": {
+   "type": "Anuncio",
+   "title": "Lingang presenta su clúster de servicios marítimos de alto nivel",
+   "place": "Nueva Área de Lingang",
+   "amount": "cinco clústeres funcionales",
+   "summary": "Servicios a tripulaciones internacionales, formación marítima, supervisión portuaria, suministro de combustible verde y logística de buques para automóviles se coordinan en un mismo espacio para formar un clúster integral y cubrir los huecos de los servicios marítimos avanzados."
+  },
+  "2026-11-20-prism": {
+   "type": "Apertura",
+   "title": "Abre en Lingang el «Prisma Científico» con cerca de 200.000 m²",
+   "place": "Nueva Área de Lingang",
+   "amount": "unos 200.000 m²",
+   "summary": "Las instalaciones incluyen I+D, producción piloto, fabricación y oficinas, dirigidas a empresas de fabricación inteligente, circuitos integrados y nueva energía, con espacio continuo desde la validación de ingeniería hasta la producción en serie."
+  },
+  "2026-11-20-lingang-plan": {
+   "type": "Política",
+   "title": "Lingang publica su plan de acción quinquenal para clústeres de frontera",
+   "place": "Nueva Área de Lingang",
+   "amount": "650.000 millones de CNY en 2030",
+   "summary": "Objetivos a 2030: 650.000 millones de CNY de producción industrial de escala, más de 120.000 millones en circuitos integrados y pasar de uno a tres clústeres manufactureros de escala de cien mil millones. Los circuitos integrados se ordenan con lógica, memoria y encapsulado avanzado al norte de Oriental Chip Port, procesos especiales y equipos y materiales al sur, y diseño junto al lago."
+  },
+  "2026-11-18-hq": {
+   "type": "Reconocimiento",
+   "title": "Tanda 43 de certificados de sede: 30 sedes regionales y 15 centros de I+D",
+   "place": "Toda la ciudad",
+   "amount": "45 empresas",
+   "summary": "Siete fueron creadas por empresas del Fortune Global 500, entre ellas Costa Coffee (Reino Unido) y Arla Foods (Dinamarca), que establecieron sede para China. El reconocimiento de sede o de centro de I+D es la credencial clave para acceder a facilidades de talento, aduanas y financiación en Shanghái."
+  },
+  "2026-11-07-3m": {
+   "type": "Anuncio",
+   "title": "3M China abrirá en Shanghái un laboratorio de aplicaciones de centro de datos en el primer trimestre de 2027",
+   "place": "Shanghái",
+   "amount": "primer trimestre de 2027",
+   "summary": "El presidente de 3M China, Henry Ding, lo anunció durante la novena CIIE. En paralelo, un estudio de KPMG reveló que el 64 % de las multinacionales encuestadas localizan la logística de su cadena de suministro y el 47 % localizan la I+D."
+  },
+  "2026-11-bio-bgi": {
+   "type": "Inauguración",
+   "title": "BeiGene abre un centro de innovación en Zhangjiang",
+   "place": "Pudong · Zhangjiang",
+   "amount": "centro de I+D",
+   "summary": "La compañía oncológica global BeiGene inauguró oficialmente su centro de innovación de Shanghái en Zhangjiang, ampliando su I+D y su colaboración clínica en la ciudad y repartiendo funciones con su base productiva existente."
+  },
+  "2026-11-robot-lab": {
+   "type": "Presentación",
+   "title": "El instituto de robots humanoides de la Universidad de Shanghái abre un laboratorio en Zhangjiang",
+   "place": "Pudong · Zhangjiang",
+   "amount": "plataforma conjunta",
+   "summary": "Centrado en robots humanoides de uso especial, esta plataforma cofinanciada por una universidad se suma al mapa de IA encarnada de Zhangjiang. Pudong ya alberga más de 100 empresas clave de IA encarnada y más de 800 de modelos verticales."
+  },
+  "2026-10-boehringer": {
+   "type": "Inauguración",
+   "title": "Boehringer Ingelheim abre en Zhangjiang su centro de I+D para China",
+   "place": "Pudong · Zhangjiang",
+   "amount": "centro de I+D",
+   "summary": "La farmacéutica alemana inauguró su centro de I+D para China en Zhangjiang. Los equipos chinos participan ya en todos los estudios clínicos pivotales de la compañía y en más del 70 % de los programas tempranos, lo que sitúa a China al nivel de Estados Unidos y Europa."
+  },
+  "2026-09-24-danobat": {
+   "type": "Instalación",
+   "title": "La española Danobat instala en Xinzhuang su sede para Asia-Pacífico y una base productiva",
+   "place": "Minhang · Parque Industrial de Xinzhuang",
+   "amount": "100 millones de CNY",
+   "summary": "100 millones de CNY para una sede para Asia-Pacífico, una base de I+D y fabricación y una plataforma tecnológica pública abierta. El suelo se adjudicó el 23 de septiembre y la licencia de obra se emitió al día siguiente —«licencia con la adjudicación»—, en complemento con Top Numerical Control, al otro lado de la calle."
+  },
+  "2026-09-15-elsewedy": {
+   "type": "En operación",
+   "title": "La egipcia Elsewedy Electric abre su sede para China en Hongqiao Sur",
+   "place": "Minhang · Hongqiao Sur",
+   "amount": "6 meses hasta operar",
+   "summary": "Primera plataforma de sede en China del líder energético egipcio, planteada como centro de compras, plataforma de desarrollo de proveedores y puerta al comercio transfronterizo. Seis meses desde el primer contacto hasta la operación, atraída por un hub con aeropuerto y estación de tren a diez minutos."
+  },
+  "2026-09-straumann": {
+   "type": "Plena producción",
+   "title": "La primera base exterior de la suiza Straumann alcanza plena producción en Xinzhuang",
+   "place": "Minhang · Parque Industrial de Xinzhuang",
+   "amount": "primera base exterior",
+   "summary": "Tercera base del grupo y primera de construcción propia fuera de Suiza, envió más de un millón de implantes durante el año. De la obra a la puesta en marcha y la validación pasaron poco más de dos años, lo que la compañía califica como el aterrizaje más rápido de un dispositivo médico extranjero de gama alta."
+  },
+  "2026-07-minhang-energy": {
+   "type": "Datos",
+   "title": "Minhang suma 39 proyectos energéticos en el primer semestre, casi 5.000 millones de CNY",
+   "place": "Distrito de Minhang",
+   "amount": "39 proyectos / unos 5.000 millones",
+   "summary": "Singularity Energy, el mayor proveedor chino de almacenamiento para industria y comercio, construye en Minhang su sede de energía integrada para el delta del Yangtsé: 76 días del primer contacto a la instalación. La industria energética de Minhang superó los 17.000 millones de CNY en 2025, con 220 empresas de escala."
+  },
+  "2026-06-29-sjsemi": {
+   "type": "Primera piedra",
+   "title": "SJSemi inicia en Lingang su planta 3DIC con 10.000 millones de CNY en la primera fase",
+   "place": "Nueva Área de Lingang",
+   "amount": "10.000 millones de CNY",
+   "summary": "Apunta a la producción en serie de 3DIC para computación de alto rendimiento, IA y centros de datos. En paralelo, el proyecto de Jiangyin celebró su ceremonia de inicio en mayo y coronó su nave principal en noviembre, avanzando en capacidad y tecnología por dos frentes."
+  },
+  "2026-04-17-ivoclar": {
+   "type": "Firma",
+   "title": "Ivoclar firma suelo en Xinzhuang con 10 millones de USD en la primera fase",
+   "place": "Minhang · Parque Industrial de Xinzhuang",
+   "amount": "10 millones de USD",
+   "summary": "La empresa dental centenaria traslada por primera vez fuera de Europa su fabricación nuclear y construye líneas automatizadas de materiales de obturación y adhesivos para odontología restauradora, preventiva y estética."
+  },
+  "2026-02-zeiss": {
+   "type": "Primera piedra",
+   "title": "ZEISS adelanta la obra de su campus sede para China, 1.200 millones de CNY",
+   "place": "Shanghái",
+   "amount": "1.200 millones de CNY",
+   "summary": "Es la mayor inversión individual en infraestructura de ZEISS en China. Su responsable para China afirmó que el país se ha convertido en el mayor mercado mundial de la compañía y que la mano de obra cualificada de Shanghái sostiene la expansión en salud, IA y fabricación avanzada."
+  }
+ }
+}

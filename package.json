@@ -2,5 +2,16 @@
   "dependencies": {
     "opencc-js": "^1.4.2",
     "wrangler": "^4.171.0"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "name": "shanghai-entry",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/i18n.js build && node scripts/build-dist.js && node scripts/seo.js",
+    "news": "node scripts/collect-news.js && node scripts/translate-news.js && npm run build",
+    "deploy": "node scripts/deploy-cf.js"
   }
 }

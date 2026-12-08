@@ -166,6 +166,7 @@ async function main() {
   const created = await api('/broadcasts', {
     audience_id: audience,
     from,
+    reply_to: process.env.RESEND_REPLY_TO || 'hello@shanghaientry.com',
     subject,
     html,
     name: 'digest-' + (data.updated || '').replace(/-/g, '')

@@ -41,7 +41,42 @@ for (const d of DIRS) {
 fs.writeFileSync(path.join(DIST, 'robots.txt'),
   'User-agent: *\nAllow: /\n\n# 待域名确定后启用 Sitemap\n');
 
+/* ---------- 静态资源版本号 ----------
+   data/news.js、assets/*.js|css 的缓存头较长（边缘/浏览器可存 4h~7d），
+   内容一更新，老访客会继续用旧文件——这正是「数据已更新但页面没变」的原因。
+   这里按内容算哈希，把 ?v=xxx 写进每张页面的本地引用：
+   内容变 → 地址变 → 立刻拿到新文件；内容没变 → 地址不变 → 继续吃缓存。 */
+const crypto = require('crypto');
+function listFiles(dir, exts) {
+  let out = [];
+  if (!fs.existsSync(dir)) return out;
+  for (const n of fs.readdirSync(dir)) {
+    const p = path.join(dir, n);
+    const st = fs.statSync(p);
+    if (st.isDirectory()) out = out.concat(listFiles(p, exts));
+    else if (exts.some(e => n.endsWith(e))) out.push(p);
+  }
+  return out;
+}
+const hash = crypto.createHash('md5');
+listFiles(path.join(DIST, 'assets'), ['.css', '.js'])
+  .concat(listFiles(path.join(DIST, 'data'), ['.js']))
+  .sort()
+  .forEach(p => { hash.update(path.relative(DIST, p)); hash.update(fs.readFileSync(p)); });
+const VERSION = hash.digest('hex').slice(0, 10);
+
+let stamped = 0;
+for (const f of listFiles(DIST, ['.html'])) {
+  const before = fs.readFileSync(f, 'utf8');
+  const after = before.replace(
+    /((?:\.\.\/)?(?:assets|data)\/[A-Za-z0-9._\-\/]+\.(?:css|js))(?=["'])/g,
+    (m) => m + '?v=' + VERSION
+  );
+  if (after !== before) { fs.writeFileSync(f, after); stamped++; }
+}
+
 console.log('dist ready:', DIST, '|', files, 'files copied');
+console.log('asset version:', VERSION, '| stamped', stamped, 'pages');
 
 // 自检：dist 里不该出现 src / i18n / scripts
 const leaked = fs.readdirSync(DIST).filter(n => ['src', 'i18n', 'scripts'].includes(n));

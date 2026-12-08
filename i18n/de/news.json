@@ -71,9 +71,9 @@
   "01　数据与页面分离": "01 · Daten und Seite getrennt",
   "所有条目存在 <code>data/news.js</code>，页面只负责渲染。新增一条动态＝往数组里加一个对象，五秒完成。": "Alle Einträge liegen in <code>data/news.js</code>, die Seite übernimmt nur die Darstellung. Eine neue Meldung bedeutet: ein Objekt zum Array hinzufügen – in fünf Sekunden erledigt.",
   "02　每天增量补入": "02 · Tägliche Ergänzung",
-  "按日从官方渠道核对当日新项目，补入日期、阶段、规模与来源。近 7 天的条目在信息流中带红点标记。": "Täglich werden neue Projekte über offizielle Kanäle geprüft und mit Datum, Phase, Umfang und Quelle ergänzt. Einträge der letzten sieben Tage sind im Informationsstrom mit einem roten Punkt markiert.",
   "03　统计自动重算": "03 · Automatische Neuberechnung der Statistik",
   "收录总数、近 30 天条数、覆盖区域、外资项目数与各分组条数，全部由脚本按日期实时计算，不会出现数字对不上的情况。": "Gesamtzahl, Anzahl der letzten 30 Tage, abgedeckte Regionen, Zahl der Auslandsprojekte und Gruppenzahlen werden vollständig skriptgesteuert nach Datum berechnet; Abweichungen in den Zahlen treten nicht auf.",
   "04　可筛选可分享": "04 · Filterbar und teilbar",
-  "支持按产业与区域双维筛选，并可用 <code>news.html?ind=bio&amp;area=minhang</code> 这样的链接直接分享某个细分视图。": "Die Filterung erfolgt zweidimensional nach Branche und Region; über einen Link wie <code>news.html?ind=bio&amp;area=minhang</code> lässt sich eine bestimmte Ansicht direkt teilen."
+  "支持按产业与区域双维筛选，并可用 <code>news.html?ind=bio&amp;area=minhang</code> 这样的链接直接分享某个细分视图。": "Die Filterung erfolgt zweidimensional nach Branche und Region; über einen Link wie <code>news.html?ind=bio&amp;area=minhang</code> lässt sich eine bestimmte Ansicht direkt teilen.",
+  "按日从官方渠道核对当日新项目，补入日期、阶段、规模与来源。近 7 天的条目在信息流中带「新」标记。": "Neue Projekte werden täglich gegen offizielle Quellen geprüft und um Datum, Phase, Größe und Quelle ergänzt. Einträge der letzten sieben Tage tragen im Feed ein NEU."
 }

@@ -70,11 +70,22 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: npx wrangler pages deploy dist --project-name shanghai-entry --branch main
 
+      - name: 邮件提醒订阅者
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          RESEND_AUDIENCE_ID: ${{ secrets.RESEND_AUDIENCE_ID }}
+          RESEND_FROM: ${{ secrets.RESEND_FROM }}
+        run: |
+          if [ -z "$RESEND_API_KEY" ]; then
+            echo "::warning::未配置 RESEND_API_KEY，跳过订阅邮件（订阅表单仍会记录名单）。"
+          fi
+          node scripts/send-digest.js
+
       - name: 回写数据到仓库
         run: |
           git config user.name "shanghaientry-bot"
           git config user.email "bot@shanghaientry.com"
-          git add data/news.js i18n/news
+          git add data/news.js i18n/news data/digest-sent.json
           if git diff --staged --quiet; then
             echo "没有新条目，跳过提交"
           else

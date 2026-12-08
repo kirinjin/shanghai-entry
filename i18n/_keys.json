@@ -27,6 +27,34 @@
       "index"
     ]
   },
+  "邮箱地址": {
+    "kind": "attr",
+    "count": 18,
+    "pages": [
+      "index",
+      "channels",
+      "industry",
+      "parks",
+      "news",
+      "departments",
+      "roadmap",
+      "contact"
+    ]
+  },
+  "直接联系": {
+    "kind": "attr",
+    "count": 17,
+    "pages": [
+      "index",
+      "channels",
+      "industry",
+      "parks",
+      "news",
+      "departments",
+      "roadmap",
+      "contact"
+    ]
+  },
   "Shanghai Entry | 投资上海：宣传渠道、产业投资、载体园区与对接部门": {
     "kind": "text",
     "count": 1,
@@ -134,7 +162,7 @@
   },
   "预约顾问": {
     "kind": "text",
-    "count": 16,
+    "count": 24,
     "pages": [
       "index",
       "channels",
@@ -176,11 +204,16 @@
   },
   "预约顾问 <span class=\"arw\">→</span>": {
     "kind": "rich",
-    "count": 3,
+    "count": 11,
     "pages": [
       "index",
+      "channels",
+      "industry",
+      "parks",
+      "news",
       "departments",
-      "roadmap"
+      "roadmap",
+      "contact"
     ]
   },
   "由独立顾问团队运营 · 与任何政府部门无隶属或授权关系": {
@@ -860,6 +893,104 @@
     "count": 1,
     "pages": [
       "index"
+    ]
+  },
+  "订阅投资动态": {
+    "kind": "text",
+    "count": 9,
+    "pages": [
+      "index",
+      "channels",
+      "industry",
+      "parks",
+      "news",
+      "departments",
+      "roadmap",
+      "contact"
+    ]
+  },
+  "每有新项目上线，我们发一封摘要到你的邮箱。": {
+    "kind": "text",
+    "count": 9,
+    "pages": [
+      "index",
+      "channels",
+      "industry",
+      "parks",
+      "news",
+      "departments",
+      "roadmap",
+      "contact"
+    ]
+  },
+  "订阅": {
+    "kind": "text",
+    "count": 9,
+    "pages": [
+      "index",
+      "channels",
+      "industry",
+      "parks",
+      "news",
+      "departments",
+      "roadmap",
+      "contact"
+    ]
+  },
+  "已订阅，新动态会第一时间发到你的邮箱。": {
+    "kind": "text",
+    "count": 9,
+    "pages": [
+      "index",
+      "channels",
+      "industry",
+      "parks",
+      "news",
+      "departments",
+      "roadmap",
+      "contact"
+    ]
+  },
+  "邮箱格式不对，请检查后重试。": {
+    "kind": "text",
+    "count": 9,
+    "pages": [
+      "index",
+      "channels",
+      "industry",
+      "parks",
+      "news",
+      "departments",
+      "roadmap",
+      "contact"
+    ]
+  },
+  "订阅失败，请稍后再试。": {
+    "kind": "text",
+    "count": 9,
+    "pages": [
+      "index",
+      "channels",
+      "industry",
+      "parks",
+      "news",
+      "departments",
+      "roadmap",
+      "contact"
+    ]
+  },
+  "只用于发送投资动态，可随时退订。": {
+    "kind": "text",
+    "count": 9,
+    "pages": [
+      "index",
+      "channels",
+      "industry",
+      "parks",
+      "news",
+      "departments",
+      "roadmap",
+      "contact"
     ]
   },
   "为境外投资者梳理上海的投资促进渠道与政务对接路径，并提供本地落地执行支持。内容依据政府公开信息整理，供决策参考。": {
@@ -3530,9 +3661,10 @@
   },
   "松江区": {
     "kind": "text",
-    "count": 1,
+    "count": 2,
     "pages": [
-      "parks"
+      "parks",
+      "news"
     ]
   },
   "松江经开区 · 6G 信通智谷": {
@@ -3565,9 +3697,10 @@
   },
   "奉贤区": {
     "kind": "text",
-    "count": 2,
+    "count": 3,
     "pages": [
-      "parks"
+      "parks",
+      "news"
     ]
   },
   "东方美谷": {
@@ -3699,9 +3832,10 @@
   },
   "金山区": {
     "kind": "text",
-    "count": 1,
+    "count": 2,
     "pages": [
-      "parks"
+      "parks",
+      "news"
     ]
   },
   "上海化学工业经济技术开发区": {
@@ -4536,7 +4670,7 @@
       "news"
     ]
   },
-  "按日从官方渠道核对当日新项目，补入日期、阶段、规模与来源。近 7 天的条目在信息流中带红点标记。": {
+  "按日从官方渠道核对当日新项目，补入日期、阶段、规模与来源。近 7 天的条目在信息流中带「新」标记。": {
     "kind": "text",
     "count": 1,
     "pages": [
@@ -6786,13 +6920,6 @@
   },
   "<b>独立性声明 / Independence</b> 本站由独立顾问团队运营，与任何政府部门、园区开发主体均无隶属、授权或代理关系。文中政府信息、政策口径与联系方式均取自公开渠道，仅供参考；最终审批权与解释权归相关主管部门。我们不代行政府职能，也不以政府名义对外承诺任何事项。 <br><span class=\"en\">Independent advisory. Not affiliated with, authorised by, or acting on behalf of any government authority or development zone. All government information is compiled from public sources.</span>": {
     "kind": "rich",
-    "count": 1,
-    "pages": [
-      "contact"
-    ]
-  },
-  "直接联系": {
-    "kind": "text",
     "count": 1,
     "pages": [
       "contact"

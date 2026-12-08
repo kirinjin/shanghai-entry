@@ -42,14 +42,71 @@
   var IND = SITE.independence;
   var footer = document.querySelector('.site-footer .wrap');
   var fbottom = document.querySelector('.footer-bottom');
-  if (IND && footer && fbottom && !footer.querySelector('.footer-indep')) {
+  if (IND && fbottom && fbottom.parentNode && !document.querySelector('.footer-indep')) {
     var label = LANG === 'zh-hans' || LANG === 'zh-hant' ? '独立性声明' : 'Independence';
     var body = pick(IND);
     var p = document.createElement('p');
     p.className = 'footer-indep';
     p.innerHTML = '<b>' + label + '</b>　' + body;
-    footer.insertBefore(p, fbottom);
+    fbottom.parentNode.insertBefore(p, fbottom);
   }
+
+  /* ---------- 悬浮联系按钮 ---------- */
+  var fab = document.getElementById('cFab');
+  var fabBtn = document.getElementById('cFabBtn');
+  if (fab && fabBtn) {
+    var setFab = function (open) {
+      fab.classList.toggle('is-open', open);
+      fabBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    };
+    fabBtn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      setFab(!fab.classList.contains('is-open'));
+    });
+    document.addEventListener('click', function (e) {
+      if (!fab.contains(e.target)) setFab(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') setFab(false);
+    });
+  }
+
+  /* ---------- 邮件订阅 ---------- */
+  var subForms = Array.prototype.slice.call(document.querySelectorAll('.sub-form'));
+  subForms.forEach(function (form) {
+    var input = form.querySelector('.sub-input');
+    var btn = form.querySelector('.sub-btn');
+    var host = form.parentNode;
+    var msgs = Array.prototype.slice.call(host.querySelectorAll('.sub-msg'));
+    var show = function (state) {
+      msgs.forEach(function (m) {
+        m.classList.toggle('is-on', m.getAttribute('data-state') === state);
+      });
+    };
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var email = (input.value || '').trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { show('err'); input.focus(); return; }
+      btn.disabled = true;
+      fetch('/api/subscribe', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ email: email })
+      })
+        .then(function (r) {
+          return r.json().catch(function () { return {}; }).then(function (j) {
+            return { ok: r.ok && j.ok !== false, status: r.status };
+          });
+        })
+        .then(function (res) {
+          if (res.ok) { show('ok'); form.reset(); }
+          else if (res.status === 400) show('err');
+          else show('fail');
+        })
+        .catch(function () { show('fail'); })
+        .then(function () { btn.disabled = false; });
+    });
+  });
 
   /* park filter */
   var grid = document.getElementById('parkGrid');

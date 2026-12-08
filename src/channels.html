@@ -337,6 +337,30 @@
 
 <footer class="site-footer">
   <div class="wrap">
+    <div class="footer-contact">
+      <div class="fc-info">
+        <h5>直接联系</h5>
+        <div class="fc-rows">
+          <div class="fc-row"><span>WhatsApp</span><b><a data-site="whatsapp" href="#">—</a></b></div>
+          <div class="fc-row"><span>Email</span><b><a data-site="email" href="#">—</a></b></div>
+          <div class="fc-row"><span>WeChat</span><b data-site="wechat">—</b></div>
+        </div>
+      </div>
+      <div class="fc-sub">
+        <h5>订阅投资动态</h5>
+        <p>每有新项目上线，我们发一封摘要到你的邮箱。</p>
+        <form class="sub-form" novalidate>
+          <input class="sub-input" type="email" name="email" placeholder="邮箱地址" aria-label="邮箱地址" autocomplete="email" required>
+          <button class="sub-btn" type="submit">订阅</button>
+        </form>
+        <p class="sub-msg" data-state="ok">已订阅，新动态会第一时间发到你的邮箱。</p>
+        <p class="sub-msg" data-state="err">邮箱格式不对，请检查后重试。</p>
+        <p class="sub-msg" data-state="fail">订阅失败，请稍后再试。</p>
+        <p class="fc-note">只用于发送投资动态，可随时退订。</p>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">
         <strong>Shanghai Entry</strong>
@@ -379,6 +403,19 @@
     </div>
   </div>
 </footer>
+
+<div class="c-fab" id="cFab">
+  <div class="c-fab-panel" id="cFabPanel" role="dialog" aria-label="直接联系">
+    <div class="c-fab-row"><span>WhatsApp</span><b><a data-site="whatsapp" href="#">—</a></b></div>
+    <div class="c-fab-row"><span>Email</span><b><a data-site="email" href="#">—</a></b></div>
+    <div class="c-fab-row"><span>WeChat</span><b data-site="wechat">—</b></div>
+    <a class="c-fab-cta" href="contact.html">预约顾问 <span class="arw">→</span></a>
+  </div>
+  <button class="c-fab-btn" id="cFabBtn" type="button" aria-expanded="false" aria-controls="cFabPanel">
+    预约顾问
+  </button>
+</div>
+
 
 <script src="data/site.js"></script>
 <script src="assets/main.js"></script>

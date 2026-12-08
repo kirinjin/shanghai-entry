@@ -64,6 +64,12 @@
       ? { place: '위치', scale: '규모', source: '출처', n: '건' }
       : { place: 'Location', scale: 'Scale', source: 'Source', n: '' };
   if (L10N && L10N.labels) Object.keys(L10N.labels).forEach(function (k) { L[k] = L10N.labels[k]; });
+  var NW = L.nw || (LANG.indexOf('zh') === 0 ? '新'
+    : LANG.indexOf('ja') === 0 ? '新着'
+      : LANG.indexOf('ko') === 0 ? '신규'
+        : LANG.indexOf('de') === 0 ? 'NEU'
+          : LANG.indexOf('es') === 0 ? 'NUEVO'
+            : LANG.indexOf('pt') === 0 ? 'NOVO' : 'NEW');
   var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
   function key(d) { return d.length === 7 ? d + '-01' : d; }
@@ -136,6 +142,7 @@
         '<div class="news-head">' +
         '<span class="ntag ntag--' + (TYPE_CLASS[it.type] || 'build') + '">' + esc(it.typeLabel || it.type) + '</span>' +
         (it.foreign ? '<span class="ntag ntag--foreign">外资</span>' : '') +
+        (fresh ? '<span class="ntag ntag--new">' + esc(NW) + '</span>' : '') +
         '<span class="nind">' + esc(IND[it.ind] || '') + '</span>' +
         '</div>' +
         '<h4>' + esc(it.title) + '</h4>' +

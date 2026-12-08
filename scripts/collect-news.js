@@ -146,6 +146,32 @@ function parseSerperDate(s, fallback) {
   return fallback;
 }
 
+/* 搜索结果里的 source 有时直接是域名，换成站上已经在用的媒体名 */
+const SOURCE_ALIAS = {
+  'parkworld.net': '园区世界',
+  'thepaper.cn': '澎湃新闻',
+  'm.thepaper.cn': '澎湃新闻',
+  'xinmin.cn': '新民晚报',
+  'wap.xinmin.cn': '新民晚报',
+  'jfdaily.com.cn': '上观新闻',
+  'www.jfdaily.com.cn': '上观新闻',
+  'sina.com.cn': '新浪财经',
+  'finance.sina.com.cn': '新浪财经',
+  'sohu.com': '搜狐',
+  'm.sohu.com': '搜狐',
+  '163.com': '网易',
+  'thepaper': '澎湃新闻'
+};
+
+function cleanSource(raw, url) {
+  let v = String(raw || '').replace(/\s+/g, '').trim();
+  const looksDomain = !v || /^https?:\/\//i.test(v) || /^[\w.-]+\.(com|cn|net|org|gov)(\.cn)?$/i.test(v);
+  if (!looksDomain) return v;
+  let host = '';
+  try { host = new URL(url).hostname.toLowerCase().replace(/^www\./, ''); } catch { /* ignore */ }
+  return SOURCE_ALIAS[host] || SOURCE_ALIAS[String(raw || '').toLowerCase()] || (host ? host.replace(/\.[a-z.]+$/, '') : '媒体报道');
+}
+
 async function fetchSerper(query, days = 7) {
   if (!SERPER_KEY) return [];
   const res = await fetch('https://google.serper.dev/news', {
@@ -161,7 +187,7 @@ async function fetchSerper(query, days = 7) {
     title: String(n.title || '').replace(/\s*[-–|]\s*[^-–|]{2,20}$/, '').trim(),
     url: n.link,
     date: parseSerperDate(n.date, today),
-    source: (n.source || '媒体报道').replace(/\s+/g, ''),
+    source: cleanSource(n.source, n.link),
     snippet: (n.snippet || '').replace(/\s+/g, ' ').trim()
   })).filter((x) => x.title && x.url);
 }

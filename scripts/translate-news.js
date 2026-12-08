@@ -119,6 +119,7 @@ async function translateItem(item, langs) {
 - amount 是投资额或用地规模，原文为空则返回空字符串。
 - 品牌「投资上海」译作 Invest Shanghai。
 - 不要在译文里出现任何汉字（繁體中文和日本語除外）。
+- 原文里的中文口号、活动名、栏目名、板块名（如「商旅临距离」「文商旅体」）必须意译或音译成目标语言，**绝对不能原样保留汉字**。
 
 返回 JSON，键是语言代码，值含 title/summary/place/amount。`;
 
@@ -133,14 +134,43 @@ ${Object.entries(langs).map(([k, v]) => `- ${k}: ${v}`).join('\n')}`;
 
   const out = await chat([{ role: 'system', content: sys }, { role: 'user', content: user }], 2400);
 
+  const cjkOf = (rec) => (String(rec.title) + String(rec.summary) + String(rec.place)).match(/[\u4e00-\u9fff]/g);
+
   // 校验：非中日语言不得残留汉字
+  const bad = [];
   for (const lang of Object.keys(langs)) {
     const rec = out[lang];
-    if (!rec || !rec.title) throw new Error('缺少 ' + lang + ' 译文');
-    if (lang !== 'zh-hant' && lang !== 'ja') {
-      const cjk = (String(rec.title) + String(rec.summary) + String(rec.place)).match(/[\u4e00-\u9fff]/g);
-      if (cjk) throw new Error(lang + ' 译文含汉字：' + cjk.slice(0, 5).join(''));
+    if (!rec || !rec.title) { bad.push({ lang, why: '缺少译文' }); continue; }
+    if (lang === 'zh-hant' || lang === 'ja') continue;
+    const cjk = cjkOf(rec);
+    if (cjk) bad.push({ lang, why: cjk.slice(0, 6).join('') });
+  }
+  if (!bad.length) return out;
+
+  // 只对不合格的语言重译一次，而不是整条报废
+  console.log('    重译 ' + bad.map((b) => b.lang + '(' + b.why + ')').join(' / '));
+  const fix = await chat([
+    { role: 'system', content: sys },
+    {
+      role: 'user',
+      content: user +
+        '\n\n上一次输出在这些语言里残留了汉字，必须改成目标语言：' +
+        bad.map((b) => `${b.lang}（违规字符：${b.why}）`).join('；') +
+        '\n中文口号、活动名、栏目名一律意译或音译，不得保留任何汉字。'
     }
+  ], 2400);
+
+  for (const b of bad) {
+    const rec = fix[b.lang];
+    if (!rec || !rec.title) continue;
+    if (b.lang !== 'zh-hant' && b.lang !== 'ja' && cjkOf(rec)) continue;
+    out[b.lang] = rec;
+  }
+
+  const missing = Object.keys(langs).filter((l) => !out[l] || !out[l].title);
+  if (missing.length) {
+    console.log('    ::warning:: 这些语言重译后仍不达标，本条按缺失处理：' + missing.join(','));
+    missing.forEach((l) => delete out[l]);
   }
   return out;
 }
@@ -260,7 +290,9 @@ async function main() {
   for (const it of todo) {
     try {
       const tr = await translateItem(it, LANGS);
+      const skipped = [];
       for (const lang of Object.keys(LANGS)) {
+        if (!tr[lang]) { skipped.push(lang); continue; }
         files[lang].items[it.id] = {
           type: TYPE_MAP[it.type]?.[lang] || it.type,
           title: tr[lang].title,
@@ -270,7 +302,7 @@ async function main() {
         };
       }
       ok++;
-      console.log(`  ✓ ${it.id} ${it.title.slice(0, 30)}`);
+      console.log(`  ✓ ${it.id} ${it.title.slice(0, 30)}` + (skipped.length ? `（缺 ${skipped.join(',')}）` : ''));
       await sleep(400);
     } catch (e) {
       fail++;
@@ -280,7 +312,12 @@ async function main() {
 
   for (const lang of Object.keys(LANGS)) saveLangFile(lang, files[lang]);
   console.log(`\n完成：成功 ${ok} 条，失败 ${fail} 条`);
-  if (fail) process.exit(1);
+  // 单条失败不再阻断整条流水线：还有成功的条目就照常发布，全部失败才中止
+  if (fail && ok === 0) {
+    console.log('::error:: 全部条目翻译失败，中止发布');
+    process.exit(1);
+  }
+  if (fail) console.log(`::warning:: ${fail} 条翻译失败已跳过，其余条目正常发布`);
 }
 
 main().catch((e) => { console.error('翻译失败：' + e.message); process.exit(1); });

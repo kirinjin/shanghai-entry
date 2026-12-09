@@ -40,7 +40,10 @@
     "浦东发布": "Pudong Release",
     "澎湃新闻": "澎湃新闻",
     "新民晚报": "新民晚报",
-    "经济观察网": "经济观察网"
+    "经济观察网": "经济观察网",
+    "观点网": "观点网",
+    "投影时代": "投影时代",
+    "园区世界": "园区世界"
   },
   "items": {
     "2026-12-01-yanshan": {
@@ -245,6 +248,27 @@
       "place": "Pudong New Area · China (Shanghai) Pilot Free Trade Zone",
       "amount": "",
       "summary": "Shiseido announced that its Shanghai plant will cease production at the end of December 2026, with manufacturing transferred to global factories and local contract manufacturers; the China R&D center in the same park will not stop operating and will seek a new site in Shanghai, expected to open in the second half of 2027 to attract local talent, expand external collaboration and strengthen basic and applied research."
+    },
+    "2026-12-09-639508html": {
+      "type": "Construction start",
+      "title": "Semir's Shanghai HALOOO industrial project raises investment to RMB 1.5 billion, completion targeted for late 2026",
+      "place": "Minhang District · Wujing",
+      "amount": "RMB 1.5 billion",
+      "summary": "Semir's Shanghai HALOOO industrial project in Wujing, Minhang District, raises its total investment from RMB 1.006 billion to RMB 1.5 billion, covers 75 mu and expands total floor area from about 172,000 to 220,000 square meters, with underground space growing to 68,000 square meters for new parking, equipment rooms and storage. Construction began in September 2023 and the main structure topped out in August 2025; positioned as Semir's Shanghai international operations center, it will house the international, fashion and entrepreneurship headquarters."
+    },
+    "2026-12-09-86835shtml": {
+      "type": "Landing",
+      "title": "Zhouming Technology Opens East China HQ with Wholly-Owned Shanghai Subsidiary",
+      "place": "Shanghai · Other",
+      "amount": "Registered capital: RMB 50 million",
+      "summary": "Shanghai Zhouming Technology Co., Ltd., a wholly-owned subsidiary of Zhouming Technology, has been officially established with a registered capital of RMB 50 million, 100% owned by Zhouming Technology. Its business covers the sale of display devices and semiconductor lighting devices. The subsidiary has also opened its East China headquarters, serving as a regional technology hub, focusing on Mini/Micro LED displays and AI-powered light display solutions, and has put into use a 27-meter 16K transparent giant screen."
+    },
+    "2026-12-07-857f37661a": {
+      "type": "Signing",
+      "title": "Oubo Air Conditioning East China HQ R&D and Manufacturing Base Project Signed",
+      "place": "Shanghai",
+      "amount": "",
+      "summary": "On December 7, 2026, the signing ceremony for the construction project of Oubo Air Conditioning's East China headquarters R&D and manufacturing base was held in Shanghai, marking the project's entry into the substantive advancement stage. The base will be built around R&D innovation, intelligent manufacturing and green development, creating a modern industrial base integrating R&D, production, sales and service to complete the company's national strategic layout and enhance its R&D and manufacturing capabilities."
     }
   }
 }

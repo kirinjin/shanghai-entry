@@ -40,7 +40,10 @@
     "浦东发布": "Pudong Veröffentlichung",
     "澎湃新闻": "澎湃新闻",
     "新民晚报": "新民晚报",
-    "经济观察网": "经济观察网"
+    "经济观察网": "经济观察网",
+    "观点网": "观点网",
+    "投影时代": "投影时代",
+    "园区世界": "园区世界"
   },
   "labels": {
     "place": "Ort",
@@ -252,6 +255,27 @@
       "place": "Bezirk Pudong · Pilot-Freihandelszone China (Shanghai)",
       "amount": "",
       "summary": "Shiseido hat angekündigt, die Produktion im Shanghaier Werk Ende Dezember 2026 einzustellen und die Fertigung an globale Werke sowie an lokale Auftragsfertiger zu verlagern; das chinesische F&E-Zentrum im selben Park wird den Betrieb nicht einstellen, sondern in Shanghai einen neuen Standort suchen und voraussichtlich in der zweiten Jahreshälfte 2027 den Betrieb aufnehmen, um lokale Talente zu gewinnen, die externe Zusammenarbeit auszuweiten und die Grundlagen- und Anwendungsforschung zu stärken."
+    },
+    "2026-12-09-639508html": {
+      "type": "Baubeginn",
+      "title": "Semir erhöht Investition in Shanghaier HALOOO-Industrieprojekt auf 1,5 Mrd. Yuan – Fertigstellung Ende 2026 geplant",
+      "place": "Bezirk Minhang · Wujing",
+      "amount": "1,5 Mrd. Yuan",
+      "summary": "Das von Semir im Stadtbezirk Minhang, Ortsteil Wujing, in Shanghai entwickelte HALOOO-Industrieprojekt erhöht die Gesamtinvestition von 1,006 Mrd. auf 1,5 Mrd. Yuan, umfasst 75 Mu und erweitert die gesamte Bruttogeschossfläche von rund 172.000 auf 220.000 Quadratmeter, davon die unterirdische Fläche auf 68.000 Quadratmeter mit zusätzlichen Parkgaragen, Technikräumen und Lagerflächen. Der Baubeginn war im September 2023, im August 2025 wurde der Rohbau fertiggestellt; das Projekt ist als internationales Betriebszentrum von Semir in Shanghai positioniert und beherbergt die internationale Zentrale, die Modezentrale und die Gründerzentrale."
+    },
+    "2026-12-09-86835shtml": {
+      "type": "Ansiedlung",
+      "title": "Zhouming Technology eröffnet Ostchina-Zentrale mit hundertprozentiger Tochtergesellschaft in Shanghai",
+      "place": "Shanghai · Sonstige",
+      "amount": "Registriertes Kapital: 50 Millionen Yuan",
+      "summary": "Die hundertprozentige Tochtergesellschaft von Zhouming Technology, die Shanghai Zhouming Technology Co., Ltd., wurde offiziell gegründet. Das registrierte Kapital beträgt 50 Millionen Yuan, und die Gesellschaft befindet sich zu 100 % im Besitz von Zhouming Technology. Das Geschäft umfasst den Verkauf von Displaykomponenten und Halbleiterbeleuchtungskomponenten. Die Tochtergesellschaft hat gleichzeitig ihre Ostchina-Zentrale eröffnet, die als regionaler Technologie-Hub fungiert, mit Schwerpunkt auf Mini/Micro-LED-Displays und KI-gestützten Lichtdisplay-Lösungen, und hat einen 27 Meter großen transparenten 16K-Riesenschirm in Betrieb genommen."
+    },
+    "2026-12-07-857f37661a": {
+      "type": "Vertragsunterzeichnung",
+      "title": "Vertrag für Forschungs-, Entwicklungs- und Produktionsstandort der Oubo-Zentrale Ostchina unterzeichnet",
+      "place": "Shanghai",
+      "amount": "",
+      "summary": "Am 7. Dezember 2026 fand in Shanghai die Unterzeichnungszeremonie für das Bauprojekt des Forschungs-, Entwicklungs- und Produktionsstandorts der Oubo-Zentrale für Ostchina statt, womit das Projekt in die Phase der konkreten Umsetzung eintritt. Der Standort wird in den Bereichen Forschungs- und Entwicklungsinnovation, intelligente Fertigung und nachhaltige Entwicklung errichtet und als moderne Industriebasis gestaltet, die Forschung und Entwicklung, Produktion, Vertrieb und Service vereint, um die nationale strategische Aufstellung des Unternehmens zu vervollständigen und die Forschungs-, Entwicklungs- und Fertigungskapazitäten zu stärken."
     }
   }
 }

@@ -40,7 +40,10 @@
     "浦东发布": "Publicação de Pudong",
     "澎湃新闻": "澎湃新闻",
     "新民晚报": "新民晚报",
-    "经济观察网": "经济观察网"
+    "经济观察网": "经济观察网",
+    "观点网": "观点网",
+    "投影时代": "投影时代",
+    "园区世界": "园区世界"
   },
   "labels": {
     "place": "Local",
@@ -252,6 +255,27 @@
       "place": "Distrito de Pudong · Zona Piloto de Livre Comércio da China (Xangai)",
       "amount": "",
       "summary": "A Shiseido anunciou que a fábrica de Xangai encerrará a produção no fim de dezembro de 2026 e transferirá a atividade industrial para fábricas globais e para a produção local por encomenda; o centro de P&D da China no mesmo parque não interromperá suas operações, buscará um novo endereço em Xangai e prevê sua inauguração no segundo semestre de 2027, a fim de atrair talentos locais, ampliar a cooperação externa e fortalecer a pesquisa básica e aplicada."
+    },
+    "2026-12-09-639508html": {
+      "type": "Início das obras",
+      "title": "Projeto industrial HALOOO da Semir em Xangai aumenta investimento para 1,5 bilhão de yuans e prevê conclusão em 2026",
+      "place": "Distrito de Minhang · Wujing",
+      "amount": "1,5 bilhão de yuans",
+      "summary": "O projeto industrial HALOOO da Semir em Xangai, no distrito de Minhang, localidade de Wujing, eleva o investimento total de 1,006 bilhão para 1,5 bilhão de yuans, ocupa 75 mu e amplia a área construída total de cerca de 172 mil para 220 mil metros quadrados, dos quais a área subterrânea cresce para 68 mil metros quadrados, com novas vagas de estacionamento, salas de equipamentos e espaço de armazenagem. As obras começaram em setembro de 2023 e a estrutura principal foi concluída em agosto de 2025; o projeto é o centro de operações internacionais da Semir em Xangai e abrigará as sedes internacional, de moda e de empreendedorismo."
+    },
+    "2026-12-09-86835shtml": {
+      "type": "Instalação",
+      "title": "Zhouming Technology estabelece sede regional no Leste da China com subsidiária em Xangai",
+      "place": "Xangai · Outros",
+      "amount": "Capital registrado: 50 milhões de yuans",
+      "summary": "A subsidiária integral da Zhouming Technology, Shanghai Zhouming Technology Co., Ltd., foi formalmente estabelecida com capital registrado de 50 milhões de yuans, 100% detido pela Zhouming Technology. Suas atividades incluem a venda de dispositivos de exibição e dispositivos de iluminação semicondutora. A subsidiária também inaugurou sua sede regional para o Leste da China, assumindo a função de hub tecnológico regional, com foco em displays Mini/Micro LED e soluções de exibição com IA, e instalou uma tela transparente gigante de 27 metros e 16K."
+    },
+    "2026-12-07-857f37661a": {
+      "type": "Assinatura",
+      "title": "Assinado o projeto da base de P&D e produção da sede de Oubo no Leste da China",
+      "place": "Xangai",
+      "amount": "",
+      "summary": "Em 7 de dezembro de 2026, foi realizada em Xangai a cerimônia de assinatura do projeto de construção da base de P&D e produção da sede de Oubo no Leste da China, marcando a entrada do projeto em sua fase de avanço efetivo. A base será construída em torno de inovação em P&D, manufatura inteligente e desenvolvimento sustentável, configurando-se como uma base industrial moderna que integra P&D, produção, vendas e serviços, a fim de aperfeiçoar a distribuição estratégica nacional da empresa e elevar sua capacidade de P&D e fabricação."
     }
   }
 }

@@ -40,7 +40,10 @@
     "浦东发布": "Publicación de Pudong",
     "澎湃新闻": "澎湃新闻",
     "新民晚报": "新民晚报",
-    "经济观察网": "经济观察网"
+    "经济观察网": "经济观察网",
+    "观点网": "观点网",
+    "投影时代": "投影时代",
+    "园区世界": "园区世界"
   },
   "items": {
     "2026-12-01-yanshan": {
@@ -245,6 +248,27 @@
       "place": "Distrito de Pudong · Zona Piloto de Libre Comercio de China (Shanghái)",
       "amount": "",
       "summary": "Shiseido ha anunciado que su planta de Shanghái cesará la producción a finales de diciembre de 2026 y trasladará la actividad manufacturera a fábricas globales y a la fabricación local por encargo; el centro de I+D de China en el mismo parque no detendrá su actividad, buscará una nueva sede en Shanghái y prevé su apertura en el segundo semestre de 2027 para atraer talento local, ampliar la colaboración externa y reforzar la investigación básica y aplicada."
+    },
+    "2026-12-09-639508html": {
+      "type": "Inicio de obras",
+      "title": "El proyecto industrial HALOOO de Semir en Shanghái amplía su inversión a 1.500 millones de yuanes y prevé finalizar en 2026",
+      "place": "Distrito de Minhang · Wujing",
+      "amount": "1.500 millones de yuanes",
+      "summary": "El proyecto industrial HALOOO de Semir en Shanghái, desarrollado en el distrito de Minhang, localidad de Wujing, eleva su inversión total de 1.006 a 1.500 millones de yuanes, ocupa 75 mu y amplía su superficie construida total de unos 172.000 a 220.000 metros cuadrados, de los cuales la superficie subterránea crece hasta 68.000 metros cuadrados con nuevos aparcamientos, salas de equipos y espacio de almacenamiento. Las obras comenzaron en septiembre de 2023 y la estructura principal se coronó en agosto de 2025; el proyecto se posiciona como el centro de operaciones internacional de Semir en Shanghái y albergará las sedes internacional, de moda y de emprendimiento."
+    },
+    "2026-12-09-86835shtml": {
+      "type": "Instalación",
+      "title": "Zhouming Technology establece su sede regional en el este de China con una filial en Shanghái",
+      "place": "Shanghái · Otros",
+      "amount": "Capital registrado: 50 millones de yuanes",
+      "summary": "La filial totalmente participada de Zhouming Technology, Shanghái Zhouming Technology Co., Ltd., se ha establecido formalmente con un capital registrado de 50 millones de yuanes, participada al 100% por Zhouming Technology. Su actividad incluye la venta de dispositivos de visualización y dispositivos de iluminación semiconductora. La filial también ha inaugurado su sede regional para el este de China, asumiendo funciones de centro tecnológico regional, con enfoque en pantallas Mini/Micro LED y soluciones de visualización con IA, e ha instalado una pantalla transparente gigante de 27 metros y 16K."
+    },
+    "2026-12-07-857f37661a": {
+      "type": "Firma",
+      "title": "Firmado el proyecto de la base de I+D y producción del cuartel general de Oubo en el este de China",
+      "place": "Shanghái",
+      "amount": "",
+      "summary": "El 7 de diciembre de 2026 se celebró en Shanghái la ceremonia de firma del proyecto de construcción de la base de I+D y producción del cuartel general de Oubo en el este de China, lo que marca la entrada del proyecto en su fase de avance efectivo. La base se construirá en torno a la innovación en I+D, la fabricación inteligente y el desarrollo sostenible, y se configurará como una base industrial moderna que integre I+D, producción, ventas y servicios, con el fin de perfeccionar la distribución estratégica nacional de la empresa y elevar su capacidad de I+D y fabricación."
     }
   }
 }

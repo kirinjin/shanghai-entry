@@ -37,13 +37,7 @@
     "中国网": "China.org.cn",
     "中国新闻网上海频道": "Canal de Shanghái de China News Service",
     "上海资讯周报": "Semanario de Información de Shanghái",
-    "浦东发布": "Publicación de Pudong",
-    "澎湃新闻": "澎湃新闻",
-    "新民晚报": "新民晚报",
-    "经济观察网": "经济观察网",
-    "观点网": "观点网",
-    "投影时代": "投影时代",
-    "园区世界": "园区世界"
+    "浦东发布": "Publicación de Pudong"
   },
   "items": {
     "2026-12-01-yanshan": {
@@ -213,62 +207,6 @@
       "place": "Distrito de Pudong · Zhangjiang",
       "amount": "Centro de I+D",
       "summary": "El centro es un centro de I+D creado por BeiGene que se coordinará con instituciones de investigación cercanas, socios industriales de la cadena de valor y proveedores de servicios profesionales para impulsar un ecosistema completo que abarque desde la investigación básica hasta la industrialización."
-    },
-    "2026-12-08-rd34647711": {
-      "type": "Firma",
-      "title": "El área de Lingang firma 12 proyectos de cultura, comercio, turismo y deporte",
-      "place": "Área de Lingang",
-      "amount": "",
-      "summary": "Se celebró el salón temático «Shanglv Linjuli» de 2026 en el área de Lingang, donde se firmaron 12 proyectos clave de los cuatro grandes sectores de cultura, comercio, turismo y deporte, que abarcan consumo comercial, deporte para todos, hoteles y turismo cultural, turismo educativo, audiovisual y creatividad cultural, y actividades escénicas, e introducirán primeras tiendas, primeros estrenos y primeras representaciones. Haimu Film y Meiyin Studio colaboran para crear la serie de IP «Ver Fengshen en Año Nuevo», con toda la producción de animación radicada en Lingang."
-    },
-    "2026-12-05-910396html": {
-      "type": "Operación",
-      "title": "Robosen abre en Jing'an Joy City su primera tienda de marca del mundo",
-      "place": "Distrito de Jing'an · Joy City",
-      "amount": "",
-      "summary": "El 5 de diciembre, Robosen inició la apertura de prueba de su primera tienda de experiencia de marca del mundo en la planta B1 del edificio Sur de Jing'an Joy City, y el 12 de diciembre tuvo lugar la inauguración oficial. La tienda cuenta con cuatro zonas funcionales —exposición de toda la gama de productos, experiencia interactiva, aula de robótica y zona DIY para makers— y ofrece siete experiencias inmersivas. La sociedad operadora de la tienda se establece como sede de negocio de Robosen para China Oriental en el Distrito Internacional de Innovación Científica y Tecnológica de Shibei, configurando un esquema de doble impulso «comercio al sur, investigación al norte»."
-    },
-    "2026-12-01-32002shtml": {
-      "type": "Inicio de obras",
-      "title": "Arranca en Pudong la base global de Micro-LED de Yanshan",
-      "place": "Distrito de Pudong · Zhangjiang",
-      "amount": "Terreno de unos 43,37 mu",
-      "summary": "El 1 de diciembre comenzó en el distrito de Pudong, Shanghái, el proyecto de sede global y base de producción de Yanshan Future Display, que construirá una línea de módulos de visualización MicroLED de silicio que abarcará fabricación, encapsulado y pruebas. La primera fase prevé unos 43,37 mu de terreno y una superficie construida total de 52.870,01 metros cuadrados, con desarrollo en varias fases; se estima una capacidad anual superior a 200 millones de unidades y un valor de producción anual superior a 10.000 millones de yuanes una vez alcanzada la plena producción."
-    },
-    "2026-12-01-rd34602156": {
-      "type": "Instalación",
-      "title": "Oriental Securities completa la adquisición del 100% de Shanghai Securities",
-      "place": "Toda la ciudad · Shanghái",
-      "amount": "251,20 mil millones de yuanes",
-      "summary": "Oriental Securities ha completado la adquisición del 100% de Shanghai Securities por 251,20 mil millones de yuanes, con una contraprestación en acciones de 235,50 mil millones de yuanes y en efectivo de 15,70 mil millones de yuanes, emitiendo 2.289 mil millones de nuevas acciones A. Tras la operación, el capital social total asciende a 10.785 mil millones de acciones, el activo total podría superar los 650 mil millones de yuanes, la red de sucursales se amplía a unas 250 y las oficinas de valores en Shanghái alcanzan las 77."
-    },
-    "2026-12-04-13627shtml": {
-      "type": "Anuncio",
-      "title": "Shiseido trasladará su centro de I+D de Shanghái a una nueva sede en 2027",
-      "place": "Distrito de Pudong · Zona Piloto de Libre Comercio de China (Shanghái)",
-      "amount": "",
-      "summary": "Shiseido ha anunciado que su planta de Shanghái cesará la producción a finales de diciembre de 2026 y trasladará la actividad manufacturera a fábricas globales y a la fabricación local por encargo; el centro de I+D de China en el mismo parque no detendrá su actividad, buscará una nueva sede en Shanghái y prevé su apertura en el segundo semestre de 2027 para atraer talento local, ampliar la colaboración externa y reforzar la investigación básica y aplicada."
-    },
-    "2026-12-09-639508html": {
-      "type": "Inicio de obras",
-      "title": "El proyecto industrial HALOOO de Semir en Shanghái amplía su inversión a 1.500 millones de yuanes y prevé finalizar en 2026",
-      "place": "Distrito de Minhang · Wujing",
-      "amount": "1.500 millones de yuanes",
-      "summary": "El proyecto industrial HALOOO de Semir en Shanghái, desarrollado en el distrito de Minhang, localidad de Wujing, eleva su inversión total de 1.006 a 1.500 millones de yuanes, ocupa 75 mu y amplía su superficie construida total de unos 172.000 a 220.000 metros cuadrados, de los cuales la superficie subterránea crece hasta 68.000 metros cuadrados con nuevos aparcamientos, salas de equipos y espacio de almacenamiento. Las obras comenzaron en septiembre de 2023 y la estructura principal se coronó en agosto de 2025; el proyecto se posiciona como el centro de operaciones internacional de Semir en Shanghái y albergará las sedes internacional, de moda y de emprendimiento."
-    },
-    "2026-12-09-86835shtml": {
-      "type": "Instalación",
-      "title": "Zhouming Technology establece su sede regional en el este de China con una filial en Shanghái",
-      "place": "Shanghái · Otros",
-      "amount": "Capital registrado: 50 millones de yuanes",
-      "summary": "La filial totalmente participada de Zhouming Technology, Shanghái Zhouming Technology Co., Ltd., se ha establecido formalmente con un capital registrado de 50 millones de yuanes, participada al 100% por Zhouming Technology. Su actividad incluye la venta de dispositivos de visualización y dispositivos de iluminación semiconductora. La filial también ha inaugurado su sede regional para el este de China, asumiendo funciones de centro tecnológico regional, con enfoque en pantallas Mini/Micro LED y soluciones de visualización con IA, e ha instalado una pantalla transparente gigante de 27 metros y 16K."
-    },
-    "2026-12-07-857f37661a": {
-      "type": "Firma",
-      "title": "Firmado el proyecto de la base de I+D y producción del cuartel general de Oubo en el este de China",
-      "place": "Shanghái",
-      "amount": "",
-      "summary": "El 7 de diciembre de 2026 se celebró en Shanghái la ceremonia de firma del proyecto de construcción de la base de I+D y producción del cuartel general de Oubo en el este de China, lo que marca la entrada del proyecto en su fase de avance efectivo. La base se construirá en torno a la innovación en I+D, la fabricación inteligente y el desarrollo sostenible, y se configurará como una base industrial moderna que integre I+D, producción, ventas y servicios, con el fin de perfeccionar la distribución estratégica nacional de la empresa y elevar su capacidad de I+D y fabricación."
     }
   }
 }

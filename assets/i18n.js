@@ -25,11 +25,25 @@
   var home = window.I18N_HOME || '';
   var avail = window.I18N_AVAILABLE || ['en'];
 
-  var seg = location.pathname.split('/').pop();
-  var page = /\.html?$/.test(seg) ? seg : 'index.html';
+  /* 语言前缀只出现在路径最前面一层，剥掉它就是「与语言无关的地址」。
+     不能按最后一个路径段拼——详情页是目录形式（/parks/<slug>/），
+     取末段会拿到空串，切语言就会掉回首页。 */
+  var DIRS = ['zh-hans', 'zh-hant', 'ja', 'ko', 'es', 'pt', 'de'];
+
+  function barePath(p) {
+    for (var i = 0; i < DIRS.length; i++) {
+      var d = '/' + DIRS[i];
+      if (p === d || p === d + '/') return '/';
+      if (p.indexOf(d + '/') === 0) return p.slice(d.length);
+    }
+    return p || '/';
+  }
+
+  var rest = barePath(location.pathname) + (location.search || '') + (location.hash || '');
 
   function href(lang) {
-    return lang === 'en' ? home + page : home + lang + '/' + page;
+    if (lang === 'en') return rest;
+    return '/' + lang + (rest.charAt(0) === '/' ? rest : '/' + rest);
   }
 
   var host = document.querySelector('.header-inner');

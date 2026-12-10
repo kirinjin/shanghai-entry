@@ -66,13 +66,32 @@ listFiles(path.join(DIST, 'assets'), ['.css', '.js'])
 const VERSION = hash.digest('hex').slice(0, 10);
 
 let stamped = 0;
+/* 站内链接一律写成干净 URL：/industry 而不是 industry.html。
+   原因有两个——canonical 指向的是不带 .html 的地址，站内再链 .html
+   会让每次点击都多一次 301，白白消耗抓取预算和链接权重。 */
+function cleanLinks(html, langDir) {
+  const prefix = langDir ? `/${langDir}/` : '/';
+  return html.replace(/(\bhref=")([^"]*?)\.html((?:[?#][^"]*)?)"/g, (m, attr, p, tail) => {
+    if (/^(https?:)?\/\//.test(p)) return m;
+    const abs = p.startsWith('/');
+    const name = (abs ? p.slice(1) : p).replace(/^\.\//, '');
+    const base = abs ? '/' : prefix;
+    return name === 'index'
+      ? `${attr}${base}${tail}"`
+      : `${attr}${base}${name}${tail}"`;
+  });
+}
+
 for (const f of listFiles(DIST, ['.html'])) {
-  const before = fs.readFileSync(f, 'utf8');
-  const after = before.replace(
+  const rel = path.relative(DIST, f).replace(/\\/g, '/');
+  const langDir = path.dirname(rel) === '.' ? '' : path.dirname(rel);
+  let after = cleanLinks(fs.readFileSync(f, 'utf8'), langDir);
+  after = after.replace(
     /((?:\.\.\/)?(?:assets|data)\/[A-Za-z0-9._\-\/]+\.(?:css|js))(?=["'])/g,
     (m) => m + '?v=' + VERSION
   );
-  if (after !== before) { fs.writeFileSync(f, after); stamped++; }
+  fs.writeFileSync(f, after);
+  stamped++;
 }
 
 console.log('dist ready:', DIST, '|', files, 'files copied');

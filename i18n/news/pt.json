@@ -37,13 +37,7 @@
     "中国网": "China.org.cn",
     "中国新闻网上海频道": "Canal de Xangai do China News Service",
     "上海资讯周报": "Semanário de Informação de Xangai",
-    "浦东发布": "Publicação de Pudong",
-    "澎湃新闻": "澎湃新闻",
-    "新民晚报": "新民晚报",
-    "经济观察网": "经济观察网",
-    "观点网": "观点网",
-    "投影时代": "投影时代",
-    "园区世界": "园区世界"
+    "浦东发布": "Publicação de Pudong"
   },
   "labels": {
     "place": "Local",
@@ -220,62 +214,6 @@
       "place": "Distrito de Pudong · Zhangjiang",
       "amount": "Centro de P&D",
       "summary": "O centro é um centro de P&D criado pela BeiGene que atuará em conjunto com instituições de pesquisa próximas, parceiros industriais da cadeia de valor e prestadores de serviços profissionais para promover um ecossistema completo, desde a pesquisa básica até a industrialização."
-    },
-    "2026-12-08-rd34647711": {
-      "type": "Assinatura",
-      "title": "Área de Lingang assina 12 projetos de cultura, comércio, turismo e esporte",
-      "place": "Área de Lingang",
-      "amount": "",
-      "summary": "Foi realizado o salão temático «Shanglv Linjuli» de 2026 na área de Lingang, onde 12 projetos-chave dos quatro grandes setores de cultura, comércio, turismo e esporte foram assinados em conjunto, abrangendo consumo comercial, esporte para todos, hotelaria e turismo cultural, turismo educacional, audiovisual e criatividade cultural, e atividades de espetáculo, e introduzirão primeiras lojas, primeiras exibições e primeiras apresentações. A Haimu Film e o Meiyin Studio colaboram para criar a série de IP «Ver Fengshen no Ano Novo», com toda a produção de animação sediada em Lingang."
-    },
-    "2026-12-05-910396html": {
-      "type": "Operação",
-      "title": "Robosen inaugura em Jing'an Joy City sua primeira loja de marca do mundo",
-      "place": "Distrito de Jing'an · Joy City",
-      "amount": "",
-      "summary": "Em 5 de dezembro, a Robosen iniciou a operação experimental de sua primeira loja de experiência de marca do mundo no piso B1 da ala Sul do Jing'an Joy City, com inauguração oficial em 12 de dezembro. A loja conta com quatro áreas funcionais —exposição de toda a linha de produtos, experiência interativa, sala de aula de robótica e área DIY para makers— e oferece sete experiências imersivas. A empresa operadora da loja se estabelece como sede de negócios da Robosen para a China Oriental no Distrito Internacional de Inovação Científica e Tecnológica de Shibei, formando um arranjo de dupla capacitação «comércio ao sul, pesquisa ao norte»."
-    },
-    "2026-12-01-32002shtml": {
-      "type": "Início das obras",
-      "title": "Início das obras da base global de Micro-LED da Yanshan em Pudong",
-      "place": "Distrito de Pudong · Zhangjiang",
-      "amount": "Terreno de cerca de 43,37 mu",
-      "summary": "Em 1º de dezembro, teve início no distrito de Pudong, em Xangai, o projeto da sede global e base de produção da Yanshan Future Display, que construirá uma linha de módulos de display MicroLED de silício, abrangendo fabricação, encapsulamento e testes. A primeira fase prevê cerca de 43,37 mu de terreno e área construída total de 52.870,01 metros quadrados, com desenvolvimento em várias fases; estima-se capacidade anual superior a 200 milhões de unidades e valor de produção anual superior a 10 bilhões de yuans após atingir a plena produção."
-    },
-    "2026-12-01-rd34602156": {
-      "type": "Instalação",
-      "title": "Oriental Securities conclui aquisição de 100% da Shanghai Securities",
-      "place": "Toda a cidade · Xangai",
-      "amount": "251,20 bilhões de yuans",
-      "summary": "A Oriental Securities concluiu a aquisição de 100% da Shanghai Securities por 251,20 bilhões de yuans, sendo 235,50 bilhões em ações e 15,70 bilhões em dinheiro, com emissão de 2,289 bilhões de novas ações A. Após a transação, o capital totaliza 10,785 bilhões de ações, o ativo total pode superar 650 bilhões de yuans, a rede de filiais expande para cerca de 250 e as corretoras em Xangai chegam a 77."
-    },
-    "2026-12-04-13627shtml": {
-      "type": "Anúncio",
-      "title": "Shiseido planeja mudar centro de P&D de Xangai para novo endereço em 2027",
-      "place": "Distrito de Pudong · Zona Piloto de Livre Comércio da China (Xangai)",
-      "amount": "",
-      "summary": "A Shiseido anunciou que a fábrica de Xangai encerrará a produção no fim de dezembro de 2026 e transferirá a atividade industrial para fábricas globais e para a produção local por encomenda; o centro de P&D da China no mesmo parque não interromperá suas operações, buscará um novo endereço em Xangai e prevê sua inauguração no segundo semestre de 2027, a fim de atrair talentos locais, ampliar a cooperação externa e fortalecer a pesquisa básica e aplicada."
-    },
-    "2026-12-09-639508html": {
-      "type": "Início das obras",
-      "title": "Projeto industrial HALOOO da Semir em Xangai aumenta investimento para 1,5 bilhão de yuans e prevê conclusão em 2026",
-      "place": "Distrito de Minhang · Wujing",
-      "amount": "1,5 bilhão de yuans",
-      "summary": "O projeto industrial HALOOO da Semir em Xangai, no distrito de Minhang, localidade de Wujing, eleva o investimento total de 1,006 bilhão para 1,5 bilhão de yuans, ocupa 75 mu e amplia a área construída total de cerca de 172 mil para 220 mil metros quadrados, dos quais a área subterrânea cresce para 68 mil metros quadrados, com novas vagas de estacionamento, salas de equipamentos e espaço de armazenagem. As obras começaram em setembro de 2023 e a estrutura principal foi concluída em agosto de 2025; o projeto é o centro de operações internacionais da Semir em Xangai e abrigará as sedes internacional, de moda e de empreendedorismo."
-    },
-    "2026-12-09-86835shtml": {
-      "type": "Instalação",
-      "title": "Zhouming Technology estabelece sede regional no Leste da China com subsidiária em Xangai",
-      "place": "Xangai · Outros",
-      "amount": "Capital registrado: 50 milhões de yuans",
-      "summary": "A subsidiária integral da Zhouming Technology, Shanghai Zhouming Technology Co., Ltd., foi formalmente estabelecida com capital registrado de 50 milhões de yuans, 100% detido pela Zhouming Technology. Suas atividades incluem a venda de dispositivos de exibição e dispositivos de iluminação semicondutora. A subsidiária também inaugurou sua sede regional para o Leste da China, assumindo a função de hub tecnológico regional, com foco em displays Mini/Micro LED e soluções de exibição com IA, e instalou uma tela transparente gigante de 27 metros e 16K."
-    },
-    "2026-12-07-857f37661a": {
-      "type": "Assinatura",
-      "title": "Assinado o projeto da base de P&D e produção da sede de Oubo no Leste da China",
-      "place": "Xangai",
-      "amount": "",
-      "summary": "Em 7 de dezembro de 2026, foi realizada em Xangai a cerimônia de assinatura do projeto de construção da base de P&D e produção da sede de Oubo no Leste da China, marcando a entrada do projeto em sua fase de avanço efetivo. A base será construída em torno de inovação em P&D, manufatura inteligente e desenvolvimento sustentável, configurando-se como uma base industrial moderna que integra P&D, produção, vendas e serviços, a fim de aperfeiçoar a distribuição estratégica nacional da empresa e elevar sua capacidade de P&D e fabricação."
     }
   }
 }

@@ -1,0 +1,101 @@
+name: 社媒自动发布
+
+on:
+  schedule:
+    # 每天 02:00 UTC = 北京时间 10:00，在「投资动态自动更新」之后
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: '只出图不发布（填 1 开启）'
+        required: false
+        default: ''
+      id:
+        description: '指定条目 ID（调试用，留空按当天策略挑）'
+        required: false
+        default: ''
+      limit:
+        description: '本次最多生成几条新文案'
+        required: false
+        default: '3'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: social-post
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: 安装 Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: 安装依赖
+        run: npm ci
+
+      - name: 确认浏览器可用
+        run: |
+          if ! command -v google-chrome >/dev/null 2>&1 && ! command -v google-chrome-stable >/dev/null 2>&1; then
+            echo "::warning::未找到 Chrome，尝试安装"
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq google-chrome-stable || true
+          fi
+          (google-chrome --version || google-chrome-stable --version) 2>/dev/null || echo "::warning::Chrome 不可用，图卡渲染会失败"
+
+      - name: 生成社媒文案
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          DEEPSEEK_MODEL: ${{ vars.DEEPSEEK_MODEL || 'deepseek-chat' }}
+        run: |
+          if [ -z "$DEEPSEEK_API_KEY" ]; then
+            echo "::error::未配置 DEEPSEEK_API_KEY，无法生成文案"
+            exit 1
+          fi
+          node scripts/social-copy.js --limit ${{ github.event.inputs.limit || '3' }}
+
+      - name: 出图并发布
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: |
+          if [ -z "$FB_PAGE_TOKEN" ]; then
+            echo "::warning::未配置 FB_PAGE_ID / FB_PAGE_TOKEN，本次只出图不发布。"
+          fi
+          FLAGS=""
+          if [ "${{ github.event.inputs.dry }}" = "1" ]; then FLAGS="$FLAGS --dry"; fi
+          if [ -n "${{ github.event.inputs.id }}" ]; then FLAGS="$FLAGS --id=${{ github.event.inputs.id }}"; fi
+          node scripts/social-post.js $FLAGS
+
+      - name: 归档图卡
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: social-cards-${{ github.run_number }}
+          path: .v/social-out/*.jpg
+          retention-days: 14
+          if-no-files-found: ignore
+
+      - name: 回写记录
+        run: |
+          git config user.name "shanghaientry-bot"
+          git config user.email "bot@shanghaientry.com"
+          git add data/social-copy.json data/social-sent.json
+          if git diff --staged --quiet; then
+            echo "没有变化，跳过提交"
+          else
+            git commit -m "chore(social): 更新社媒文案与发布记录 $(TZ=Asia/Shanghai date +%F)"
+            git push
+          fi

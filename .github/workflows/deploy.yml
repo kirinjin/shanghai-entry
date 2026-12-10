@@ -1,0 +1,61 @@
+name: 构建并部署
+
+# 只做一件事：源码变了就重建全站并推到 Cloudflare Pages。
+# 不采集、不翻译、不发信 —— 那些在「投资动态自动更新」里。
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'src/**'
+      - 'assets/**'
+      - 'scripts/**'
+      - 'i18n/**'
+      - 'data/**'
+      - 'functions/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/deploy.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-site
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 安装 Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: 安装依赖
+        run: npm ci
+
+      - name: 重建全站
+        run: |
+          node scripts/i18n.js build
+          node scripts/build-dist.js
+          node scripts/build-news-pages.js
+          node scripts/build-park-pages.js
+          node scripts/seo.js
+
+      - name: SEO 自检
+        run: node scripts/seo-audit.js
+
+      - name: 部署到 Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx wrangler pages deploy dist --project-name shanghai-entry --branch main

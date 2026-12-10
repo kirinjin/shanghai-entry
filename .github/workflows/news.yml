@@ -62,6 +62,8 @@ jobs:
         run: |
           node scripts/i18n.js build
           node scripts/build-dist.js
+          node scripts/build-news-pages.js
+          node scripts/build-park-pages.js
           node scripts/seo.js
 
       - name: 部署到 Cloudflare Pages

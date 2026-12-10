@@ -10,7 +10,7 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "node scripts/i18n.js build && node scripts/build-dist.js && node scripts/seo.js",
+    "build": "node scripts/i18n.js build && node scripts/build-dist.js && node scripts/build-news-pages.js && node scripts/build-park-pages.js && node scripts/seo.js",
     "news": "node scripts/collect-news.js && node scripts/translate-news.js && npm run build",
     "deploy": "node scripts/deploy-cf.js"
   }

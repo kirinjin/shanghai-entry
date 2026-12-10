@@ -13,7 +13,9 @@ const ROOT = path.resolve(__dirname, '..');
 const DIST = path.join(ROOT, 'dist');
 const PAGES = [
   'index.html', 'channels.html', 'industry.html', 'parks.html',
-  'news.html', 'departments.html', 'roadmap.html', 'contact.html'
+  'news.html', 'departments.html', 'roadmap.html', 'contact.html',
+  // Meta 应用注册要求填隐私政策网址，这页只做英文：主体是对外英文站
+  'privacy.html'
 ];
 /* 语言目录：只复制真实产出过页面（index.html 存在）的目录
    社媒图卡与素材页不在这儿：它们是派生产物，由 social-export.js

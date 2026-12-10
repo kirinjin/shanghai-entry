@@ -52,7 +52,18 @@ function loadNews() {
 function main() {
   const news = loadNews();
   const copy = loadJSON(path.join(ROOT, 'data', 'social-copy.json'), { items: {} }).items || {};
-  const sent = new Set(loadJSON(path.join(ROOT, 'data', 'social-sent.json'), {}).ids || []);
+
+  /* 已发状态按平台分开读：两个平台进度不同，素材页要能分别显示。
+     老格式（只有 ids 数组）当作 Facebook 的记录。 */
+  const state = loadJSON(path.join(ROOT, 'data', 'social-sent.json'), {});
+  const idsOf = (p) => {
+    const box = (state.platforms || {})[p];
+    if (box && Array.isArray(box.ids)) return new Set(box.ids);
+    if (p === 'facebook' && Array.isArray(state.ids)) return new Set(state.ids);
+    return new Set();
+  };
+  const sentFB = idsOf('facebook');
+  const sentIG = idsOf('instagram');
 
   fs.mkdirSync(DIR, { recursive: true });
   fs.mkdirSync(CACHE, { recursive: true });
@@ -127,11 +138,14 @@ function main() {
           hook: c.hook || i.title,
           why: c.why || '',
           caption: c.caption || '',
+          ig_caption: c.ig_caption || '',
           x_text: c.x_text || '',
           copy_source: c.source || 'none',
           image: `${SITE}/social/${i.id}.jpg`,
           page: `${SITE}/news/${i.id}/`,
-          sent: sent.has(i.id)
+          sent: sentFB.has(i.id) || sentIG.has(i.id),
+          sent_fb: sentFB.has(i.id),
+          sent_ig: sentIG.has(i.id)
         };
       })
     };
@@ -149,10 +163,12 @@ function board(feed) {
   const data = JSON.stringify({
     items: feed.items.map((x) => ({
       id: x.id, date: x.date, type: x.type, place: x.place,
-      hook: x.hook, why: x.why, caption: x.caption, x_text: x.x_text,
+      hook: x.hook, why: x.why,
+      caption: x.caption, ig_caption: x.ig_caption, x_text: x.x_text,
       image: x.image.replace(SITE + '/social/', './'),
       page: x.page,
-      sent: x.sent, copy_source: x.copy_source
+      sent: x.sent, sent_fb: x.sent_fb, sent_ig: x.sent_ig,
+      copy_source: x.copy_source
     }))
   }).replace(/</g, '\\u003c');
 
@@ -199,6 +215,8 @@ main{max-width:1180px;margin:0 auto;padding:20px;display:grid;gap:20px;
 .hook{margin:0;font-size:14px;line-height:1.5;font-weight:600}
 .why{margin:0;font-size:13px;line-height:1.55;color:#38505f;border-left:2px solid var(--gold);padding-left:9px}
 .why.empty{color:#a3adb7;font-style:italic;border-color:var(--line);font-size:12px}
+.plats{display:flex;gap:12px;font-size:11px;letter-spacing:.08em;color:#b0b8c0}
+.plats span.ok{color:#2f6b52;font-weight:600}
 .switch{display:flex;gap:6px;font-size:12px}
 .switch button{border:1px solid var(--line);background:#fff;padding:4px 10px;border-radius:6px;cursor:pointer;color:var(--muted)}
 .switch button.on{background:#eef2f6;border-color:#c3cfda;color:var(--ink)}
@@ -226,7 +244,8 @@ footer{max-width:1180px;margin:0 auto;padding:8px 20px 44px;font-size:12px;color
   <div class="wrap">
     <div>
       <h1>Shanghai <span>Entry</span> · 社媒素材库</h1>
-      <p class="hint">选一条 → 下载图卡 → 复制文案 → 发到 Facebook / LinkedIn / Instagram。图卡与文案同源，改一次全平台一致。</p>
+      <p class="hint">选一条 → 下载图卡 → 复制文案 → 发到 Instagram / Facebook / LinkedIn。图卡与文案同源，改一次全平台一致。</p>
+      <p class="hint" style="margin-top:4px">Instagram 正文里的网址不可点，所以 IG 版把链接换成了「link in bio」——主页 bio 记得放 <b>shanghaientry.com/news</b>。</p>
       <p class="notice" id="notice" hidden></p>
     </div>
     <div class="stat"><b id="s-pending">0</b> 待发 · <b id="s-total">0</b> 总计</div>
@@ -287,7 +306,9 @@ function card(it){
       '<div class="meta">' + it.date + (it.place ? ' · ' + it.place : '') + (it.type ? ' · ' + it.type : '') + '</div>' +
       '<p class="hook">' + it.hook + '</p>' +
       (it.why ? '<p class="why">' + it.why + '</p>' : '<p class="why empty">— 无判断句</p>') +
-      '<div class="switch"><button data-k="fb" class="on">Facebook</button><button data-k="x">X / 短版</button></div>' +
+      '<div class="plats"><span class="' + (it.sent_ig ? 'ok' : '') + '">IG ' + (it.sent_ig ? '✓' : '—') + '</span>' +
+        '<span class="' + (it.sent_fb ? 'ok' : '') + '">FB ' + (it.sent_fb ? '✓' : '—') + '</span></div>' +
+      '<div class="switch"><button data-k="ig" class="on">Instagram</button><button data-k="fb">Facebook</button><button data-k="x">X / 短版</button></div>' +
       '<pre class="txt"></pre>' +
       '<div class="acts">' +
         '<a class="btn" href="' + it.image + '" download>下载图卡</a>' +
@@ -296,8 +317,11 @@ function card(it){
     '</div>';
 
   const pre = el.querySelector('.txt');
-  const setTxt = (k) => { pre.textContent = k === 'x' ? (it.x_text || it.hook) : (it.caption || it.hook); };
-  setTxt('fb');
+  const textOf = (k) => k === 'x' ? (it.x_text || it.hook)
+    : k === 'ig' ? (it.ig_caption || it.caption || it.hook)
+    : (it.caption || it.hook);
+  const setTxt = (k) => { pre.textContent = textOf(k); };
+  setTxt('ig');
   pre.addEventListener('click', () => copy(pre.textContent));
 
   el.querySelectorAll('.switch button').forEach(b => {

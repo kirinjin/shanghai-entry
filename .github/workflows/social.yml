@@ -22,6 +22,14 @@ on:
         description: '重写已存在的文案（填 1 开启；用于把降级文案补上判断句）'
         required: false
         default: ''
+      platform:
+        description: '发布到哪个平台：instagram / facebook / 留空=所有已配置的'
+        required: false
+        default: 'instagram'
+      check:
+        description: '只自检凭据/配额/图床（填 1 开启，不发布）'
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -79,17 +87,42 @@ jobs:
           # 产物写到 dist/social，部署后就是公网取图入口，也是 IG 等平台的图床。
           node scripts/social-export.js
 
+      - name: 令牌到期检查
+        run: |
+          # Instagram 长期令牌 60 天到期，过期后发布只会静默失败，所以每天都看一眼。
+          META=data/ig-token-meta.json
+          if [ -f "$META" ]; then
+            EXP=$(node -e "console.log(require('./'+process.argv[1]).expires_at || '')" "$META")
+            if [ -n "$EXP" ]; then
+              DAYS=$(( ( $(date -d "$EXP" +%s) - $(date +%s) ) / 86400 ))
+              echo "IG 令牌剩余 ${DAYS} 天（到期 ${EXP:0:10}）"
+              if [ "$DAYS" -le 10 ]; then
+                echo "::warning::IG 令牌 ${DAYS} 天后到期，跑 node scripts/ig-token.js --refresh 续期后更新 IG_TOKEN"
+              fi
+            fi
+          else
+            echo "尚未记录 IG 令牌信息（跑一次 ig-token.js --whoami 会写入）"
+          fi
+
       - name: 出图并发布
+        id: post
         env:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
         run: |
-          if [ -z "$FB_PAGE_TOKEN" ]; then
-            echo "::warning::未配置 FB_PAGE_ID / FB_PAGE_TOKEN，本次只出图不发布。"
+          if [ -z "$IG_TOKEN" ] && [ -z "$FB_PAGE_TOKEN" ]; then
+            echo "::warning::未配置 IG_TOKEN 或 FB_PAGE_TOKEN，本次只出图不发布。"
+          fi
+          if [ -z "$IG_TOKEN" ]; then
+            echo "::notice::缺 IG_USER_ID / IG_TOKEN，Instagram 本轮跳过。开通步骤见 docs/social-instagram.md"
           fi
           FLAGS=""
           if [ "${{ github.event.inputs.dry }}" = "1" ]; then FLAGS="$FLAGS --dry"; fi
+          if [ "${{ github.event.inputs.check }}" = "1" ]; then FLAGS="$FLAGS --check"; fi
           if [ -n "${{ github.event.inputs.id }}" ]; then FLAGS="$FLAGS --id=${{ github.event.inputs.id }}"; fi
+          if [ -n "${{ github.event.inputs.platform }}" ]; then FLAGS="$FLAGS --platform=${{ github.event.inputs.platform }}"; fi
           node scripts/social-post.js $FLAGS
 
       - name: 归档图卡

@@ -8,6 +8,9 @@ on:
     branches: [main]
     paths:
       - 'src/**'
+      # 根目录页面（index / contact / privacy 等）是手工维护的源页，
+      # 不在 src/ 里，漏了这条就出现「改了页面但部署没触发」
+      - '*.html'
       - 'assets/**'
       - 'scripts/**'
       - 'i18n/**'

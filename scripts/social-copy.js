@@ -15,6 +15,7 @@
      node scripts/social-copy.js            # 补齐缺失的文案
      node scripts/social-copy.js --dry      # 只列出缺哪些
      node scripts/social-copy.js --force    # 全部重写
+     node scripts/social-copy.js --rebuild  # 复用已存 hook/why 重拼正文（不调模型）
      node scripts/social-copy.js --limit 3  # 本次最多生成 3 条
    ============================================================ */
 'use strict';
@@ -37,6 +38,7 @@ const args = process.argv.slice(2);
 const DRY = args.includes('--dry');
 const FORCE = args.includes('--force');
 const FALLBACK = args.includes('--fallback');
+const REBUILD = args.includes('--rebuild');
 const limitIdx = args.indexOf('--limit');
 const LIMIT = limitIdx >= 0 ? parseInt(args[limitIdx + 1], 10) || 3 : 5;
 
@@ -115,6 +117,11 @@ async function askModel(batch) {
 
 const HASHTAGS_FB = '#Shanghai #FDI #ChinaMarketEntry';
 const HASHTAGS_X = '#Shanghai #FDI';
+/* Instagram 靠标签分发，比 FB 多给几档；单帖上限 30 个，8 个足够精准 */
+const HASHTAGS_IG = '#Shanghai #FDI #ChinaBusiness #MarketEntry #ShanghaiBusiness '
+  + '#ForeignInvestment #InvestInChina #YangtzeRiverDelta';
+/* IG 正文里的网址不可点，行业通行做法是「链接放主页」，正文只留站点名做记忆点 */
+const IG_BIO = 'Full detail and sources in bio → shanghaientry.com';
 
 /* hook 截断：能留整句就留整句，超长再按词边界退，且不留 of/with 这类悬空词。
    原来 fallback 直接 slice(0,95)，把 "...total investment of about RMB 1.162 billion"
@@ -151,32 +158,48 @@ function trimSummary(text, max = 380) {
   return out || s.slice(0, max).replace(/\s\S*$/, '') + '…';
 }
 
+/* 正文统一拼装：钩子 / 摘要 / 判断句 / 元信息 / 收尾行 / 标签。
+   三个平台共用这套结构，只换收尾行与标签，改一次全平台一致。 */
+function compose(hook, summary, why, meta, tail, tags) {
+  const lines = [hook, '', summary, ''];
+  if (why) lines.push('Why it matters: ' + why, '');
+  lines.push(meta);
+  if (tail) lines.push(tail);
+  lines.push('', tags);
+  return lines.join('\n');
+}
+
+/* 裁正文但整段保留标签：原来直接 slice(0,260)，末尾会被截成 "#Shanghai "
+   这种半个标签，等于白发。 */
+function fitWithTags(body, tags, max) {
+  const full = body + '\n\n' + tags;
+  if (full.length <= max) return full;
+  let cut = body.slice(0, Math.max(0, max - tags.length - 4));
+  cut = cut.slice(0, cut.lastIndexOf(' '));
+  return cut.replace(/[,\-–—:;]$/, '') + '…\n\n' + tags;
+}
+
 function assemble(b, hook, why) {
   hook = trimHook(hook);
   const meta = [b.place, b.type, b.date].filter(Boolean).join(' · ');
-  const link = `${SITE}/news?utm_source=facebook&utm_medium=social&utm_campaign=dealflow`;
+  const summary = trimSummary(b.summary);
 
-  const caption = [
-    hook,
-    '',
-    trimSummary(b.summary),
-    '',
-    why ? `Why it matters: ${why}` : null,
-    why ? '' : null,
-    meta,
-    'Details and sources → ' + link,
-    '',
-    HASHTAGS_FB
-  ].filter((l) => l !== null).join('\n');
+  const caption = compose(hook, summary, why, meta,
+    'Details and sources → ' + `${SITE}/news?utm_source=facebook&utm_medium=social&utm_campaign=dealflow`,
+    HASHTAGS_FB);
+
+  // Instagram：不放 URL（点不了），改「链接放主页」
+  const igCaption = compose(hook, summary, why, meta, IG_BIO, HASHTAGS_IG);
 
   // X 按条计费且带链接单价高一个量级，正文不放 URL，链接放账号简介
-  const xText = [hook, '', why || null, why ? '' : null, meta, HASHTAGS_X].filter((l) => l !== null).join('\n');
+  const xBody = [hook, '', why || null, why ? '' : null, meta].filter((l) => l !== null).join('\n');
 
   return {
     hook,
     why: why || '',
     caption,
-    x_text: xText.slice(0, 260),
+    ig_caption: igCaption,
+    x_text: fitWithTags(xBody, HASHTAGS_X, 280),
     source: why ? 'model' : 'fallback',
     generated: new Date().toISOString().slice(0, 10)
   };
@@ -191,6 +214,23 @@ async function main() {
   const items = (news.items || []).filter((i) => i.type !== '预告');
   const missing = items.filter((i) => FORCE || !cache.items[i.id]);
   console.log(`条目 ${items.length}，已有文案 ${Object.keys(cache.items).length}，待生成 ${missing.length}`);
+
+  /* --rebuild：不调模型，用已存的 hook / why 重新拼装正文。
+     新增平台（比如这次的 Instagram）或改了正文结构，一条命令全量刷新，零模型成本。 */
+  if (REBUILD) {
+    const byId = new Map(items.map((i) => [i.id, i]));
+    let n = 0;
+    for (const [id, c] of Object.entries(cache.items)) {
+      const it = byId.get(id);
+      if (!it || !c.hook) continue;
+      const fresh = assemble(brief(it, en), c.hook, c.why || '');
+      cache.items[id] = Object.assign(fresh, { generated: c.generated || fresh.generated });
+      n += 1;
+    }
+    saveCache(cache);
+    console.log(`已按现有 hook/why 重建 ${n} 条文案（未调用模型）`);
+    return;
+  }
 
   if (!missing.length) { console.log('文案已齐，无新增。'); return; }
   if (DRY) { missing.forEach((i) => console.log('  缺:', i.id)); return; }

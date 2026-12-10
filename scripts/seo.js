@@ -49,7 +49,10 @@ const PAGES = [
   { file: 'news.html' },
   { file: 'departments.html' },
   { file: 'roadmap.html' },
-  { file: 'contact.html' }
+  { file: 'contact.html' },
+  // 隐私政策只有英文版：Meta 应用注册要求一个可访问的隐私页，主体是英文站，
+  // 所以不生成 8 语言，也不声明 hreflang（否则会指向不存在的页面）
+  { file: 'privacy.html', enOnly: true }
 ];
 
 /* 标题与描述集中在这里维护。
@@ -195,6 +198,7 @@ console.log('languages:', SITE.languages.map(l => l.code).join(', '));
 let injected = 0;
 for (const lang of SITE.languages) {
   for (const page of PAGES) {
+    if (page.enOnly && lang.code !== 'en') continue;
     const file = path.join(DIST, lang.dir, page.file);
     if (!fs.existsSync(file)) { console.warn('missing:', file); continue; }
 
@@ -215,14 +219,14 @@ for (const lang of SITE.languages) {
     const { title, desc } = extract(html);
     const url = urlOf(lang.dir, page);
 
-    const alts = SITE.languages.map(l =>
+    const alts = page.enOnly ? '' : SITE.languages.map(l =>
       `  <link rel="alternate" hreflang="${l.code}" href="${urlOf(l.dir, page)}">`
     ).join('\n');
 
     const block = `${START}
 <link rel="canonical" href="${url}">
 ${alts}
-  <link rel="alternate" hreflang="x-default" href="${urlOf('', page)}">
+${page.enOnly ? '' : `  <link rel="alternate" hreflang="x-default" href="${urlOf('', page)}">`}
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
 <meta property="og:type" content="website">
@@ -363,6 +367,12 @@ ${parkLinksOf(r.slug)}
   </url>`).join('\n');
 
 const entries = PAGES.map(page => {
+  if (page.enOnly) {
+    return `  <url>
+    <loc>${urlOf('', page)}</loc>
+    <lastmod>${today}</lastmod>
+  </url>`;
+  }
   const links = SITE.languages.map(l =>
     `    <xhtml:link rel="alternate" hreflang="${l.code}" href="${urlOf(l.dir, page)}"/>`
   ).concat(`    <xhtml:link rel="alternate" hreflang="x-default" href="${urlOf('', page)}"/>`).join('\n');

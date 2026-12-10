@@ -43,7 +43,8 @@
     "place": "Local",
     "scale": "Escala",
     "source": "Fonte",
-    "n": " registros"
+    "n": " registros",
+    "foreign": "Estrangeira"
   },
   "issue": "nº $1",
   "items": {
@@ -207,13 +208,6 @@
       "place": "Distrito de Jinshan · Parque industrial Carbon Valley Green Bay",
       "amount": "Área de 40 mu · Investimento de 250 milhões de yuans",
       "summary": "O projeto ocupa 40 mu e tem investimento total de 250 milhões de yuans, utiliza processos de fabricação inteligentes e verdes, produz 60.000 toneladas anuais de aditivos e espera-se gerar um valor de produção anual de 780 milhões de yuans após atingir a capacidade total. Está posicionado como o centro de fabricação central e polo de inovação tecnológica da cadeia de suprimentos da Kekai na Ásia-Pacífico."
-    },
-    "2026-12-02-beigene": {
-      "type": "Entrada em operação",
-      "title": "BeiGene inaugura centro de inovação em Xangai, em Zhangjiang",
-      "place": "Distrito de Pudong · Zhangjiang",
-      "amount": "Centro de P&D",
-      "summary": "O centro é um centro de P&D criado pela BeiGene que atuará em conjunto com instituições de pesquisa próximas, parceiros industriais da cadeia de valor e prestadores de serviços profissionais para promover um ecossistema completo, desde a pesquisa básica até a industrialização."
     }
   }
 }

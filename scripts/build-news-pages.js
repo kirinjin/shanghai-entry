@@ -14,6 +14,7 @@
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
+const { rebaseAssets } = require('./rebase-paths');
 
 const ROOT = path.resolve(__dirname, '..');
 const DIST = path.join(ROOT, 'dist');
@@ -44,7 +45,8 @@ const T = {
     related: 'Related deals', links: 'Where to go next',
     parks: 'Industrial parks', industry: 'Industry map',
     roadmap: 'Entry roadmap', contact: 'Talk to an advisor',
-    back: 'All investment news', updated: 'Compiled from public sources'
+    back: 'All investment news', updated: 'Compiled from public sources',
+    n: '', foreign: 'Foreign', issue: 'No. $1'
   },
   'zh-Hans': {
     home: '首页', news: '投资动态',
@@ -55,7 +57,8 @@ const T = {
     related: '相关动态', links: '下一步看这里',
     parks: '载体园区', industry: '产业图谱',
     roadmap: '落地路线', contact: '预约顾问',
-    back: '全部投资动态', updated: '依据公开信息核对整理'
+    back: '全部投资动态', updated: '依据公开信息核对整理',
+    n: ' 条', foreign: '外资', issue: '第 $1 期'
   },
   'zh-Hant': {
     home: '首頁', news: '投資動態',
@@ -66,7 +69,8 @@ const T = {
     related: '相關動態', links: '下一步看這裡',
     parks: '載體園區', industry: '產業圖譜',
     roadmap: '落地路線', contact: '預約顧問',
-    back: '全部投資動態', updated: '依據公開信息核對整理'
+    back: '全部投資動態', updated: '依據公開信息核對整理',
+    n: ' 條', foreign: '外資', issue: '第 $1 期'
   },
   ja: {
     home: 'ホーム', news: '投資ニュース',
@@ -77,7 +81,8 @@ const T = {
     related: '関連ニュース', links: '次に見るページ',
     parks: '産業施設・園区', industry: '産業マップ',
     roadmap: '進出ロードマップ', contact: '相談を予約',
-    back: '投資ニュース一覧', updated: '公開情報をもとに整理'
+    back: '投資ニュース一覧', updated: '公開情報をもとに整理',
+    n: '件', foreign: '外資', issue: '第$1号'
   },
   ko: {
     home: '홈', news: '투자 뉴스',
@@ -88,7 +93,8 @@ const T = {
     related: '관련 소식', links: '다음에 볼 페이지',
     parks: '산업 단지', industry: '산업 지도',
     roadmap: '진출 로드맵', contact: '상담 예약',
-    back: '투자 뉴스 전체', updated: '공개 정보를 정리한 것'
+    back: '투자 뉴스 전체', updated: '공개 정보를 정리한 것',
+    n: '건', foreign: '외자', issue: '제 $1호'
   },
   es: {
     home: 'Inicio', news: 'Noticias de inversión',
@@ -99,7 +105,8 @@ const T = {
     related: 'Operaciones relacionadas', links: 'Qué ver después',
     parks: 'Parques industriales', industry: 'Mapa sectorial',
     roadmap: 'Hoja de ruta', contact: 'Hablar con un asesor',
-    back: 'Todas las noticias', updated: 'Elaborado con fuentes públicas'
+    back: 'Todas las noticias', updated: 'Elaborado con fuentes públicas',
+    n: ' registros', foreign: 'Extranjera', issue: 'n.º $1'
   },
   pt: {
     home: 'Início', news: 'Notícias de investimento',
@@ -110,7 +117,8 @@ const T = {
     related: 'Negócios relacionados', links: 'O que ver depois',
     parks: 'Parques industriais', industry: 'Mapa setorial',
     roadmap: 'Roteiro de entrada', contact: 'Falar com um consultor',
-    back: 'Todas as notícias', updated: 'Elaborado com fontes públicas'
+    back: 'Todas as notícias', updated: 'Elaborado com fontes públicas',
+    n: ' registros', foreign: 'Estrangeira', issue: 'nº $1'
   },
   de: {
     home: 'Start', news: 'Investment-News',
@@ -121,7 +129,8 @@ const T = {
     related: 'Verwandte Meldungen', links: 'Wie es weitergeht',
     parks: 'Industrieparks', industry: 'Branchenkarte',
     roadmap: 'Markteintritt', contact: 'Beratung anfragen',
-    back: 'Alle Investment-News', updated: 'Aus öffentlichen Quellen zusammengestellt'
+    back: 'Alle Investment-News', updated: 'Aus öffentlichen Quellen zusammengestellt',
+    n: ' Einträge', foreign: 'Ausländisch', issue: 'Nr. $1'
   }
 };
 
@@ -428,20 +437,38 @@ const TYPE_CLASS_I18N = {
   }
 };
 
-function ssrFeed(lang, items) {
+/* 来源串形如「浦东产业动态简报 · 第 45 期」：前半段按语种翻译，期号按语种格式
+   此前只取了前半段，期号在列表和详情页都被丢掉 */
+function localizeSource(raw, l10n, t) {
+  const s = String(raw || '');
+  if (!s) return '';
+  const parts = s.split(' · ');
+  const name = (l10n && l10n.sources && l10n.sources[parts[0]]) || parts[0];
+  if (!parts[1]) return name;
+  const issue = (l10n && l10n.issue) || (t && t.issue) || 'No. $1';
+  return name + ' · ' + parts[1].replace(/^第\s*(\d+)\s*期$/, issue);
+}
+
+function ssrFeed(lang, items, l10n) {
   const isCJK = lang.code.indexOf('zh') === 0;
   const isKO = lang.code === 'ko';
-  const L = isCJK
-    ? { place: '地点', scale: '规模', source: '来源', n: ' 条' }
-    : isKO
-      ? { place: '위치', scale: '규모', source: '출처', n: '건' }
-      : { place: 'Location', scale: 'Scale', source: 'Source', n: '' };
+  /* 标签优先取该语言的 labels（i18n/news/<lang>.json），否则退回 T 里的详情页词条，
+     保证 ja/es/zh-hant 不会落到英文或简体默认值 */
+  const t = T[lang.code] || T.en;
+  const lab = (l10n && l10n.labels) || {};
+  const L = {
+    place: lab.place || t.place,
+    scale: lab.scale || t.scale,
+    source: lab.source || t.source,
+    n: lab.n !== undefined ? lab.n : (t.n || ''),
+    foreign: lab.foreign || t.foreign || 'Foreign'
+  };
 
   const fmt = d => {
     const s = stamp(d);
     if (String(d).length === 7) {
       const m = parseInt(s.slice(5, 7), 10);
-      return { big: isKO ? m + '월' : isCJK ? m + '月' : MONTHS[m - 1], small: s.slice(0, 4) };
+      return { big: isKO ? m + '월' : isCJK || lang.code === 'ja' ? m + '月' : MONTHS[m - 1], small: s.slice(0, 4) };
     }
     return { big: s.slice(5, 7) + '.' + s.slice(8, 10), small: s.slice(0, 4) };
   };
@@ -466,7 +493,7 @@ function ssrFeed(lang, items) {
       return `<article class="news-card" data-ind="${esc(it.ind)}" data-area="${esc(it.area)}" data-type="${esc(it._rawType || it.type)}">
         <div class="news-head">
           <span class="ntag ntag--${tc}">${esc(it.type)}</span>
-          ${it.foreign ? `<span class="ntag ntag--foreign">${isCJK ? '外资' : lang.code === 'ja' ? '外資' : lang.code === 'ko' ? '외자' : 'Foreign'}</span>` : ''}
+          ${it.foreign ? `<span class="ntag ntag--foreign">${esc(L.foreign)}</span>` : ''}
           <span class="nind">${esc(it.industry || '')}</span>
         </div>
         <h4><a href="/${lang.dir}news/${it.id}/">${esc(it.title)}</a></h4>
@@ -479,7 +506,7 @@ function ssrFeed(lang, items) {
       </article>`;
     }).join('');
     return `<section class="news-group">
-      <div class="news-date"><b>${esc(f.big)}</b><span>${esc(f.small)}</span><i>${g.list.length}${L.n}</i></div>
+      <div class="news-date"><b>${esc(f.big)}</b><span>${esc(f.small)}</span><i>${g.list.length}${esc(L.n)}</i></div>
       <div class="news-items">${cards}</div>
     </section>`;
   }).join('');
@@ -518,9 +545,7 @@ for (const lang of LANGS) {
       type: o.type || it.type,
       industry: (l10n && l10n.ind && l10n.ind[it.ind]) || ZH_IND[it.ind] || it.ind,
       district: (l10n && l10n.area && l10n.area[it.area]) || ZH_AREA[it.area] || it.area,
-      source: it.source
-        ? ((l10n && l10n.sources && l10n.sources[String(it.source).split(' · ')[0]]) || String(it.source).split(' · ')[0])
-        : ''
+      source: localizeSource(it.source, l10n, t)
     };
   });
 
@@ -554,7 +579,7 @@ for (const lang of LANGS) {
   /* --- 列表页 SSR --- */
   const listFile = path.join(DIST, lang.dir, 'news.html');
   let list = fs.readFileSync(listFile, 'utf8');
-  const feed = ssrFeed(lang, items);
+  const feed = ssrFeed(lang, items, l10n);
   const next = replaceDivInner(list, 'class="news-feed" id="newsFeed"', feed);
   if (next !== list) {
     fs.writeFileSync(listFile, next);
@@ -564,10 +589,12 @@ for (const lang of LANGS) {
   }
 
   /* /news/ 带尾斜杠也要能打开：外链与分享常带斜杠，
-     而目录形式的请求不会命中 news.html，会直接 404 */
+     而目录形式的请求不会命中 news.html，会直接 404。
+     副本比原文件深一层，相对路径必须改成绝对路径，否则 assets/data 全部 404
+     （Cloudflare Pages 会把找不到的路径回落成首页 HTML，脚本直接失效） */
   const copyDir = path.join(DIST, lang.dir, 'news');
   fs.mkdirSync(copyDir, { recursive: true });
-  fs.writeFileSync(path.join(copyDir, 'index.html'), fs.readFileSync(listFile, 'utf8'));
+  fs.writeFileSync(path.join(copyDir, 'index.html'), rebaseAssets(fs.readFileSync(listFile, 'utf8')));
 }
 
 console.log(`新闻静态化完成：${pages} 张详情页 · ${lists} 张列表页 SSR · ${madeIds.length} 条条目`);

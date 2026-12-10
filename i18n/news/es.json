@@ -39,6 +39,14 @@
     "上海资讯周报": "Semanario de Información de Shanghái",
     "浦东发布": "Publicación de Pudong"
   },
+  "labels": {
+    "place": "Ubicación",
+    "scale": "Escala",
+    "source": "Fuente",
+    "n": " registros",
+    "foreign": "Extranjera"
+  },
+  "issue": "n.º $1",
   "items": {
     "2026-12-01-yanshan": {
       "type": "Primera piedra",
@@ -200,13 +208,6 @@
       "place": "Distrito de Jinshan · Parque industrial Carbon Valley Green Bay",
       "amount": "Superficie de 40 mu · Inversión de 250 millones de yuanes",
       "summary": "El proyecto ocupa 40 mu y cuenta con una inversión total de 250 millones de yuanes, emplea procesos de fabricación inteligentes y ecológicos, produce 60.000 toneladas anuales de aditivos y se espera que genere un valor de producción anual de 780 millones de yuanes una vez alcanzada la plena capacidad. Está posicionado como el centro de fabricación central y polo de innovación tecnológica de la cadena de suministro de Kekai en Asia-Pacífico."
-    },
-    "2026-12-02-beigene": {
-      "type": "Puesta en marcha",
-      "title": "BeiGene inaugura su centro de innovación en Shanghái, en Zhangjiang",
-      "place": "Distrito de Pudong · Zhangjiang",
-      "amount": "Centro de I+D",
-      "summary": "El centro es un centro de I+D creado por BeiGene que se coordinará con instituciones de investigación cercanas, socios industriales de la cadena de valor y proveedores de servicios profesionales para impulsar un ecosistema completo que abarque desde la investigación básica hasta la industrialización."
     }
   }
 }

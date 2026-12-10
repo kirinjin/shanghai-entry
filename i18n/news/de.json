@@ -43,7 +43,8 @@
     "place": "Ort",
     "scale": "Umfang",
     "source": "Quelle",
-    "n": " Einträge"
+    "n": " Einträge",
+    "foreign": "Ausländisch"
   },
   "issue": "Nr. $1",
   "items": {
@@ -207,13 +208,6 @@
       "place": "Bezirk Jinshan · Industrie park Carbon Valley Green Bay",
       "amount": "Fläche 40 Mu · Investition 250 Millionen Yuan",
       "summary": "Das Projekt umfasst eine Fläche von 40 Mu und eine Gesamtinvestition von 250 Millionen Yuan. Es nutzt intelligente und umweltfreundliche Fertigungsverfahren, produziert jährlich 60.000 Tonnen Additive und soll nach Erreichen der vollen Kapazität einen Jahresproduktionswert von 780 Millionen Yuan erzielen. Es ist als zentraler Fertigungshub und technologisches Innovationszentrum der Kekai-Lieferkette im asiatisch-pazifischen Raum positioniert."
-    },
-    "2026-12-02-beigene": {
-      "type": "Inbetriebnahme",
-      "title": "BeiGene eröffnet Innovationszentrum in Shanghai, Zhangjiang",
-      "place": "Pudong New Area · Zhangjiang",
-      "amount": "F&E-Zentrum",
-      "summary": "Das Zentrum ist ein von BeiGene eigenständig aufgebautes F&E-Zentrum, das mit umliegenden Forschungseinrichtungen, Industrie-partnern entlang der Wertschöpfungskette und professionellen Dienstleistern zusammenarbeitet, um ein vollständiges Ökosystem von der Grundlagenforschung bis zur Industrialisierung zu fördern."
     }
   }
 }

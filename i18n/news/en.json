@@ -39,6 +39,14 @@
     "上海资讯周报": "Shanghai Information Weekly",
     "浦东发布": "Pudong Release"
   },
+  "labels": {
+    "place": "Location",
+    "scale": "Scale",
+    "source": "Source",
+    "n": "",
+    "foreign": "Foreign"
+  },
+  "issue": "No. $1",
   "items": {
     "2026-12-01-yanshan": {
       "type": "Groundbreaking",
@@ -200,13 +208,6 @@
       "place": "Jinshan District · Carbon Valley Green Bay Industrial Park",
       "amount": "40 mu · RMB 250 million investment",
       "summary": "The project covers 40 mu with a total investment of RMB 250 million, adopts smart green manufacturing processes, produces 60,000 tons of additives annually, and is expected to generate an annual output value of RMB 780 million at full capacity. It is positioned as Kekai's core manufacturing hub and technology innovation center for its Asia-Pacific supply chain."
-    },
-    "2026-12-02-beigene": {
-      "type": "Opening",
-      "title": "BeiGene opens Shanghai Innovation Center in Zhangjiang",
-      "place": "Pudong New Area · Zhangjiang",
-      "amount": "R&D center",
-      "summary": "The center is a self-built R&D hub by BeiGene that will collaborate with nearby research institutions, industry partners across the value chain, and professional service providers to advance a full-chain ecosystem from basic research to industrialization."
     }
   }
 }

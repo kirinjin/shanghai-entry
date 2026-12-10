@@ -58,11 +58,17 @@
   var LANG = String(window.I18N_CURRENT || document.documentElement.lang || 'zh');
   var CJK = LANG.indexOf('zh') === 0;
   var KO = LANG.indexOf('ko') === 0;
-  var L = CJK
-    ? { place: '地点', scale: '规模', source: '来源', n: ' 条' }
-    : KO
-      ? { place: '위치', scale: '규모', source: '출처', n: '건' }
-      : { place: 'Location', scale: 'Scale', source: 'Source', n: '' };
+  var HANT = LANG.indexOf('zh-hant') === 0 || LANG.indexOf('zh-Hant') === 0;
+  var JA = LANG.indexOf('ja') === 0;
+  var L = HANT
+    ? { place: '地點', scale: '規模', source: '來源', n: ' 條', foreign: '外資' }
+    : CJK
+      ? { place: '地点', scale: '规模', source: '来源', n: ' 条', foreign: '外资' }
+      : KO
+        ? { place: '위치', scale: '규모', source: '출처', n: '건', foreign: '외자' }
+        : JA
+          ? { place: '場所', scale: '規模', source: '出典', n: '件', foreign: '外資' }
+          : { place: 'Location', scale: 'Scale', source: 'Source', n: '', foreign: 'Foreign' };
   if (L10N && L10N.labels) Object.keys(L10N.labels).forEach(function (k) { L[k] = L10N.labels[k]; });
   var NW = L.nw || (LANG.indexOf('zh') === 0 ? '新'
     : LANG.indexOf('ja') === 0 ? '新着'
@@ -141,7 +147,7 @@
         ' data-ind="' + esc(it.ind) + '" data-area="' + esc(it.area) + '" data-type="' + esc(it.type) + '">' +
         '<div class="news-head">' +
         '<span class="ntag ntag--' + (TYPE_CLASS[it.type] || 'build') + '">' + esc(it.typeLabel || it.type) + '</span>' +
-        (it.foreign ? '<span class="ntag ntag--foreign">外资</span>' : '') +
+        (it.foreign ? '<span class="ntag ntag--foreign">' + esc(L.foreign) + '</span>' : '') +
         (fresh ? '<span class="ntag ntag--new">' + esc(NW) + '</span>' : '') +
         '<span class="nind">' + esc(IND[it.ind] || '') + '</span>' +
         '</div>' +
@@ -155,7 +161,7 @@
         '</article>';
     }).join('');
     return '<section class="news-group">' +
-      '<div class="news-date"><b>' + esc(f.big) + '</b><span>' + esc(f.small) + '</span><i>' + g.list.length + ' 条</i></div>' +
+      '<div class="news-date"><b>' + esc(f.big) + '</b><span>' + esc(f.small) + '</span><i>' + g.list.length + esc(L.n) + '</i></div>' +
       '<div class="news-items">' + cards + '</div>' +
       '</section>';
   }).join('');

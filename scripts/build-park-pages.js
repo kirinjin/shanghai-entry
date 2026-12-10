@@ -18,6 +18,7 @@
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
+const { rebaseAssets } = require('./rebase-paths');
 
 const ROOT = path.resolve(__dirname, '..');
 const DIST = path.join(ROOT, 'dist');
@@ -624,10 +625,11 @@ for (const lang of AVAILABLE) {
   const linked = linkifyCards(raw, SLUGS).replace(/\/__LANG__/g, '/' + lang.dir);
   if (linked !== raw) { fs.writeFileSync(listFile, linked); lists++; }
 
+  /* 副本深一层，相对资源引用改绝对路径；否则 /ja/parks/ 的 css/js 全部 404 */
   fs.mkdirSync(path.join(DIST, lang.dir, 'parks'), { recursive: true });
   fs.writeFileSync(
     path.join(DIST, lang.dir, 'parks', 'index.html'),
-    fs.readFileSync(listFile, 'utf8')
+    rebaseAssets(fs.readFileSync(listFile, 'utf8'))
   );
 }
 

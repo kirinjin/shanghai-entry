@@ -41,10 +41,18 @@ const files = walk(DIST);
 const issues = { dead: [], noTitle: [], noDesc: [], dupTitle: [], noCanonical: [], longTitle: [], badHreflang: [] };
 const titleMap = new Map();
 const seenUrls = new Set();
+let noindexSkipped = 0;
 
 for (const f of files) {
   const html = fs.readFileSync(f, 'utf8');
   const rel = '/' + path.relative(DIST, f).replace(/\\/g, '/');
+
+  /* noindex 页（社媒素材页这类）本来就不给搜索引擎看，
+     不该按「有没有 description / canonical」来要求它 */
+  if (/<meta\s+name=["']robots["']\s+content=["'][^"']*noindex/i.test(html)) {
+    noindexSkipped++;
+    continue;
+  }
 
   const title = (html.match(/<title>([\s\S]*?)<\/title>/) || [, ''])[1].trim();
   const desc = (html.match(/<meta\s+name="description"\s+content="([^"]*)"/) || [, ''])[1].trim();
@@ -95,7 +103,7 @@ const line = (label, arr, limit = 8) => {
   return `  ✗ ${label}（${arr.length}）\n${shown}${arr.length > limit ? `\n      · …另有 ${arr.length - limit} 项` : ''}`;
 };
 
-console.log(`\nSEO 自检 · ${files.length} 个页面 · sitemap ${sitemapUrls} 条\n`);
+console.log(`\nSEO 自检 · ${files.length - noindexSkipped} 个页面${noindexSkipped ? `（另有 ${noindexSkipped} 个 noindex 页已跳过）` : ''} · sitemap ${sitemapUrls} 条\n`);
 console.log(line('无死链', issues.dead));
 console.log(line('标题完整', issues.noTitle));
 console.log(line('标题不超长（≤75）', issues.longTitle));

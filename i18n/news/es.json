@@ -37,7 +37,10 @@
     "中国网": "China.org.cn",
     "中国新闻网上海频道": "Canal de Shanghái de China News Service",
     "上海资讯周报": "Semanario de Información de Shanghái",
-    "浦东发布": "Publicación de Pudong"
+    "浦东发布": "Publicación de Pudong",
+    "东方财富网": "East Money",
+    "Sohu": "Sohu",
+    "观点网": "Guandian"
   },
   "labels": {
     "place": "Ubicación",
@@ -208,6 +211,34 @@
       "place": "Distrito de Jinshan · Parque industrial Carbon Valley Green Bay",
       "amount": "Superficie de 40 mu · Inversión de 250 millones de yuanes",
       "summary": "El proyecto ocupa 40 mu y cuenta con una inversión total de 250 millones de yuanes, emplea procesos de fabricación inteligentes y ecológicos, produce 60.000 toneladas anuales de aditivos y se espera que genere un valor de producción anual de 780 millones de yuanes una vez alcanzada la plena capacidad. Está posicionado como el centro de fabricación central y polo de innovación tecnológica de la cadena de suministro de Kekai en Asia-Pacífico."
+    },
+    "2026-12-10-lid1228236": {
+      "type": "Puesta en marcha",
+      "title": "Inaugurado el Edificio Shanghai Bay Area, el Centro de Innovación de IA de Alibaba Cloud se instala en Jinshan",
+      "place": "Distrito de Jinshan · Shanghai Bay Area",
+      "amount": "",
+      "summary": "El Edificio Shanghai Bay Area, nuevo hito de innovación científica y tecnológica del distrito de Jinshan, ha sido inaugurado oficialmente, y con él se han instalado proyectos como el Centro de Innovación de IA de Alibaba Cloud, que ofrecen soporte de infraestructura para la concentración de la industria de inteligencia artificial regional e impulsan la mejora de la capacidad de innovación de Jinshan."
+    },
+    "2026-12-10-688725html": {
+      "type": "Inicio de producción",
+      "title": "Entra en operación la terminal automatizada Xiaoyangshan Norte Oeste-I de SIPG",
+      "place": "Nueva Área de Lingang · Puerto de aguas profundas de Yangshan, zona de trabajo Xiaoyangshan Norte",
+      "amount": "843 metros de línea de atraque y 1,17 millones de metros cuadrados de superficie terrestre",
+      "summary": "El 10 de diciembre entró oficialmente en operación la terminal Xiaoyangshan Norte Oeste-I del puerto de aguas profundas de Yangshan, en el Centro Internacional de Transporte Marítimo de Shanghái, operada por Shanghai Shengdong International Container Terminal Co., Ltd., filial de SIPG. La terminal cuenta con 843 metros de línea de atraque, cuatro muelles para contenedores de 20.000 toneladas, una superficie terrestre de 1,17 millones de metros cuadrados y una capacidad anual de diseño de 1,5 millones de TEU; sus equipos principales son de fabricación china y de propulsión totalmente eléctrica con cero emisiones."
+    },
+    "2026-12-10-0000051334": {
+      "type": "Inicio de producción",
+      "title": "Entra en operación la terminal de contenedores del tramo oeste 1 del área norte de Xiaoyangshan",
+      "place": "Nueva Área de Lingang · Xiaoyangshan",
+      "amount": "843 metros de línea de atraque",
+      "summary": "Ha entrado en operación el tramo oeste 1 de la terminal de contenedores y las obras complementarias del área de trabajo norte de Xiaoyangshan, en el puerto de aguas profundas de Yangshan, con 843 metros de línea de atraque y una capacidad adicional de 1,5 millones de TEU. El proyecto incorpora el sistema Neo-TOS de desarrollo propio, emplea procesos de carga y descarga totalmente automatizados y cuenta con más de 100 equipos principales de manipulación, configurando 5 rutas operativas y 20 zonas automatizadas de contenedores; es la tercera terminal de contenedores totalmente automatizada del puerto de Shanghái."
+    },
+    "2026-12-09-639508html": {
+      "type": "Inicio de obras",
+      "title": "El proyecto industrial HALOOO de Semir en Shanghái amplía su inversión a 1.500 millones de yuanes y prevé finalizar en 2026",
+      "place": "Distrito de Minhang · Wujing",
+      "amount": "1.500 millones de yuanes",
+      "summary": "El proyecto industrial HALOOO de Shanghái, desarrollado por Semir en la localidad de Wujing, distrito de Minhang, Shanghái, aumenta su inversión total de 1.006 millones a 1.500 millones de yuanes, ocupa 75 mu y amplía su superficie construida total de aproximadamente 172.000 a 220.000 metros cuadrados, de los cuales la superficie subterránea se amplía a 68.000 metros cuadrados, añadiendo aparcamiento, salas de equipos y espacio de almacenamiento. El proyecto comenzó en septiembre de 2023, la estructura principal se coronó en agosto de 2025 y se posiciona como el Centro de Operaciones Internacionales de Semir en Shanghái, albergando la sede internacional, la sede de moda y la sede de emprendimiento."
     }
   }
 }

@@ -37,7 +37,10 @@
     "中国网": "China.org.cn",
     "中国新闻网上海频道": "Canal de Xangai do China News Service",
     "上海资讯周报": "Semanário de Informação de Xangai",
-    "浦东发布": "Publicação de Pudong"
+    "浦东发布": "Publicação de Pudong",
+    "东方财富网": "East Money",
+    "Sohu": "Sohu",
+    "观点网": "Guandian"
   },
   "labels": {
     "place": "Local",
@@ -208,6 +211,34 @@
       "place": "Distrito de Jinshan · Parque industrial Carbon Valley Green Bay",
       "amount": "Área de 40 mu · Investimento de 250 milhões de yuans",
       "summary": "O projeto ocupa 40 mu e tem investimento total de 250 milhões de yuans, utiliza processos de fabricação inteligentes e verdes, produz 60.000 toneladas anuais de aditivos e espera-se gerar um valor de produção anual de 780 milhões de yuans após atingir a capacidade total. Está posicionado como o centro de fabricação central e polo de inovação tecnológica da cadeia de suprimentos da Kekai na Ásia-Pacífico."
+    },
+    "2026-12-10-lid1228236": {
+      "type": "Entrada em operação",
+      "title": "Edifício Shanghai Bay Area é inaugurado e Centro de Inovação em IA da Alibaba Cloud chega a Jinshan",
+      "place": "Distrito de Jinshan · Shanghai Bay Area",
+      "amount": "",
+      "summary": "O Edifício Shanghai Bay Area, novo marco de inovação científica e tecnológica do distrito de Jinshan, foi oficialmente inaugurado, e projetos como o Centro de Inovação em IA da Alibaba Cloud foram instalados simultaneamente, oferecendo suporte de infraestrutura para a concentração da indústria de inteligência artificial regional e impulsionando a melhoria da capacidade de inovação de Jinshan."
+    },
+    "2026-12-10-688725html": {
+      "type": "Início da produção",
+      "title": "Terminal automatizado Xiaoyangshan Norte Oeste-I da SIPG entra em operação",
+      "place": "Nova Área de Lingang · Porto de águas profundas de Yangshan, área de trabalho Xiaoyangshan Norte",
+      "amount": "843 metros de cais e 1,17 milhão de metros quadrados de área terrestre",
+      "summary": "Em 10 de dezembro, entrou oficialmente em operação o terminal Xiaoyangshan Norte Oeste-I do porto de águas profundas de Yangshan, no Centro Internacional de Transporte Marítimo de Xangai, operado pela Shanghai Shengdong International Container Terminal Co., Ltd., subsidiária da SIPG. O terminal possui 843 metros de cais, quatro berços para contêineres de 20 mil toneladas, área terrestre de 1,17 milhão de metros quadrados e capacidade anual projetada de 1,5 milhão de TEU; seus equipamentos principais são de fabricação chinesa e de propulsão totalmente elétrica, com zero emissões."
+    },
+    "2026-12-10-0000051334": {
+      "type": "Início da produção",
+      "title": "Terminal de contêineres do trecho oeste 1 da área norte de Xiaoyangshan entra em operação",
+      "place": "Nova Área de Lingang · Xiaoyangshan",
+      "amount": "843 metros de cais",
+      "summary": "Entrou em operação o trecho oeste 1 do terminal de contêineres e das obras complementares da área de trabalho norte de Xiaoyangshan, no porto de águas profundas de Yangshan, com 843 metros de cais e capacidade adicional de 1,5 milhão de TEU. O projeto utiliza o sistema Neo-TOS de desenvolvimento próprio, adota processos de carga e descarga totalmente automatizados e conta com mais de 100 equipamentos principais de movimentação, formando 5 rotas operacionais e 20 áreas automatizadas de contêineres; é o terceiro terminal de contêineres totalmente automatizado do porto de Xangai."
+    },
+    "2026-12-09-639508html": {
+      "type": "Início das obras",
+      "title": "Projeto industrial HALOOO da Semir em Xangai aumenta investimento para 1,5 bilhão de yuans e previsão de conclusão no final de 2026",
+      "place": "Distrito de Minhang · Wujing",
+      "amount": "1,5 bilhão de yuans",
+      "summary": "O projeto industrial HALOOO de Xangai, desenvolvido pela Semir no distrito de Minhang, cidade de Wujing, tem seu investimento total aumentado de 1,006 bilhão para 1,5 bilhão de yuans, ocupa 75 mu e a área construída total é ampliada de aproximadamente 172 mil para 220 mil metros quadrados, dos quais a área subterrânea é expandida para 68 mil metros quadrados, adicionando estacionamento, salas de equipamentos e espaço de armazenamento. O projeto começou em setembro de 2023, a estrutura principal foi concluída em agosto de 2025 e está posicionado como o Centro de Operações Internacionais da Semir em Xangai, abrigando a sede internacional, a sede de moda e a sede de empreendedorismo."
     }
   }
 }

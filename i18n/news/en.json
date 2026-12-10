@@ -37,7 +37,10 @@
     "中国网": "China.org.cn",
     "中国新闻网上海频道": "China News Service Shanghai Channel",
     "上海资讯周报": "Shanghai Information Weekly",
-    "浦东发布": "Pudong Release"
+    "浦东发布": "Pudong Release",
+    "东方财富网": "East Money",
+    "Sohu": "Sohu",
+    "观点网": "Guandian"
   },
   "labels": {
     "place": "Location",
@@ -208,6 +211,34 @@
       "place": "Jinshan District · Carbon Valley Green Bay Industrial Park",
       "amount": "40 mu · RMB 250 million investment",
       "summary": "The project covers 40 mu with a total investment of RMB 250 million, adopts smart green manufacturing processes, produces 60,000 tons of additives annually, and is expected to generate an annual output value of RMB 780 million at full capacity. It is positioned as Kekai's core manufacturing hub and technology innovation center for its Asia-Pacific supply chain."
+    },
+    "2026-12-10-lid1228236": {
+      "type": "Opening",
+      "title": "Shanghai Bay Area Tower Opens, Alibaba Cloud AI Innovation Center Lands in Jinshan",
+      "place": "Jinshan District · Shanghai Bay Area",
+      "amount": "",
+      "summary": "The Shanghai Bay Area Tower, a new sci-tech innovation landmark in Jinshan District, has officially opened, with a batch of sci-tech innovation projects including the Alibaba Cloud AI Innovation Center landing simultaneously to provide carrier support for the regional AI industry cluster and boost Jinshan's sci-tech innovation capabilities."
+    },
+    "2026-12-10-688725html": {
+      "type": "Production start",
+      "title": "SIPG's Xiaoyangshan North West-I automated terminal begins operations",
+      "place": "Lingang New Area · Yangshan Deep-Water Port, Xiaoyangshan North working area",
+      "amount": "843 meters of quay line; 1.17 million square meters of land area",
+      "summary": "On December 10, the Xiaoyangshan North West-I terminal at the Yangshan Deep-Water Port of the Shanghai International Shipping Center officially began operations, operated by Shanghai Shengdong International Container Terminal Co., Ltd., a subsidiary of SIPG. The terminal has 843 meters of quay line, four 20,000-tonne container berths, 1.17 million square meters of land area and a designed annual capacity of 1.5 million TEU; its core equipment is entirely made in China and fully electric with zero emissions."
+    },
+    "2026-12-10-0000051334": {
+      "type": "Production start",
+      "title": "Container terminal at West Section 1 of Xiaoyangshan North Area begins operation",
+      "place": "Lingang New Area · Xiaoyangshan",
+      "amount": "843-meter berth line",
+      "summary": "West Section 1 of the container terminal and supporting works at the Xiaoyangshan North Area of Yangshan Deep-Water Port has begun operation, with an 843-meter berth line and 1.5 million TEU of added capacity. The project uses the self-developed Neo-TOS system and fully automated handling processes, with more than 100 major handling units forming 5 operating routes and 20 automated container zones; it is the third fully automated container terminal at the Port of Shanghai."
+    },
+    "2026-12-09-639508html": {
+      "type": "Construction start",
+      "title": "Semir's Shanghai HALOOO industrial project raises investment to RMB 1.5 billion, completion expected by end-2026",
+      "place": "Minhang District · Wujing",
+      "amount": "RMB 1.5 billion",
+      "summary": "The Shanghai HALOOO industrial project developed by Semir in Wujing, Minhang District, Shanghai, has increased its total investment from RMB 1.006 billion to RMB 1.5 billion, covers 75 mu, and expands its total floor area from approximately 172,000 to 220,000 square meters, with underground space expanded to 68,000 square meters, adding parking, equipment rooms, and storage space. The project broke ground in September 2023, topped out in August 2025, and is positioned as Semir's Shanghai International Operations Center, housing the international headquarters, fashion headquarters, and entrepreneurship headquarters."
     }
   }
 }

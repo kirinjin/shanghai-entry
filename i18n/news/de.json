@@ -37,7 +37,10 @@
     "中国网": "China.org.cn",
     "中国新闻网上海频道": "China News Service Shanghai-Kanal",
     "上海资讯周报": "Shanghai Informationswochenblatt",
-    "浦东发布": "Pudong Veröffentlichung"
+    "浦东发布": "Pudong Veröffentlichung",
+    "东方财富网": "East Money",
+    "Sohu": "Sohu",
+    "观点网": "Guandian"
   },
   "labels": {
     "place": "Ort",
@@ -208,6 +211,34 @@
       "place": "Bezirk Jinshan · Industrie park Carbon Valley Green Bay",
       "amount": "Fläche 40 Mu · Investition 250 Millionen Yuan",
       "summary": "Das Projekt umfasst eine Fläche von 40 Mu und eine Gesamtinvestition von 250 Millionen Yuan. Es nutzt intelligente und umweltfreundliche Fertigungsverfahren, produziert jährlich 60.000 Tonnen Additive und soll nach Erreichen der vollen Kapazität einen Jahresproduktionswert von 780 Millionen Yuan erzielen. Es ist als zentraler Fertigungshub und technologisches Innovationszentrum der Kekai-Lieferkette im asiatisch-pazifischen Raum positioniert."
+    },
+    "2026-12-10-lid1228236": {
+      "type": "Inbetriebnahme",
+      "title": "Shanghai Bay Area Tower eröffnet, Alibaba Cloud AI Innovation Center zieht nach Jinshan",
+      "place": "Bezirk Jinshan · Shanghai Bay Area",
+      "amount": "",
+      "summary": "Der Shanghai Bay Area Tower, ein neues Wahrzeichen für wissenschaftliche und technologische Innovation im Bezirk Jinshan, wurde offiziell eröffnet. Gleichzeitig haben sich Projekte wie das Alibaba Cloud AI Innovation Center angesiedelt, die als Träger für die Ansiedlung der regionalen KI-Industrie dienen und die Innovationsfunktion von Jinshan stärken."
+    },
+    "2026-12-10-688725html": {
+      "type": "Produktionsstart",
+      "title": "SIPG nimmt automatisierten Terminal Xiaoyangshan Nord West-I in Betrieb",
+      "place": "Neue Area Lingang · Tiefwasserhafen Yangshan, Arbeitsbereich Xiaoyangshan Nord",
+      "amount": "843 Meter Kailänge, 1,17 Millionen Quadratmeter Landfläche",
+      "summary": "Am 10. Dezember wurde der Terminal Xiaoyangshan Nord West-I im Tiefwasserhafen Yangshan des Internationalen Schifffahrtszentrums Shanghai offiziell in Betrieb genommen; betrieben wird er von der Shanghai Shengdong International Container Terminal Co., Ltd., einer Tochtergesellschaft von SIPG. Der Terminal verfügt über 843 Meter Kailänge, vier Containerliegeplätze für 20.000-Tonnen-Schiffe, eine Landfläche von 1,17 Millionen Quadratmetern und eine ausgelegte Jahreskapazität von 1,5 Millionen TEU; die Kernausrüstung ist vollständig in China gefertigt und vollelektrisch mit null Emissionen."
+    },
+    "2026-12-10-0000051334": {
+      "type": "Produktionsstart",
+      "title": "Containerterminal Westabschnitt 1 im Nordbereich Xiaoyangshan offiziell in Betrieb",
+      "place": "Neue Lingang-Zone · Xiaoyangshan",
+      "amount": "843 Meter Kailänge",
+      "summary": "Der Westabschnitt 1 des Containerterminals und der zugehörigen Anlagen im Nordbereich Xiaoyangshan des Tiefwasserhafens Yangshan ist in Betrieb gegangen. Die Kailänge beträgt 843 Meter, die zusätzliche Umschlagskapazität 1,5 Millionen TEU. Das Projekt nutzt das selbst entwickelte Neo-TOS-System, setzt vollautomatisierte Umschlagverfahren ein und verfügt über mehr als 100 Hauptumschlaggeräte; es bildet 5 Betriebswege und 20 automatisierte Containerbereiche und ist das dritte vollautomatisierte Containerterminal des Hafens Shanghai."
+    },
+    "2026-12-09-639508html": {
+      "type": "Baubeginn",
+      "title": "Semir erhöht Investition in Shanghai-HALOOO-Industrieprojekt auf 1,5 Mrd. Yuan, Fertigstellung Ende 2026 geplant",
+      "place": "Stadtbezirk Minhang · Wujing",
+      "amount": "1,5 Mrd. Yuan",
+      "summary": "Das von Semir im Stadtbezirk Minhang, Wujing, entwickelte Shanghai-HALOOO-Industrieprojekt erhöht seine Gesamtinvestition von 1,006 Mrd. auf 1,5 Mrd. Yuan, umfasst 75 Mu und die Gesamtgeschossfläche wird von etwa 172.000 auf 220.000 Quadratmeter erweitert, wobei die unterirdische Fläche auf 68.000 Quadratmeter ausgeweitet wird und Parkgaragen, Technikräume und Lagerflächen hinzukommen. Das Projekt begann im September 2023, der Rohbau wurde im August 2025 fertiggestellt, und es ist als Semir Shanghai International Operations Center positioniert, das die internationale Zentrale, die Modezentrale und die Gründerzentrale beherbergt."
     }
   }
 }

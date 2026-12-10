@@ -202,18 +202,42 @@ async function withChrome(fn) {
   const child = spawn(CHROME, ['--headless=new', '--disable-gpu', '--no-sandbox', '--no-proxy-server',
     '--hide-scrollbars', '--force-device-scale-factor=1', `--remote-debugging-port=${port}`,
     `--user-data-dir=${profile}`, 'about:blank'], { stdio: 'ignore' });
-  await new Promise((r) => setTimeout(r, 2200));
-  const list = await (await fetch(`http://127.0.0.1:${port}/json/list`)).json();
-  const target = list.find((t) => t.type === 'page');
-  const ws = new WebSocket(target.webSocketDebuggerUrl);
-  let id = 0;
-  const pend = new Map();
-  ws.onmessage = (e) => { const m = JSON.parse(e.data); if (m.id && pend.has(m.id)) { pend.get(m.id)(m.result); pend.delete(m.id); } };
-  await new Promise((r) => (ws.onopen = r));
-  const send = (method, params = {}) => new Promise((res) => { const i = ++id; pend.set(i, res); ws.send(JSON.stringify({ id: i, method, params })); });
-  await send('Page.enable');
-  await send('Runtime.enable');
-  try { await fn(send); } finally { ws.close(); child.kill(); }
+  try {
+    /* 轮询等调试端口就绪。原来固定睡 2.2 秒再来一次 fetch，Chrome 起不来时
+       这里会一直挂着——CI 上整个部署能卡到超时。改成有限次重试。 */
+    let target = null;
+    for (let i = 0; i < 25 && !target; i++) {
+      await new Promise((r) => setTimeout(r, 800));
+      try {
+        const r = await fetch(`http://127.0.0.1:${port}/json/list`, { signal: AbortSignal.timeout(1500) });
+        if (!r.ok) continue;
+        const list = await r.json();
+        target = list.find((t) => t.type === 'page');
+      } catch { /* 端口还没起来 */ }
+    }
+    if (!target) throw new Error('Chrome 调试端口无响应（服务端多半没有可用浏览器）');
+
+    const ws = new WebSocket(target.webSocketDebuggerUrl);
+    let id = 0;
+    const pend = new Map();
+    ws.onmessage = (e) => { const m = JSON.parse(e.data); if (m.id && pend.has(m.id)) { pend.get(m.id)(m.result); pend.delete(m.id); } };
+    await new Promise((res, rej) => {
+      const t = setTimeout(() => rej(new Error('CDP 连接超时')), 15000);
+      ws.onopen = () => { clearTimeout(t); res(); };
+      ws.onerror = () => { clearTimeout(t); rej(new Error('CDP 连接失败')); };
+    });
+    const send = (method, params = {}) => new Promise((res, rej) => {
+      const i = ++id;
+      const t = setTimeout(() => { pend.delete(i); rej(new Error('CDP 超时: ' + method)); }, 25000);
+      pend.set(i, (v) => { clearTimeout(t); res(v); });
+      ws.send(JSON.stringify({ id: i, method, params }));
+    });
+    await send('Page.enable');
+    await send('Runtime.enable');
+    try { await fn(send); } finally { try { ws.close(); } catch { /* ignore */ } }
+  } finally {
+    try { child.kill(); } catch { /* ignore */ }
+  }
 }
 
 async function shoot(send, html, out, w, h) {

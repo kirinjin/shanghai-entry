@@ -25,7 +25,6 @@
 
 const fs = require('fs');
 const path = require('path');
-const cards = require('./social-cards');
 
 const ROOT = path.resolve(__dirname, '..');
 const DIR = path.join(ROOT, 'dist', 'social');
@@ -83,11 +82,23 @@ function main() {
   let rendered = 0;
   if (need.length) {
     console.log(`出图 ${need.length} 张（缓存复用 ${fromCache} 张，已有 ${items.length - need.length - fromCache} 张）…`);
-    const jobs = need.map((i) => ({
-      id: i.id, lang: 'en', cls: 'v', name: i.id,
-      why: (copy[i.id] && copy[i.id].why) || ''
-    }));
-    cards.render(jobs, { outDir: RENDER_TMP }).then((list) => {
+    /* 惰性加载：没有浏览器时 social-cards 在模块顶层就会抛错，
+       那会把整个导出一起带走。这里降级成「出不了图，但页面照常生成」。 */
+    let pending = null;
+    try {
+      const cards = require('./social-cards');
+      const jobs = need.map((i) => ({
+        id: i.id, lang: 'en', cls: 'v', name: i.id,
+        why: (copy[i.id] && copy[i.id].why) || ''
+      }));
+      pending = cards.render(jobs, { outDir: RENDER_TMP });
+    } catch (e) {
+      console.error('⚠ 无法渲染图卡（本机或 CI 没有可用 Chrome）:', e.message);
+      console.error('  feed.json 与素材页照常生成，缺图条目在页面上会是空白。');
+      finish();
+      return;
+    }
+    pending.then((list) => {
       for (const r of list) {
         const name = r.name + '.jpg';
         fs.copyFileSync(r.file, path.join(DIR, name));
@@ -95,7 +106,7 @@ function main() {
       }
       rendered = list.length;
       finish();
-    }).catch((e) => { console.error('出图失败:', e.message); finish(); });
+    }).catch((e) => { console.error('⚠ 出图失败:', e.message); finish(); });
   } else {
     finish();
   }

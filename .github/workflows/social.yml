@@ -25,6 +25,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # 提交后要主动触发部署，见最后一步
 
 concurrency:
   group: social-post
@@ -101,13 +102,24 @@ jobs:
           if-no-files-found: ignore
 
       - name: 回写记录
+        id: commit
         run: |
           git config user.name "shanghaientry-bot"
           git config user.email "bot@shanghaientry.com"
           git add data/social-copy.json data/social-sent.json
           if git diff --staged --quiet; then
             echo "没有变化，跳过提交"
+            echo "changed=0" >> $GITHUB_OUTPUT
           else
             git commit -m "chore(social): 更新社媒素材与发布记录 $(TZ=Asia/Shanghai date +%F)"
             git push
+            echo "changed=1" >> $GITHUB_OUTPUT
           fi
+
+      # 内置 token 推送不会再触发别的 workflow（GitHub 防递归的规则），
+      # 所以这里显式叫一次部署，否则文案和图卡更新了、线上素材页还是旧的。
+      - name: 触发部署
+        if: steps.commit.outputs.changed == '1'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run deploy.yml --ref main || echo "::warning::部署触发失败，可在 Actions 里手动重跑「构建并部署」"

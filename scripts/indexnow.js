@@ -72,7 +72,7 @@ const ENDPOINTS = [
   'https://www.bing.com/indexnow',
   'https://yandex.com/indexnow',
   'https://search.seznam.cz/indexnow',
-  'https://www.naver.com/indexnow'
+  'https://searchadvisor.naver.com/indexnow'
 ];
 
 async function postOne(endpoint, body) {

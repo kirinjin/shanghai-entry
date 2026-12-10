@@ -116,6 +116,27 @@ async function askModel(batch) {
 const HASHTAGS_FB = '#Shanghai #FDI #ChinaMarketEntry';
 const HASHTAGS_X = '#Shanghai #FDI';
 
+/* hook 截断：能留整句就留整句，超长再按词边界退，且不留 of/with 这类悬空词。
+   原来 fallback 直接 slice(0,95)，把 "...total investment of about RMB 1.162 billion"
+   切成 "...total investment of"，读起来像断线。 */
+const DANGLING = new Set(['of', 'with', 'the', 'a', 'an', 'and', 'in', 'at', 'for', 'to',
+  'on', 'by', 'from', 'as', 'that', 'which', 'its', 'their', 'about', 'over', 'into']);
+function trimHook(text, max = 150) {
+  const s = String(text || '').replace(/\s+/g, ' ').trim();
+  if (s.length <= max) return s;
+  const first = s.split(/(?<=[.!?])\s+/)[0] || s;
+  if (first.length <= max) return first;
+  let cut = first.slice(0, max);
+  cut = cut.slice(0, cut.lastIndexOf(' '));
+  // 尾词是介词/冠词就再退一个词，避免 "… investment of"
+  for (let i = 0; i < 3; i++) {
+    const w = cut.slice(cut.lastIndexOf(' ') + 1).toLowerCase().replace(/[^a-z]/g, '');
+    if (!DANGLING.has(w)) break;
+    cut = cut.slice(0, cut.lastIndexOf(' '));
+  }
+  return cut.replace(/[,\-–—:;]$/, '') + '…';
+}
+
 /* 正文摘要按整句截到 380 字符，避免 feed 里一屏全是字 */
 function trimSummary(text, max = 380) {
   const s = String(text || '').replace(/\s+/g, ' ').trim();
@@ -131,6 +152,7 @@ function trimSummary(text, max = 380) {
 }
 
 function assemble(b, hook, why) {
+  hook = trimHook(hook);
   const meta = [b.place, b.type, b.date].filter(Boolean).join(' · ');
   const link = `${SITE}/news?utm_source=facebook&utm_medium=social&utm_campaign=dealflow`;
 
@@ -180,11 +202,12 @@ async function main() {
     let basic = 0;
     for (const it of missing.slice(0, LIMIT)) {
       const b = brief(it, en);
-      cache.items[it.id] = assemble(b, String(b.title || '').slice(0, 95), '');
+      cache.items[it.id] = assemble(b, b.title, '');
       basic += 1;
     }
     saveCache(cache);
     console.log(`\n无密钥，已写入基础文案 ${basic} 条（标题 + 摘要，无 Why it matters）`);
+    console.log('提示：配 DEEPSEEK_API_KEY 后跑 --force 可补上判断句，文案质量差别很大。');
     return;
   }
 

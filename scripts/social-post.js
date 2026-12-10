@@ -112,29 +112,45 @@ async function main() {
   }
   console.log('本次发布:', picks.map((p) => p.id).join(', '));
 
+  /* 图卡优先复用 social-export.js 已导出那张（dist/social，同一份文件
+     既当发布图又当公网图床），缺了才现渲染，避免同一条重复出两张。 */
+  const EXPORTED = path.join(ROOT, 'dist', 'social');
+  const exportedOf = (id) => {
+    const p = path.join(EXPORTED, id + '.jpg');
+    return fs.existsSync(p) ? p : null;
+  };
+
   const jobs = [];
-  for (const it of picks) jobs.push({ id: it.id, lang: 'en', cls: 'v', name: it.id + '-v' });
-  const rendered = await cards.render(jobs, { outDir: OUT });
-  console.log('图卡:', rendered.map((r) => path.relative(ROOT, r.file)).join(', '));
+  for (const it of picks) {
+    if (exportedOf(it.id)) continue;
+    const c = (copy.items || {})[it.id] || {};
+    // why 传进去，图卡才会渲染「Why it matters」区块——之前一直空着
+    jobs.push({ id: it.id, lang: 'en', cls: 'v', why: c.why || '', name: it.id + '-v' });
+  }
+  const rendered = jobs.length ? await cards.render(jobs, { outDir: OUT }) : [];
+  for (const r of rendered) console.log('  新出图:', path.relative(ROOT, r.file));
 
   let posted = 0;
+  let skipped = 0;
   for (const it of picks) {
     const c = (copy.items || {})[it.id];
     if (!c) {
       console.log('  ⚠ 缺少文案，跳过（先跑 node scripts/social-copy.js）:', it.id);
       continue;
     }
-    const card = rendered.find((r) => r.name === it.id + '-v');
+    const cardFile = exportedOf(it.id) || (rendered.find((r) => r.name === it.id + '-v') || {}).file;
+    if (!cardFile) { console.log('  ⚠ 找不到图卡，跳过:', it.id); continue; }
     console.log('\n--- ' + it.id + ' ---\n' + c.caption + '\n');
 
     if (DRY) { console.log('[dry-run] 未发布'); continue; }
     if (!PAGE_ID || !TOKEN) {
       console.log('  ⚠ 未配置 FB_PAGE_ID / FB_PAGE_TOKEN，跳过发布（不算失败）。');
+      skipped += 1;
       continue;
     }
 
     try {
-      const pid = await postPhoto(card.file, c.caption);
+      const pid = await postPhoto(cardFile, c.caption);
       state.ids.push(it.id);
       state.log.push({ id: it.id, platform: 'facebook', post_id: pid, at: new Date().toISOString() });
       saveState(state);
@@ -148,6 +164,12 @@ async function main() {
   }
 
   if (posted) console.log(`\n完成，本次发布 ${posted} 条。`);
+  if (skipped) {
+    console.log(`\n${skipped} 条因缺凭据未发布。图卡已生成，可手动发：`);
+    console.log('  1) node scripts/social-export.js   把图卡和文案同步到 social/ 素材页');
+    console.log('  2) 打开 https://shanghaientry.com/social  取图 + 复制文案');
+    console.log('  配置 FB_PAGE_ID / FB_PAGE_TOKEN 后可全自动发布。');
+  }
 }
 
 if (require.main === module) {

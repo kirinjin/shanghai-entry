@@ -66,6 +66,12 @@ jobs:
           fi
           node scripts/social-copy.js --limit ${{ github.event.inputs.limit || '3' }}
 
+      - name: 同步社媒素材
+        run: |
+          # 新条目在这里出图（已有图卡走缓存），同时刷新 feed.json 与素材页。
+          # 产物写到 dist/social，部署后就是公网取图入口，也是 IG 等平台的图床。
+          node scripts/social-export.js
+
       - name: 出图并发布
         env:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
@@ -96,6 +102,6 @@ jobs:
           if git diff --staged --quiet; then
             echo "没有变化，跳过提交"
           else
-            git commit -m "chore(social): 更新社媒文案与发布记录 $(TZ=Asia/Shanghai date +%F)"
+            git commit -m "chore(social): 更新社媒素材与发布记录 $(TZ=Asia/Shanghai date +%F)"
             git push
           fi

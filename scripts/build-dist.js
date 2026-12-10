@@ -15,7 +15,9 @@ const PAGES = [
   'index.html', 'channels.html', 'industry.html', 'parks.html',
   'news.html', 'departments.html', 'roadmap.html', 'contact.html'
 ];
-/* 语言目录：只复制真实产出过页面（index.html 存在）的目录 */
+/* 语言目录：只复制真实产出过页面（index.html 存在）的目录
+   社媒图卡与素材页不在这儿：它们是派生产物，由 social-export.js
+   在 dist 重建之后直接写进 dist/social/，这样仓库里不用存二进制 */
 const LANG_DIRS = ['zh-hans', 'zh-hant', 'ja', 'ko', 'es', 'pt', 'de'];
 const DIRS = ['assets', 'data'].concat(
   LANG_DIRS.filter(d => fs.existsSync(path.join(ROOT, d, 'index.html')))

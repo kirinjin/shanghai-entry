@@ -43,12 +43,22 @@ jobs:
       - name: 安装依赖
         run: npm ci
 
+      - name: 缓存社媒图卡
+        uses: actions/cache@v4
+        with:
+          path: .v/social-cache
+          # 条目或文案变了才重渲染；否则直接复用上次的图卡
+          key: social-cards-${{ hashFiles('data/news.js', 'data/social-copy.json') }}
+
       - name: 重建全站
         run: |
           node scripts/i18n.js build
           node scripts/build-dist.js
           node scripts/build-news-pages.js
           node scripts/build-park-pages.js
+          # 社媒图卡与素材页写进 dist/social：既当站内取图入口，也当外部平台的图床。
+          # 图卡是派生产物，不进 Git；缓存命中时这里只做复制，秒级完成。
+          node scripts/social-export.js
           node scripts/seo.js
 
       - name: SEO 自检

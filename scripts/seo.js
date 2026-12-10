@@ -430,4 +430,27 @@ for (const lang of SITE.languages) {
 }
 fs.writeFileSync(path.join(DIST, '_redirects'), redirects.join('\n') + '\n');
 
-console.log(`seo done: ${injected} pages injected · sitemap.xml · robots.txt · _headers · _redirects`);
+/* ---------- IndexNow 验证文件 ----------
+   build-dist.js 每次都会清空 dist/，所以这个 key 文件必须在这里补写，
+   否则部署后 https://<域名>/<key>.txt 会 404，IndexNow 推送全部被判无效。
+   key 存在 data/indexnow-key.txt（持久化，不随构建变化）。 */
+let indexnowKey = '';
+try {
+  const kf = path.join(ROOT, 'data', 'indexnow-key.txt');
+  if (fs.existsSync(kf)) {
+    indexnowKey = fs.readFileSync(kf, 'utf8').trim();
+    if (/^[A-Za-z0-9-]{8,128}$/.test(indexnowKey)) {
+      fs.writeFileSync(path.join(DIST, `${indexnowKey}.txt`), indexnowKey);
+    } else {
+      indexnowKey = '';
+      console.warn('indexnow key 格式不合法，已跳过');
+    }
+  }
+} catch (e) {
+  console.warn('IndexNow key 写入失败:', e.message);
+}
+
+console.log(
+  `seo done: ${injected} pages injected · sitemap.xml · robots.txt · _headers · _redirects` +
+  (indexnowKey ? ` · indexnow:${indexnowKey.slice(0, 8)}…` : '')
+);

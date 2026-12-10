@@ -59,3 +59,10 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: npx wrangler pages deploy dist --project-name shanghai-entry --branch main
+
+      # 部署完成后再推送 IndexNow：key 文件必须已经在线上能被访问，
+      # 否则各引擎会回 403 SiteVerificationNotCompleted。
+      # 推的是全量 sitemap（416 条），让新页面当天进入 Bing/Yandex 抓取队列。
+      - name: 通知搜索引擎（IndexNow）
+        run: node scripts/indexnow.js --submit
+        continue-on-error: true

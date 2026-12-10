@@ -18,6 +18,10 @@ on:
         description: '本次最多生成几条新文案'
         required: false
         default: '3'
+      force:
+        description: '重写已存在的文案（填 1 开启；用于把降级文案补上判断句）'
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -64,7 +68,9 @@ jobs:
             echo "::error::未配置 DEEPSEEK_API_KEY，无法生成文案"
             exit 1
           fi
-          node scripts/social-copy.js --limit ${{ github.event.inputs.limit || '3' }}
+          FLAGS="--limit ${{ github.event.inputs.limit || '3' }}"
+          if [ "${{ github.event.inputs.force }}" = "1" ]; then FLAGS="$FLAGS --force"; fi
+          node scripts/social-copy.js $FLAGS
 
       - name: 同步社媒素材
         run: |

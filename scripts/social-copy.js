@@ -211,12 +211,25 @@ async function main() {
     return;
   }
 
-  const batch = missing.slice(0, LIMIT).map((i) => brief(i, en));
-  const out = await askModel(batch);
-  const byId = new Map(out.map((o) => [o.id, o]));
+  /* 分批调用：一次塞 20 多条进去，模型容易在 JSON 中途截断，
+     整批白跑。每批 8 条，单批失败不影响其它批。 */
+  const CHUNK = 8;
+  const picked = missing.slice(0, LIMIT);
+  const byId = new Map();
+  for (let i = 0; i < picked.length; i += CHUNK) {
+    const batch = picked.slice(i, i + CHUNK).map((x) => brief(x, en));
+    if (i) await new Promise((r) => setTimeout(r, 400));
+    try {
+      const out = await askModel(batch);
+      for (const o of out) if (o && o.id) byId.set(o.id, o);
+      console.log(`  第 ${i / CHUNK + 1} 批：${out.length}/${batch.length} 条`);
+    } catch (e) {
+      console.error(`  第 ${i / CHUNK + 1} 批失败:`, e.message.slice(0, 120));
+    }
+  }
 
   let ok = 0;
-  for (const b of batch) {
+  for (const b of picked.map((x) => brief(x, en))) {
     const r = byId.get(b.id);
     if (!r || !r.hook || !r.why) { console.log('  ✗ 模型未返回:', b.id); continue; }
     cache.items[b.id] = assemble(b, String(r.hook).trim(), String(r.why).trim());

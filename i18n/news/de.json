@@ -40,7 +40,9 @@
     "浦东发布": "Pudong Veröffentlichung",
     "东方财富网": "East Money",
     "Sohu": "Sohu",
-    "观点网": "Guandian"
+    "观点网": "Guandian",
+    "观察者网": "观察者网",
+    "新华网上海频道": "新华网上海频道"
   },
   "labels": {
     "place": "Ort",
@@ -239,6 +241,34 @@
       "place": "Stadtbezirk Minhang · Wujing",
       "amount": "1,5 Mrd. Yuan",
       "summary": "Das von Semir im Stadtbezirk Minhang, Wujing, entwickelte Shanghai-HALOOO-Industrieprojekt erhöht seine Gesamtinvestition von 1,006 Mrd. auf 1,5 Mrd. Yuan, umfasst 75 Mu und die Gesamtgeschossfläche wird von etwa 172.000 auf 220.000 Quadratmeter erweitert, wobei die unterirdische Fläche auf 68.000 Quadratmeter ausgeweitet wird und Parkgaragen, Technikräume und Lagerflächen hinzukommen. Das Projekt begann im September 2023, der Rohbau wurde im August 2025 fertiggestellt, und es ist als Semir Shanghai International Operations Center positioniert, das die internationale Zentrale, die Modezentrale und die Gründerzentrale beherbergt."
+    },
+    "2026-12-11-lid1225641": {
+      "type": "Ansiedlung",
+      "title": "LeSen Robotics eröffnet weltweit ersten Markenerlebnis-Store in Shanghai Jing'an",
+      "place": "Bezirk Jing'an",
+      "amount": "",
+      "summary": "LeSen Robotics hat in Shanghai Jing'an seinen weltweit ersten Markenerlebnis-Store eröffnet. Vorangetrieben wird er durch das Modell der bidirektionalen Befähigung „Handel im Süden, Forschung im Norden“, das Markenerlebnis und Entwicklung miteinander verzahnt."
+    },
+    "2026-12-11-12003shtml": {
+      "type": "Ansiedlung",
+      "title": "OpenAI gründet mit Aolian erste physische Gesellschaft in China in der Freihandelszone Shanghai",
+      "place": "Pudong New Area · Freihandelszone Shanghai",
+      "amount": "Registriertes Kapital 500.000 Yuan",
+      "summary": "OpenAI hat über die OAI International, Inc. die Aolian (Shanghai) Supply Chain Management Co., Ltd. mit einem registrierten Kapital von 500.000 Yuan vollständig gegründet. Die Gesellschaft ist in der Pilot-Freihandelszone China (Shanghai) registriert; gesetzlicher Vertreter ist Stephen Anthony Bonovich, Vizepräsident für Steuer- und Handelsangelegenheiten bei OpenAI. Der Geschäftsbereich umfasst Supply-Chain-Management-Dienstleistungen, Softwareentwicklung, Warenimport und -export, Einkaufsagentur, Industriedesign, Projektmanagement und den Verkauf elektronischer Produkte. Es ist dies die erste physische Gesellschaft von OpenAI in China."
+    },
+    "2026-12-10-e14e9chtml": {
+      "type": "Produktionsstart",
+      "title": "Containerterminal Xiaoyangshan Nord nimmt Betrieb auf",
+      "place": "Neues Gebiet Lingang · Tiefwasserhafen Yangshan",
+      "amount": "",
+      "summary": "Am 10. Dezember nahm das Arbeitsgebiet Xiaoyangshan Nord des Tiefwasserhafens Yangshan in Shanghai offiziell den Betrieb auf und ist damit das dritte automatisierte Terminal des Hafens Shanghai. Der neu eröffnete Abschnitt West I fügt eine jährliche Kapazität von 1,5 Millionen TEU hinzu. Das Projekt ist ein nationales Schlüsselvorhaben mit einem geplanten Jahresumschlag von 11,6 Millionen TEU; vorgesehen sind 7 Containerliegeplätze für 70.000-Tonnen-Schiffe und 15 für 20.000-Tonnen-Schiffe bei einer Kailänge von insgesamt 6.100 Metern."
+    },
+    "2026-12-08-lid4108568": {
+      "type": "Baubeginn",
+      "title": "Wudao-Hauptsitzprojekt im Wert von 1,02 Mrd. Yuan in Anting, Jiading, gestartet",
+      "place": "Bezirk Jiading · Anting",
+      "amount": "1,02 Mrd. Yuan",
+      "summary": "Am 8. Dezember begann der Bau des Hauptsitz- und F&E-Zentrum-Projekts von Shanghai Wudao One World in Anting, Jiading. Die Gesamtinvestition beträgt rund 1,02 Mrd. Yuan, die Grundstücksfläche nahezu 70 Mu und die Gebäudefläche etwa 80.000 Quadratmeter. Das Projekt vereint Produktion, eigene Forschung und Entwicklung sowie Außendarstellung und soll 2028 die Produktion aufnehmen. Nach Erreichen der Vollproduktion wird ein Jahresumsatz von nahezu 2 Mrd. Yuan und die Schaffung von über 500 Arbeitsplätzen erwartet."
     }
   }
 }

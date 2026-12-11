@@ -7,8 +7,36 @@
    ============================================================ */
 
 window.SH_NEWS = {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
+    {
+      "id": "2026-12-11-lid1225641",
+      "date": "2026-12-11",
+      "type": "落地",
+      "ind": "ai",
+      "area": "citywide",
+      "foreign": false,
+      "title": "乐森机器人全球首家品牌体验店落地上海静安",
+      "summary": "乐森机器人全球首家品牌体验店在上海静安落地，以“南商北研”双向赋能模式推进，将品牌体验与研发联动布局。",
+      "place": "静安区",
+      "amount": "",
+      "source": "上观新闻 · 2026-12-11",
+      "sourceUrl": "https://www.jfdaily.com/news/detail?id=1225641"
+    },
+    {
+      "id": "2026-12-11-12003shtml",
+      "date": "2026-12-11",
+      "type": "落地",
+      "ind": "ai",
+      "area": "pudong",
+      "foreign": true,
+      "title": "OpenAI在华首家实体公司奥链落地上海自贸区",
+      "summary": "OpenAI通过OAI International, Inc.全资设立奥链（上海）供应链管理有限公司，注册资本50万元，注册于中国（上海）自由贸易试验区，法定代表人为OpenAI税务与贸易事务副总裁Stephen Anthony Bonovich。经营范围含供应链管理服务、软件开发、货物进出口、采购代理、工业设计、工程管理及电子产品销售等，为其在华首家实体公司。",
+      "place": "浦东新区 · 上海自贸区",
+      "amount": "注册资本50万元",
+      "source": "观察者网 · 2026-12-11",
+      "sourceUrl": "https://www.guancha.cn/CaiJing/2026_12_11_912003.shtml"
+    },
     {
       "id": "2026-12-10-lid1228236",
       "date": "2026-12-10",
@@ -52,6 +80,20 @@ window.SH_NEWS = {
       "sourceUrl": "https://m.sohu.com/a/1112888990_120244154?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
     },
     {
+      "id": "2026-12-10-e14e9chtml",
+      "date": "2026-12-10",
+      "type": "投产",
+      "ind": "service",
+      "area": "lingang",
+      "foreign": false,
+      "title": "小洋山北作业区集装箱码头投产运营",
+      "summary": "12月10日，上海洋山深水港小洋山北作业区正式投产运营，成为上海港第三座自动化码头。新开港的西Ⅰ段投产后每年新增通过能力150万标准箱。该工程为国家重点工程，设计年吞吐量1160万标准箱，计划新建7个7万吨级和15个2万吨级集装箱泊位，码头岸线总长6100米。",
+      "place": "临港新片区 · 洋山深水港",
+      "amount": "",
+      "source": "新华网上海频道 · 2026-12-11",
+      "sourceUrl": "http://sh.news.cn/20261211/d3793e8e4d1d4c6fbad6ffad765e14e9/c.html"
+    },
+    {
       "id": "2026-12-09-639508html",
       "date": "2026-12-09",
       "type": "开工",
@@ -64,6 +106,20 @@ window.SH_NEWS = {
       "amount": "15 亿元",
       "source": "观点网 · 2026-12-10",
       "sourceUrl": "https://www.guandian.cn/article/20261209/639508.html"
+    },
+    {
+      "id": "2026-12-08-lid4108568",
+      "date": "2026-12-08",
+      "type": "开工",
+      "ind": "mfg",
+      "area": "citywide",
+      "foreign": false,
+      "title": "吾岛10.2亿元总部项目嘉定安亭开工",
+      "summary": "12月8日，上海吾岛一世界制造总部暨研发中心项目在嘉定安亭开工建设，总投资约10.2亿元，占地近70亩，建筑面积约8万平方米，集生产制造、自主研发、对外展示于一体，预计2028年投产，达产后年产值近20亿元，新增500多个就业岗位。",
+      "place": "嘉定区 · 安亭镇",
+      "amount": "10.2 亿元",
+      "source": "上观新闻 · 2026-12-11",
+      "sourceUrl": "https://www.jfdaily.com/sgh/detail?id=4108568"
     },
     {
       "id": "2026-12-04-lingang-commercial",

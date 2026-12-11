@@ -40,7 +40,9 @@
     "浦东发布": "Pudong Release",
     "东方财富网": "East Money",
     "Sohu": "Sohu",
-    "观点网": "Guandian"
+    "观点网": "Guandian",
+    "观察者网": "观察者网",
+    "新华网上海频道": "新华网上海频道"
   },
   "labels": {
     "place": "Location",
@@ -239,6 +241,34 @@
       "place": "Minhang District · Wujing",
       "amount": "RMB 1.5 billion",
       "summary": "The Shanghai HALOOO industrial project developed by Semir in Wujing, Minhang District, Shanghai, has increased its total investment from RMB 1.006 billion to RMB 1.5 billion, covers 75 mu, and expands its total floor area from approximately 172,000 to 220,000 square meters, with underground space expanded to 68,000 square meters, adding parking, equipment rooms, and storage space. The project broke ground in September 2023, topped out in August 2025, and is positioned as Semir's Shanghai International Operations Center, housing the international headquarters, fashion headquarters, and entrepreneurship headquarters."
+    },
+    "2026-12-11-lid1225641": {
+      "type": "Landing",
+      "title": "LeSen Robotics opens world's first brand experience store in Shanghai's Jing'an",
+      "place": "Jing'an District",
+      "amount": "",
+      "summary": "LeSen Robotics has opened the world's first brand experience store in Jing'an, Shanghai, advancing a two-way empowerment model of \"commerce in the south, R&D in the north\" that links brand experience with development."
+    },
+    "2026-12-11-12003shtml": {
+      "type": "Landing",
+      "title": "OpenAI Establishes First Physical Entity in China, Aolian, in Shanghai Free Trade Zone",
+      "place": "Pudong New Area · Shanghai Free Trade Zone",
+      "amount": "Registered capital RMB 500,000",
+      "summary": "OpenAI, through OAI International, Inc., has wholly established Aolian (Shanghai) Supply Chain Management Co., Ltd. with a registered capital of RMB 500,000, registered in the China (Shanghai) Pilot Free Trade Zone, with Stephen Anthony Bonovich, Vice President of Tax and Trade Affairs at OpenAI, as legal representative. Its business scope includes supply chain management services, software development, import and export of goods, procurement agency, industrial design, engineering management, and sales of electronic products, marking its first physical entity in China."
+    },
+    "2026-12-10-e14e9chtml": {
+      "type": "Production start",
+      "title": "Xiaoyangshan North container terminal begins operations",
+      "place": "Lingang New Area · Yangshan Deep-Water Port",
+      "amount": "",
+      "summary": "On December 10, the Xiaoyangshan North working area of the Yangshan Deep-Water Port in Shanghai officially began operations, becoming the third automated terminal at the Port of Shanghai. The newly opened West I section adds an annual capacity of 1.5 million TEU. A national key project, it is designed for an annual throughput of 11.6 million TEU and plans seven 70,000-tonne and fifteen 20,000-tonne container berths, with a total quay length of 6,100 meters."
+    },
+    "2026-12-08-lid4108568": {
+      "type": "Construction start",
+      "title": "Wudao ¥1.02 Billion Headquarters Project Breaks Ground in Anting, Jiading",
+      "place": "Jiading District · Anting",
+      "amount": "¥1.02 billion",
+      "summary": "On December 8, Shanghai Wudao One World's manufacturing headquarters and R&D center project broke ground in Anting, Jiading, with a total investment of approximately ¥1.02 billion, covering nearly 70 mu and a gross floor area of about 80,000 square meters. Integrating manufacturing, proprietary R&D, and external exhibition, it is expected to start production in 2028, achieving an annual output value of nearly ¥2 billion and creating over 500 jobs."
     }
   }
 }

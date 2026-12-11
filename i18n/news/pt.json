@@ -40,7 +40,9 @@
     "浦东发布": "Publicação de Pudong",
     "东方财富网": "East Money",
     "Sohu": "Sohu",
-    "观点网": "Guandian"
+    "观点网": "Guandian",
+    "观察者网": "观察者网",
+    "新华网上海频道": "新华网上海频道"
   },
   "labels": {
     "place": "Local",
@@ -239,6 +241,34 @@
       "place": "Distrito de Minhang · Wujing",
       "amount": "1,5 bilhão de yuans",
       "summary": "O projeto industrial HALOOO de Xangai, desenvolvido pela Semir no distrito de Minhang, cidade de Wujing, tem seu investimento total aumentado de 1,006 bilhão para 1,5 bilhão de yuans, ocupa 75 mu e a área construída total é ampliada de aproximadamente 172 mil para 220 mil metros quadrados, dos quais a área subterrânea é expandida para 68 mil metros quadrados, adicionando estacionamento, salas de equipamentos e espaço de armazenamento. O projeto começou em setembro de 2023, a estrutura principal foi concluída em agosto de 2025 e está posicionado como o Centro de Operações Internacionais da Semir em Xangai, abrigando a sede internacional, a sede de moda e a sede de empreendedorismo."
+    },
+    "2026-12-11-lid1225641": {
+      "type": "Instalação",
+      "title": "LeSen Robotics abre em Jing'an, Xangai, sua primeira loja de experiência da marca no mundo",
+      "place": "Distrito de Jing'an",
+      "amount": "",
+      "summary": "A LeSen Robotics inaugurou em Jing'an, Xangai, sua primeira loja de experiência da marca no mundo, impulsionada pelo modelo de capacitação bidirecional «comércio no sul, P&D no norte», que integra a experiência da marca ao desenvolvimento."
+    },
+    "2026-12-11-12003shtml": {
+      "type": "Instalação",
+      "title": "OpenAI estabelece primeira entidade física na China, Aolian, na Zona de Livre Comércio de Xangai",
+      "place": "Distrito de Pudong · Zona de Livre Comércio de Xangai",
+      "amount": "Capital registrado de 500.000 yuans",
+      "summary": "A OpenAI, por meio da OAI International, Inc., constituiu integralmente a Aolian (Xangai) Supply Chain Management Co., Ltd., com capital registrado de 500.000 yuans, registrada na Zona Piloto de Livre Comércio da China (Xangai), tendo como representante legal Stephen Anthony Bonovich, vice-presidente de Assuntos Fiscais e Comerciais da OpenAI. Seu objeto social inclui serviços de gestão da cadeia de suprimentos, desenvolvimento de software, importação e exportação de mercadorias, agenciamento de compras, design industrial, gestão de engenharia e venda de produtos eletrônicos, entre outros, sendo sua primeira entidade física na China."
+    },
+    "2026-12-10-e14e9chtml": {
+      "type": "Início da produção",
+      "title": "Terminal de contêineres de Xiaoyangshan Norte entra em operação",
+      "place": "Nova Área de Lingang · Porto de águas profundas de Yangshan",
+      "amount": "",
+      "summary": "Em 10 de dezembro, a área de trabalho de Xiaoyangshan Norte do porto de águas profundas de Yangshan, em Xangai, entrou oficialmente em operação, tornando-se o terceiro terminal automatizado do porto de Xangai. O novo trecho Oeste I acrescentará capacidade anual de 1,5 milhão de TEU. O projeto é uma obra nacional prioritária, com movimentação anual projetada de 11,6 milhões de TEU, e prevê a construção de 7 berços de 70 mil toneladas e 15 de 20 mil toneladas, com cais total de 6.100 metros."
+    },
+    "2026-12-08-lid4108568": {
+      "type": "Início das obras",
+      "title": "Projeto de sede da Wudao de 1,02 bilhão de yuans inicia em Anting, Jiading",
+      "place": "Distrito de Jiading · Anting",
+      "amount": "1,02 bilhão de yuans",
+      "summary": "Em 8 de dezembro, o projeto de sede de fabricação e centro de P&D da Shanghai Wudao One World iniciou sua construção em Anting, Jiading, com investimento total de aproximadamente 1,02 bilhão de yuans, área de quase 70 mu e área construída de cerca de 80 mil metros quadrados. Integra fabricação, P&D próprio e exibição externa, com previsão de iniciar a produção em 2028, alcançando valor de produção anual de quase 2 bilhões de yuans e criando mais de 500 empregos."
     }
   }
 }

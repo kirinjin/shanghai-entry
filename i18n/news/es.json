@@ -42,7 +42,10 @@
     "Sohu": "Sohu",
     "观点网": "Guandian",
     "观察者网": "观察者网",
-    "新华网上海频道": "新华网上海频道"
+    "新华网上海频道": "新华网上海频道",
+    "人民网-图片频道": "People's Daily Online - Canal de Imágenes",
+    "中国新闻网": "China News Service",
+    "园区世界": "Yuanqu Shijie"
   },
   "labels": {
     "place": "Ubicación",
@@ -269,6 +272,34 @@
       "place": "Distrito de Jiading · Anting",
       "amount": "1.020 millones de yuanes",
       "summary": "El 8 de diciembre, el proyecto de sede de fabricación y centro de I+D de Shanghai Wudao One World comenzó su construcción en Anting, Jiading, con una inversión total de aproximadamente 1.020 millones de yuanes, una superficie de casi 70 mu y una superficie construida de aproximadamente 80.000 metros cuadrados. Integra fabricación, I+D propio y exhibición externa, y se espera que entre en producción en 2028, alcanzando un valor de producción anual de casi 2.000 millones de yuanes y creando más de 500 empleos."
+    },
+    "2026-12-10-849522html": {
+      "type": "Inicio de producción",
+      "title": "Entra en operación la terminal de contenedores del sector Oeste I del área norte de Xiaoyangshan",
+      "place": "Nueva Área de Lingang · Área norte de Xiaoyangshan, puerto de aguas profundas de Yangshan",
+      "amount": "",
+      "summary": "El sector Oeste I del área norte de Xiaoyangshan, en el puerto de aguas profundas de Yangshan del Centro Internacional de Transporte Marítimo de Shanghái, ha entrado oficialmente en operación, añadiendo una capacidad anual de 1,5 millones de TEU. La terminal de contenedores y las obras complementarias de esta área son un proyecto nacional clave, con un diseño de capacidad anual de 11,6 millones de TEU, la construcción de 7 atracaderos para buques de 70.000 toneladas y 15 para buques de 20.000 toneladas, y un muelle de 6.100 metros de longitud total, que se construirá y operará por secciones Oeste, Este y Central."
+    },
+    "2026-12-10-46471shtml": {
+      "type": "Inicio de producción",
+      "title": "Entra en operación el muelle Oeste-I de Xiaoyangshan Norte",
+      "place": "Nueva Área de Lingang · Área de trabajo Xiaoyangshan Norte",
+      "amount": "",
+      "summary": "El 10 de diciembre entró oficialmente en operación el muelle Oeste-I del área de trabajo Xiaoyangshan Norte del puerto de aguas profundas de Yangshan, con unos 840 metros de línea de atraque y 4 puestos de contenedores de 20.000 toneladas; las 30 grúas portuarias automatizadas están plenamente operativas, añadiendo una capacidad anual de 1,5 millones de TEU. El área prevé 7 puestos de 70.000 toneladas y 15 de 20.000 toneladas, con 6.100 metros de línea de atraque y una capacidad anual de diseño de 11,6 millones de TEU."
+    },
+    "2026-12-10-2791265147": {
+      "type": "Inicio de producción",
+      "title": "Entra en operación la terminal automatizada Xiaoyangshan Norte Oeste-I de Yangshan del Grupo SIPG",
+      "place": "Nueva Área de Lingang · Área de Yangshan del Puerto de Aguas Profundas, zona de operaciones Xiaoyangshan Norte",
+      "amount": "843 metros de muelle, 4 atraques de 20.000 toneladas",
+      "summary": "El 10 de diciembre entró oficialmente en operación la terminal Xiaoyangshan Norte Oeste-I del área de Yangshan del Centro Internacional de Transporte Marítimo de Shanghái, operada por Shanghai Shengdong International Container Terminal Co., Ltd., filial del Grupo SIPG. La terminal cuenta con 843 metros de muelle, 4 atraques para contenedores de 20.000 toneladas, una capacidad anual diseñada de 1,5 millones de TEU, una superficie terrestre de 1,17 millones de metros cuadrados y equipos centrales íntegramente fabricados en China y de propulsión totalmente eléctrica con cero emisiones."
+    },
+    "2026-12-07-857f37661a": {
+      "type": "Firma",
+      "title": "Firmado el proyecto de base de I+D y producción del cuartel general de Oubo en el este de China",
+      "place": "Shanghái",
+      "amount": "",
+      "summary": "El 7 de diciembre de 2026 se celebró en Shanghái la ceremonia de firma del proyecto de construcción de la base de I+D y producción del cuartel general de Oubo Aire Acondicionado en el este de China, con lo que el proyecto entra en una fase de avance sustantivo. La base se construirá en torno a la innovación en I+D, la fabricación inteligente y el desarrollo sostenible, y se configurará como una base industrial moderna que integre I+D, producción, ventas y servicios, contribuyendo a completar el despliegue estratégico nacional de la empresa y a impulsar la actualización industrial."
     }
   }
 }

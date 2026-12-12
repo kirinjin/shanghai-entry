@@ -42,7 +42,10 @@
     "Sohu": "Sohu",
     "观点网": "Guandian",
     "观察者网": "观察者网",
-    "新华网上海频道": "新华网上海频道"
+    "新华网上海频道": "新华网上海频道",
+    "人民网-图片频道": "People's Daily Online - Bildkanal",
+    "中国新闻网": "China News Service",
+    "园区世界": "Yuanqu Shijie"
   },
   "labels": {
     "place": "Ort",
@@ -269,6 +272,34 @@
       "place": "Bezirk Jiading · Anting",
       "amount": "1,02 Mrd. Yuan",
       "summary": "Am 8. Dezember begann der Bau des Hauptsitz- und F&E-Zentrum-Projekts von Shanghai Wudao One World in Anting, Jiading. Die Gesamtinvestition beträgt rund 1,02 Mrd. Yuan, die Grundstücksfläche nahezu 70 Mu und die Gebäudefläche etwa 80.000 Quadratmeter. Das Projekt vereint Produktion, eigene Forschung und Entwicklung sowie Außendarstellung und soll 2028 die Produktion aufnehmen. Nach Erreichen der Vollproduktion wird ein Jahresumsatz von nahezu 2 Mrd. Yuan und die Schaffung von über 500 Arbeitsplätzen erwartet."
+    },
+    "2026-12-10-849522html": {
+      "type": "Produktionsstart",
+      "title": "Containerterminal West-I im Nordbereich Xiaoyangshan nimmt Betrieb auf",
+      "place": "Neue Lingang-Zone · Nordbereich Xiaoyangshan, Tiefwasserhafen Yangshan",
+      "amount": "",
+      "summary": "Der West-I-Bereich des Nordbereichs Xiaoyangshan im Tiefwasserhafen Yangshan des Internationalen Schifffahrtszentrums Shanghai hat offiziell den Betrieb aufgenommen und bietet eine zusätzliche Jahreskapazität von 1,5 Millionen TEU. Das Containerterminal und die zugehörigen Anlagen dieses Bereichs sind ein nationales Schlüsselprojekt mit einer geplanten Jahreskapazität von 11,6 Millionen TEU, dem Bau von 7 Liegeplätzen für 70.000-Tonnen-Schiffe und 15 für 20.000-Tonnen-Schiffe sowie einer Kaianlage von insgesamt 6.100 Metern Länge, die in den Abschnitten West, Ost und Mitte gebaut und betrieben wird."
+    },
+    "2026-12-10-46471shtml": {
+      "type": "Produktionsstart",
+      "title": "Westabschnitt-I-Terminal Xiaoyangshan Nord in Betrieb",
+      "place": "Neue Zone Lingang · Arbeitsbereich Xiaoyangshan Nord",
+      "amount": "",
+      "summary": "Am 10. Dezember nahm das Terminal Westabschnitt-I im Arbeitsbereich Xiaoyangshan Nord des Tiefwasserhafens Yangshan offiziell den Betrieb auf: rund 840 Meter Kailänge, 4 Containerliegeplätze für 20.000-Tonnen-Schiffe, alle 30 automatisierten Hafenkrane im Einsatz, jährliche Zusatzkapazität von 1,5 Mio. TEU. Der Bereich plant 7 Liegeplätze für 70.000-Tonnen- und 15 für 20.000-Tonnen-Schiffe, insgesamt 6.100 Meter Kailänge und eine designierte Jahreskapazität von 11,6 Mio. TEU."
+    },
+    "2026-12-10-2791265147": {
+      "type": "Produktionsstart",
+      "title": "SIPG-Gruppe nimmt automatisierten Terminal Xiaoyangshan Nord-West-I in Yangshan in Betrieb",
+      "place": "Neue Lingang-Zone · Tiefwasserhafen Yangshan, Betriebsgebiet Xiaoyangshan Nord",
+      "amount": "843 Meter Kailänge, 4 Liegeplätze für 20.000-Tonnen-Schiffe",
+      "summary": "Am 10. Dezember wurde der Terminal Xiaoyangshan Nord-West-I im Gebiet Yangshan des Internationalen Schifffahrtszentrums Shanghai offiziell in Betrieb genommen, betrieben von der Shanghai Shengdong International Container Terminal Co., Ltd., einer Tochtergesellschaft der SIPG-Gruppe. Der Terminal verfügt über 843 Meter Kailänge, 4 Containerliegeplätze für 20.000-Tonnen-Schiffe, eine designierte Jahreskapazität von 1,5 Millionen TEU, eine Landfläche von 1,17 Millionen Quadratmetern und Kernausrüstung, die vollständig in China hergestellt und vollelektrisch mit null Emissionen betrieben wird."
+    },
+    "2026-12-07-857f37661a": {
+      "type": "Vertragsunterzeichnung",
+      "title": "Projekt für F&E- und Produktionsstandort der Oubo-Zentrale Ostchina unterzeichnet",
+      "place": "Shanghai",
+      "amount": "",
+      "summary": "Am 7. Dezember 2026 fand in Shanghai die Unterzeichnungszeremonie für das Bauprojekt des F&E- und Produktionsstandorts der Oubo-Klimaanlagen-Zentrale für Ostchina statt, womit das Projekt in die Phase der konkreten Umsetzung eintritt. Der Standort wird mit Schwerpunkten auf F&E-Innovation, intelligenter Fertigung und nachhaltiger Entwicklung errichtet und als moderner Industriestandort gestaltet, der F&E, Produktion, Vertrieb und Service vereint, um die nationale strategische Aufstellung des Unternehmens zu vervollständigen und die industrielle Modernisierung voranzutreiben."
     }
   }
 }

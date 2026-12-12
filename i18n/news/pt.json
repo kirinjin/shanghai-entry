@@ -42,7 +42,10 @@
     "Sohu": "Sohu",
     "观点网": "Guandian",
     "观察者网": "观察者网",
-    "新华网上海频道": "新华网上海频道"
+    "新华网上海频道": "新华网上海频道",
+    "人民网-图片频道": "People's Daily Online - Canal de Imagens",
+    "中国新闻网": "China News Service",
+    "园区世界": "Yuanqu Shijie"
   },
   "labels": {
     "place": "Local",
@@ -269,6 +272,34 @@
       "place": "Distrito de Jiading · Anting",
       "amount": "1,02 bilhão de yuans",
       "summary": "Em 8 de dezembro, o projeto de sede de fabricação e centro de P&D da Shanghai Wudao One World iniciou sua construção em Anting, Jiading, com investimento total de aproximadamente 1,02 bilhão de yuans, área de quase 70 mu e área construída de cerca de 80 mil metros quadrados. Integra fabricação, P&D próprio e exibição externa, com previsão de iniciar a produção em 2028, alcançando valor de produção anual de quase 2 bilhões de yuans e criando mais de 500 empregos."
+    },
+    "2026-12-10-849522html": {
+      "type": "Início da produção",
+      "title": "Terminal de contêineres do setor Oeste I da área norte de Xiaoyangshan entra em operação",
+      "place": "Nova Área de Lingang · Área norte de Xiaoyangshan, porto de águas profundas de Yangshan",
+      "amount": "",
+      "summary": "O setor Oeste I da área norte de Xiaoyangshan, no porto de águas profundas de Yangshan do Centro Internacional de Transporte Marítimo de Xangai, entrou oficialmente em operação, adicionando capacidade anual de 1,5 milhão de TEUs. O terminal de contêineres e as obras complementares desta área são um projeto nacional prioritário, com capacidade anual projetada de 11,6 milhões de TEUs, previsão de construção de 7 berços para navios de 70 mil toneladas e 15 para navios de 20 mil toneladas, e cais com extensão total de 6.100 metros, a ser construído e operado em seções Oeste, Leste e Central."
+    },
+    "2026-12-10-46471shtml": {
+      "type": "Início da produção",
+      "title": "Terminal Oeste-I de Xiaoyangshan Norte entra em operação",
+      "place": "Nova Área de Lingang · Área de trabalho Xiaoyangshan Norte",
+      "amount": "",
+      "summary": "Em 10 de dezembro, o terminal Oeste-I da área de trabalho Xiaoyangshan Norte do porto de águas profundas de Yangshan entrou oficialmente em operação, com cerca de 840 metros de cais e 4 berços de contêineres de 20 mil toneladas; os 30 equipamentos portuários automatizados estão em plena operação, acrescentando capacidade anual de 1,5 milhão de TEU. A área prevê 7 berços de 70 mil toneladas e 15 de 20 mil toneladas, com 6.100 metros de cais e capacidade anual projetada de 11,6 milhões de TEU."
+    },
+    "2026-12-10-2791265147": {
+      "type": "Início da produção",
+      "title": "Terminal automatizado Xiaoyangshan Norte Oeste-I de Yangshan do Grupo SIPG entra em operação",
+      "place": "Nova Área de Lingang · Área de Yangshan do Porto de Águas Profundas, zona de operações Xiaoyangshan Norte",
+      "amount": "843 metros de cais, 4 berços de 20.000 toneladas",
+      "summary": "Em 10 de dezembro, entrou oficialmente em operação o terminal Xiaoyangshan Norte Oeste-I da área de Yangshan do Centro Internacional de Transporte Marítimo de Xangai, operado pela Shanghai Shengdong International Container Terminal Co., Ltd., subsidiária do Grupo SIPG. O terminal possui 843 metros de cais, 4 berços para contêineres de 20.000 toneladas, capacidade anual projetada de 1,5 milhão de TEU, área terrestre de 1,17 milhão de metros quadrados e equipamentos principais totalmente fabricados na China e de propulsão totalmente elétrica com zero emissões."
+    },
+    "2026-12-07-857f37661a": {
+      "type": "Assinatura",
+      "title": "Assinado o projeto da base de P&D e produção da sede da Oubo no Leste da China",
+      "place": "Xangai",
+      "amount": "",
+      "summary": "Em 7 de dezembro de 2026, foi realizada em Xangai a cerimônia de assinatura do projeto de construção da base de P&D e produção da sede da Oubo Ar-Condicionado no Leste da China, com o projeto entrando em fase de avanço efetivo. A base será construída em torno de inovação em P&D, manufatura inteligente e desenvolvimento sustentável, configurando-se como uma base industrial moderna que integra P&D, produção, vendas e serviços, contribuindo para completar a distribuição estratégica nacional da empresa e impulsionar a atualização industrial."
     }
   }
 }

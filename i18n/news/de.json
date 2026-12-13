@@ -45,7 +45,9 @@
     "新华网上海频道": "新华网上海频道",
     "人民网-图片频道": "People's Daily Online - Bildkanal",
     "中国新闻网": "China News Service",
-    "园区世界": "Yuanqu Shijie"
+    "园区世界": "Yuanqu Shijie",
+    "新华网客户端": "新华网客户端",
+    "凤凰网科技": "凤凰网科技"
   },
   "labels": {
     "place": "Ort",
@@ -300,6 +302,20 @@
       "place": "Shanghai",
       "amount": "",
       "summary": "Am 7. Dezember 2026 fand in Shanghai die Unterzeichnungszeremonie für das Bauprojekt des F&E- und Produktionsstandorts der Oubo-Klimaanlagen-Zentrale für Ostchina statt, womit das Projekt in die Phase der konkreten Umsetzung eintritt. Der Standort wird mit Schwerpunkten auf F&E-Innovation, intelligenter Fertigung und nachhaltiger Entwicklung errichtet und als moderner Industriestandort gestaltet, der F&E, Produktion, Vertrieb und Service vereint, um die nationale strategische Aufstellung des Unternehmens zu vervollständigen und die industrielle Modernisierung voranzutreiben."
+    },
+    "2026-12-10-d72de9c764": {
+      "type": "Produktionsstart",
+      "title": "Westabschnitt I des Nordterminals Xiaoyangshan geht in Betrieb – 1,5 Mio. TEU zusätzlich",
+      "place": "Neue Zone Lingang · Tiefwasserhafen Yangshan",
+      "amount": "",
+      "summary": "Der Westabschnitt I des Arbeitsbereichs Xiaoyangshan Nord im Tiefwasserhafen Yangshan des Internationalen Schifffahrtszentrums Shanghai ist offiziell in Betrieb gegangen und schafft eine zusätzliche jährliche Umschlagskapazität von 1,5 Mio. TEU. Der Kai des Westabschnitts I umfasst rund 840 Meter Kailinie und 4 Containerschiffsanleger der 20.000-Tonnen-Klasse; er nutzt ein vollautomatisiertes Umschlagverfahren, ist vollständig mit in China hergestellter Ausrüstung ausgestattet, vollelektrisch angetrieben und emissionsfrei und integriert Technologien wie Big Data, künstliche Intelligenz, 5G und autonomes Fahren. Das Projekt ist auf eine jährliche Umschlagkapazität von 11,6 Mio. TEU ausgelegt; geplant sind 7 Containerschiffsanleger der 70.000-Tonnen-Klasse und 15 der 20.000-Tonnen-Klasse."
+    },
+    "2026-10-12-ylkBtBwGON": {
+      "type": "Ansiedlung",
+      "title": "OpenAI-Tochter Aolian lässt sich in der Freihandelszone Shanghai nieder",
+      "place": "Pudong New Area · Pilot-Freihandelszone Shanghai",
+      "amount": "Gezeichnetes Kapital 500.000 Yuan",
+      "summary": "Das US-amerikanische KI-Unternehmen OpenAI hat in China eine hundertprozentige Tochtergesellschaft gegründet, die vollständig von der OAI International, Inc. gehalten wird; das gezeichnete Kapital beträgt 500.000 Yuan, der Sitz liegt in der Pilot-Freihandelszone Shanghai. Der Geschäftsbereich umfasst Lieferkettenmanagement, Softwareentwicklung, Warenim- und -export, Einkaufsagentur, Industriedesign und den Vertrieb elektronischer Produkte; es ist das erste physische Unternehmen des Konzerns in China."
     }
   }
 }

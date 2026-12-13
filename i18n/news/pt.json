@@ -45,7 +45,9 @@
     "新华网上海频道": "新华网上海频道",
     "人民网-图片频道": "People's Daily Online - Canal de Imagens",
     "中国新闻网": "China News Service",
-    "园区世界": "Yuanqu Shijie"
+    "园区世界": "Yuanqu Shijie",
+    "新华网客户端": "新华网客户端",
+    "凤凰网科技": "凤凰网科技"
   },
   "labels": {
     "place": "Local",
@@ -300,6 +302,20 @@
       "place": "Xangai",
       "amount": "",
       "summary": "Em 7 de dezembro de 2026, foi realizada em Xangai a cerimônia de assinatura do projeto de construção da base de P&D e produção da sede da Oubo Ar-Condicionado no Leste da China, com o projeto entrando em fase de avanço efetivo. A base será construída em torno de inovação em P&D, manufatura inteligente e desenvolvimento sustentável, configurando-se como uma base industrial moderna que integra P&D, produção, vendas e serviços, contribuindo para completar a distribuição estratégica nacional da empresa e impulsionar a atualização industrial."
+    },
+    "2026-12-10-d72de9c764": {
+      "type": "Início da produção",
+      "title": "Trecho Oeste I de Xiaoyangshan Norte entra em operação com 1,5 milhão de TEU adicionais",
+      "place": "Nova Área de Lingang · Porto de águas profundas de Yangshan",
+      "amount": "",
+      "summary": "O trecho Oeste I da área de trabalho de Xiaoyangshan Norte, no porto de águas profundas de Yangshan do Centro Internacional de Transporte Marítimo de Xangai, entrou oficialmente em operação, acrescentando capacidade anual de 1,5 milhão de TEU. O cais do trecho Oeste I tem cerca de 840 metros de linha de atracação e 4 berços de contêineres de 20 mil toneladas, adota processo de carga e descarga totalmente automatizado, com equipamentos integralmente fabricados na China, propulsão totalmente elétrica e zero emissões, e integra tecnologias de big data, inteligência artificial, 5G e direção autônoma. O projeto tem capacidade anual projetada de 11,6 milhões de TEU e prevê a construção de 7 berços de contêineres de 70 mil toneladas e 15 de 20 mil toneladas."
+    },
+    "2026-10-12-ylkBtBwGON": {
+      "type": "Instalação",
+      "title": "Aolian, subsidiária integral da OpenAI, chega à Zona de Livre Comércio de Xangai",
+      "place": "Distrito de Pudong · Zona Piloto de Livre Comércio de Xangai",
+      "amount": "Capital subscrito de 500 mil yuans",
+      "summary": "A empresa norte-americana de inteligência artificial OpenAI constituiu na China uma subsidiária integral controlada pela OAI International, Inc., com capital subscrito de 500 mil yuans e sede na Zona Piloto de Livre Comércio de Xangai; seu objeto social abrange gestão da cadeia de suprimentos, desenvolvimento de software, importação e exportação de mercadorias, agenciamento de compras, design industrial e venda de produtos eletrônicos, sendo sua primeira entidade física no país."
     }
   }
 }

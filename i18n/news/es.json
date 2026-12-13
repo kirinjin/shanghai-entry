@@ -45,7 +45,9 @@
     "新华网上海频道": "新华网上海频道",
     "人民网-图片频道": "People's Daily Online - Canal de Imágenes",
     "中国新闻网": "China News Service",
-    "园区世界": "Yuanqu Shijie"
+    "园区世界": "Yuanqu Shijie",
+    "新华网客户端": "新华网客户端",
+    "凤凰网科技": "凤凰网科技"
   },
   "labels": {
     "place": "Ubicación",
@@ -300,6 +302,20 @@
       "place": "Shanghái",
       "amount": "",
       "summary": "El 7 de diciembre de 2026 se celebró en Shanghái la ceremonia de firma del proyecto de construcción de la base de I+D y producción del cuartel general de Oubo Aire Acondicionado en el este de China, con lo que el proyecto entra en una fase de avance sustantivo. La base se construirá en torno a la innovación en I+D, la fabricación inteligente y el desarrollo sostenible, y se configurará como una base industrial moderna que integre I+D, producción, ventas y servicios, contribuyendo a completar el despliegue estratégico nacional de la empresa y a impulsar la actualización industrial."
+    },
+    "2026-12-10-d72de9c764": {
+      "type": "Inicio de producción",
+      "title": "Entra en operación el tramo oeste I de Xiaoyangshan Norte con 1,5 millones de TEU adicionales",
+      "place": "Nueva Área de Lingang · Puerto de aguas profundas de Yangshan",
+      "amount": "",
+      "summary": "El tramo oeste I del área de trabajo de Xiaoyangshan Norte, en el puerto de aguas profundas de Yangshan del Centro Internacional de Transporte Marítimo de Shanghái, ha entrado oficialmente en operación, añadiendo una capacidad anual de 1,5 millones de TEU. El muelle del tramo oeste I cuenta con unos 840 metros de línea de atraque y 4 puestos de contenedores de 20.000 toneladas, emplea un proceso de carga y descarga totalmente automatizado, con equipos íntegramente fabricados en China, propulsión totalmente eléctrica y cero emisiones, e integra tecnologías de big data, inteligencia artificial, 5G y conducción autónoma. El proyecto tiene un diseño de capacidad anual de 11,6 millones de TEU y prevé construir 7 puestos de contenedores de 70.000 toneladas y 15 de 20.000 toneladas."
+    },
+    "2026-10-12-ylkBtBwGON": {
+      "type": "Instalación",
+      "title": "Aolian, filial al 100% de OpenAI, se instala en la Zona de Libre Comercio de Shanghái",
+      "place": "Distrito de Pudong · Zona Piloto de Libre Comercio de Shanghái",
+      "amount": "Capital suscrito de 500.000 yuanes",
+      "summary": "La empresa estadounidense de inteligencia artificial OpenAI ha constituido en China una filial íntegramente participada por OAI International, Inc., con un capital suscrito de 500.000 yuanes y domicilio social en la Zona Piloto de Libre Comercio de Shanghái; su objeto social abarca gestión de la cadena de suministro, desarrollo de software, importación y exportación de mercancías, agencia de compras, diseño industrial y venta de productos electrónicos, y constituye su primera entidad física en el país."
     }
   }
 }

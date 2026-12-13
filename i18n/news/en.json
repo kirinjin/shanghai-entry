@@ -45,7 +45,9 @@
     "新华网上海频道": "新华网上海频道",
     "人民网-图片频道": "People's Daily Online - Photo Channel",
     "中国新闻网": "China News Service",
-    "园区世界": "Yuanqu Shijie"
+    "园区世界": "Yuanqu Shijie",
+    "新华网客户端": "新华网客户端",
+    "凤凰网科技": "凤凰网科技"
   },
   "labels": {
     "place": "Location",
@@ -300,6 +302,20 @@
       "place": "Shanghai",
       "amount": "",
       "summary": "On December 7, 2026, the signing ceremony for the construction project of Oubo Air Conditioning's East China headquarters R&D and production base was held in Shanghai, marking the project's entry into a phase of substantive progress. The base will be built around R&D innovation, intelligent manufacturing and green development, creating a modern industrial base integrating R&D, production, sales and services, helping the company complete its national strategic layout and drive industrial upgrading."
+    },
+    "2026-12-10-d72de9c764": {
+      "type": "Production start",
+      "title": "West Section I of Xiaoyangshan North goes into operation, adding 1.5 million TEU",
+      "place": "Lingang New Area · Yangshan Deep-Water Port",
+      "amount": "",
+      "summary": "West Section I of the Xiaoyangshan North operating area at the Yangshan Deep-Water Port of the Shanghai International Shipping Center has officially begun operations, adding annual throughput capacity of 1.5 million TEU. The West Section I terminal has about 840 meters of quayline and four 20,000-tonne container berths, uses fully automated handling, is equipped entirely with China-made equipment, is all-electric with zero emissions, and integrates big data, artificial intelligence, 5G and autonomous driving technologies. The project is designed for annual throughput of 11.6 million TEU and plans to build seven 70,000-tonne and fifteen 20,000-tonne container berths."
+    },
+    "2026-10-12-ylkBtBwGON": {
+      "type": "Landing",
+      "title": "OpenAI's wholly owned subsidiary Aolian lands in Shanghai FTZ",
+      "place": "Pudong New Area · Shanghai Pilot Free Trade Zone",
+      "amount": "Subscribed capital of 500,000 yuan",
+      "summary": "US artificial intelligence company OpenAI has incorporated a wholly owned subsidiary in China, fully held by OAI International, Inc., with subscribed capital of 500,000 yuan and registered address in the Shanghai Pilot Free Trade Zone. Its business scope covers supply chain management, software development, import and export of goods, procurement agency, industrial design and sales of electronic products, making it the company's first physical entity in China."
     }
   }
 }

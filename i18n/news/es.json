@@ -47,7 +47,10 @@
     "中国新闻网": "China News Service",
     "园区世界": "Yuanqu Shijie",
     "新华网客户端": "新华网客户端",
-    "凤凰网科技": "凤凰网科技"
+    "凤凰网科技": "凤凰网科技",
+    "凤凰网": "Phoenix Net",
+    "美通社": "PR Newswire",
+    "上海新闻": "Shanghai News"
   },
   "labels": {
     "place": "Ubicación",
@@ -316,6 +319,34 @@
       "place": "Distrito de Pudong · Zona Piloto de Libre Comercio de Shanghái",
       "amount": "Capital suscrito de 500.000 yuanes",
       "summary": "La empresa estadounidense de inteligencia artificial OpenAI ha constituido en China una filial íntegramente participada por OAI International, Inc., con un capital suscrito de 500.000 yuanes y domicilio social en la Zona Piloto de Libre Comercio de Shanghái; su objeto social abarca gestión de la cadena de suministro, desarrollo de software, importación y exportación de mercancías, agencia de compras, diseño industrial y venta de productos electrónicos, y constituye su primera entidad física en el país."
+    },
+    "2026-12-11-ylbqdR6eDW": {
+      "type": "Puesta en marcha",
+      "title": "Inaugurada la segunda fase de ampliación del Hospital Popular N.º 1 de Shanghái en Songjiang",
+      "place": "Distrito de Songjiang · Nueva Ciudad de Songjiang",
+      "amount": "158.800 m² de nueva superficie construida",
+      "summary": "La segunda fase de ampliación del Hospital Popular N.º 1 de Shanghái (campus de Songjiang) ha concluido recientemente, con 158.800 m² de nueva superficie construida y 600 camas autorizadas; se pondrá en servicio de forma gradual desde este mes y estará plenamente operativa el próximo año. El proyecto se centra en ocho grandes centros, entre ellos oftalmología, urología, trasplante de células madre, cardiología, traumatología y urgencias y cuidados críticos, y refuerza al mismo tiempo áreas deficitarias como odontología y rehabilitación."
+    },
+    "2026-12-11-02081shtml": {
+      "type": "Inicio de producción",
+      "title": "La fábrica de Taihu Robot en Shanghái pone en marcha sus 10 líneas de módulos articulares",
+      "place": "Shanghái · Fábrica de Taihu Robot",
+      "amount": "",
+      "summary": "Las 10 líneas automatizadas de módulos articulares de la fábrica de Shanghái de Taihu Robot Technology (Shanghái) Co., Ltd. ya están en pleno funcionamiento; cada línea produce todas las especificaciones de 30 mm a 120 mm y completa un módulo articular cada 90 segundos, con montaje e inspección íntegramente automatizados. La planta ocupa 80.000 metros cuadrados y cuenta con más de 1.000 equipos de mecanizado y montaje; los componentes clave, los motores de par sin marco, los módulos articulares y el hardware del equipo completo se fabrican en la propia planta."
+    },
+    "2026-12-10-51921shtml": {
+      "type": "Inicio de producción",
+      "title": "Entra en servicio el muelle I de la zona oeste 1 de Xiaoyangshan Norte",
+      "place": "Nueva Área de Lingang · Área de trabajo de Xiaoyangshan Norte",
+      "amount": "",
+      "summary": "El 10 de diciembre entró oficialmente en servicio el muelle I de la zona oeste 1 del área de trabajo de Xiaoyangshan Norte, en el puerto de aguas profundas de Yangshan del Centro Internacional de Navegación de Shanghái. El muelle cuenta con unos 840 metros de línea de atraque, 4 puestos de contenedores de 20.000 toneladas y 30 grúas pórtico automatizadas sobre raíles plenamente operativas, lo que añade una capacidad anual de 1,5 millones de TEU. El plan integral del terminal automatizado de contenedores de Xiaoyangshan Norte prevé 7 puestos de 70.000 toneladas y 15 de 20.000 toneladas, con una línea de atraque total de 6.100 metros y una capacidad de diseño de 11,6 millones de TEU."
+    },
+    "2026-12-09-yqg8gl7Ayb": {
+      "type": "Inicio de producción",
+      "title": "Finaliza y entra en servicio la fase II de la terminal de contenedores del puerto de Luojing, Shanghái",
+      "place": "Distrito de Baoshan · Puerto de Luojing",
+      "amount": "Superficie terrestre de 295.000 metros cuadrados",
+      "summary": "El 9 de diciembre finalizó y entró en servicio la fase II de la remodelación de la terminal de contenedores del puerto de Luojing, en Shanghái, fruto de la transformación y mejora del antiguo muelle de depósitos de petróleo de Luojing. Cuenta con una superficie terrestre total de 295.000 metros cuadrados, una capacidad anual de diseño de 1,4 millones de TEU y la construcción de 1 atraque de contenedores de 100.000 toneladas y 3 de 10.000 toneladas, además de 6 atraques para buques de servicio. Con la operación coordinada de las fases I y II, el puerto alcanza una capacidad anual de diseño de 4 millones de TEU."
     }
   }
 }

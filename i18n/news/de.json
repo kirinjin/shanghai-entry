@@ -47,7 +47,10 @@
     "中国新闻网": "China News Service",
     "园区世界": "Yuanqu Shijie",
     "新华网客户端": "新华网客户端",
-    "凤凰网科技": "凤凰网科技"
+    "凤凰网科技": "凤凰网科技",
+    "凤凰网": "Phoenix Net",
+    "美通社": "PR Newswire",
+    "上海新闻": "Shanghai News"
   },
   "labels": {
     "place": "Ort",
@@ -316,6 +319,34 @@
       "place": "Pudong New Area · Pilot-Freihandelszone Shanghai",
       "amount": "Gezeichnetes Kapital 500.000 Yuan",
       "summary": "Das US-amerikanische KI-Unternehmen OpenAI hat in China eine hundertprozentige Tochtergesellschaft gegründet, die vollständig von der OAI International, Inc. gehalten wird; das gezeichnete Kapital beträgt 500.000 Yuan, der Sitz liegt in der Pilot-Freihandelszone Shanghai. Der Geschäftsbereich umfasst Lieferkettenmanagement, Softwareentwicklung, Warenim- und -export, Einkaufsagentur, Industriedesign und den Vertrieb elektronischer Produkte; es ist das erste physische Unternehmen des Konzerns in China."
+    },
+    "2026-12-11-ylbqdR6eDW": {
+      "type": "Inbetriebnahme",
+      "title": "Zweiter Erweiterungsbau des Ersten Volkskrankenhauses Shanghai in Songjiang eröffnet",
+      "place": "Bezirk Songjiang · Songjiang New City",
+      "amount": "158.800 m² neue Bruttogeschossfläche",
+      "summary": "Der zweite Erweiterungsbau des Ersten Volkskrankenhauses Shanghai (Standort Songjiang) wurde kürzlich fertiggestellt: 158.800 m² neue Bruttogeschossfläche und 600 genehmigte Betten. Die schrittweise Inbetriebnahme beginnt voraussichtlich in diesem Monat, der Vollbetrieb folgt im nächsten Jahr. Schwerpunkte sind acht große Zentren, darunter Augenheilkunde, Urologie, Stammzelltransplantation, Kardiologie, Orthopädie sowie Notfall- und Intensivmedizin; zugleich werden Lücken in Bereichen wie Zahnmedizin und Rehabilitation geschlossen."
+    },
+    "2026-12-11-02081shtml": {
+      "type": "Produktionsstart",
+      "title": "Taihu Robot: Alle 10 Gelenkmodul-Linien im Shanghaier Werk in Betrieb",
+      "place": "Shanghai · Taihu-Robot-Werk",
+      "amount": "",
+      "summary": "Im Shanghaier Werk der Taihu Robot Technology (Shanghai) Co., Ltd. sind alle 10 automatisierten Linien für Gelenkmodule in Betrieb; jede Linie fertigt alle Spezifikationen von 30 mm bis 120 mm und liefert alle 90 Sekunden ein Gelenkmodul, wobei Montage und Prüfung vollständig automatisiert erfolgen. Das Werk umfasst 80.000 Quadratmeter und mehr als 1.000 Bearbeitungs- und Montageanlagen; Kernkomponenten, rahmenlose Drehmomentmotoren, Gelenkmodule und die Hardware der kompletten Geräte werden im Werk gefertigt."
+    },
+    "2026-12-10-51921shtml": {
+      "type": "Produktionsstart",
+      "title": "Terminal I im Westbereich 1 von Xiaoyangshan Nord in Betrieb",
+      "place": "Neues Gebiet Lingang · Arbeitsgebiet Xiaoyangshan Nord",
+      "amount": "",
+      "summary": "Am 10. Dezember nahm Terminal I im Westbereich 1 des Arbeitsgebiets Xiaoyangshan Nord im Tiefwasserhafen Yangshan des Internationalen Schifffahrtszentrums Shanghai offiziell den Betrieb auf. Das Terminal verfügt über rund 840 Meter Kailänge, 4 Containerliegeplätze für 20.000-Tonnen-Schiffe und 30 vollständig in Betrieb genommene automatisierte Schienenkrane und schafft eine zusätzliche Jahreskapazität von 1,5 Mio. TEU. Die Gesamtplanung des automatisierten Containerterminals Xiaoyangshan Nord sieht 7 Liegeplätze für 70.000-Tonnen-Schiffe und 15 für 20.000-Tonnen-Schiffe vor, bei einer Gesamtkailänge von 6.100 Metern und einer Auslegungskapazität von 11,6 Mio. TEU."
+    },
+    "2026-12-09-yqg8gl7Ayb": {
+      "type": "Produktionsstart",
+      "title": "Bauphase II des Containerterminals im Hafenbezirk Luojing, Shanghai, fertiggestellt und in Betrieb genommen",
+      "place": "Bezirk Baoshan · Hafenbezirk Luojing",
+      "amount": "Landfläche 295.000 Quadratmeter",
+      "summary": "Am 9. Dezember wurde die Bauphase II des Umbaus des Containerterminals im Hafenbezirk Luojing in Shanghai fertiggestellt und in Betrieb genommen. Sie entstand durch Umbau und Modernisierung des ehemaligen Öllagerkais Luojing und umfasst eine Gesamtlandfläche von 295.000 Quadratmetern, eine ausgelegte Jahreskapazität von 1,4 Millionen TEU sowie den Bau von 1 Containerliegeplatz für 100.000-Tonnen-Schiffe und 3 für 10.000-Tonnen-Schiffe sowie 6 Liegeplätzen für Arbeitsschiffe. Durch den koordinierten Betrieb von Phase I und II erreicht der gesamte Hafenbezirk eine ausgelegte Jahreskapazität von 4 Millionen TEU."
     }
   }
 }

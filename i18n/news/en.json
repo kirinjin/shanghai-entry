@@ -47,7 +47,10 @@
     "中国新闻网": "China News Service",
     "园区世界": "Yuanqu Shijie",
     "新华网客户端": "新华网客户端",
-    "凤凰网科技": "凤凰网科技"
+    "凤凰网科技": "凤凰网科技",
+    "凤凰网": "Phoenix Net",
+    "美通社": "PR Newswire",
+    "上海新闻": "Shanghai News"
   },
   "labels": {
     "place": "Location",
@@ -316,6 +319,34 @@
       "place": "Pudong New Area · Shanghai Pilot Free Trade Zone",
       "amount": "Subscribed capital of 500,000 yuan",
       "summary": "US artificial intelligence company OpenAI has incorporated a wholly owned subsidiary in China, fully held by OAI International, Inc., with subscribed capital of 500,000 yuan and registered address in the Shanghai Pilot Free Trade Zone. Its business scope covers supply chain management, software development, import and export of goods, procurement agency, industrial design and sales of electronic products, making it the company's first physical entity in China."
+    },
+    "2026-12-11-ylbqdR6eDW": {
+      "type": "Opening",
+      "title": "Phase II expansion of Shanghai First People's Hospital Songjiang campus opens",
+      "place": "Songjiang District · Songjiang New City",
+      "amount": "158,800 m² of new floor area",
+      "summary": "The Phase II expansion of Shanghai First People's Hospital (Songjiang campus) has recently been completed, adding 158,800 m² of floor area and 600 approved beds. It will open gradually from this month and be fully operational next year. The project focuses on eight major centers, including ophthalmology, urology, stem cell transplantation, cardiology, orthopedics, and emergency and critical care, while also addressing gaps in dentistry and rehabilitation."
+    },
+    "2026-12-11-02081shtml": {
+      "type": "Production start",
+      "title": "Taihu Robot's Shanghai plant starts all 10 joint-module lines",
+      "place": "Shanghai · Taihu Robot Plant",
+      "amount": "",
+      "summary": "All 10 automated joint-module lines at the Shanghai plant of Taihu Robot Technology (Shanghai) Co., Ltd. are now in operation; each line produces all specifications from 30 mm to 120 mm and completes one joint module every 90 seconds, with assembly and inspection fully automated. The plant covers 80,000 square meters and houses more than 1,000 machining and assembly machines; core components, frameless torque motors, joint modules and complete-unit hardware are all made in-house."
+    },
+    "2026-12-10-51921shtml": {
+      "type": "Production start",
+      "title": "Terminal I at Xiaoyangshan North West Zone 1 starts operations",
+      "place": "Lingang New Area · Xiaoyangshan North Working Area",
+      "amount": "",
+      "summary": "On December 10, Terminal I in West Zone 1 of the Xiaoyangshan North working area at the Yangshan Deep-Water Port of the Shanghai International Shipping Center officially began operations. The terminal has about 840 meters of quay, four 20,000-tonne container berths and 30 fully operational automated rail-mounted gantry cranes, adding annual capacity of 1.5 million TEU. The overall plan for the automated container terminal at Xiaoyangshan North covers seven 70,000-tonne and 15 20,000-tonne container berths, with a total quay length of 6,100 meters and a design capacity of 11.6 million TEU."
+    },
+    "2026-12-09-yqg8gl7Ayb": {
+      "type": "Production start",
+      "title": "Phase II of Luojing Container Terminal in Shanghai Port Completed and Operational",
+      "place": "Baoshan District · Luojing Port Area",
+      "amount": "Land area 295,000 square meters",
+      "summary": "On December 9, Phase II of the Luojing container terminal renovation in Shanghai Port was completed and put into operation. Converted and upgraded from the former Luojing oil depot wharf, it covers a total land area of 295,000 square meters, has a designed annual capacity of 1.4 million TEU, and includes one 100,000-tonne and three 10,000-tonne container berths plus six workboat berths. With Phases I and II operating in coordination, the port area reaches a designed annual capacity of 4 million TEU."
     }
   }
 }

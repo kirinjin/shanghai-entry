@@ -47,7 +47,10 @@
     "中国新闻网": "China News Service",
     "园区世界": "Yuanqu Shijie",
     "新华网客户端": "新华网客户端",
-    "凤凰网科技": "凤凰网科技"
+    "凤凰网科技": "凤凰网科技",
+    "凤凰网": "Phoenix Net",
+    "美通社": "PR Newswire",
+    "上海新闻": "Shanghai News"
   },
   "labels": {
     "place": "Local",
@@ -316,6 +319,34 @@
       "place": "Distrito de Pudong · Zona Piloto de Livre Comércio de Xangai",
       "amount": "Capital subscrito de 500 mil yuans",
       "summary": "A empresa norte-americana de inteligência artificial OpenAI constituiu na China uma subsidiária integral controlada pela OAI International, Inc., com capital subscrito de 500 mil yuans e sede na Zona Piloto de Livre Comércio de Xangai; seu objeto social abrange gestão da cadeia de suprimentos, desenvolvimento de software, importação e exportação de mercadorias, agenciamento de compras, design industrial e venda de produtos eletrônicos, sendo sua primeira entidade física no país."
+    },
+    "2026-12-11-ylbqdR6eDW": {
+      "type": "Entrada em operação",
+      "title": "Inaugurada a segunda fase de ampliação do Hospital Popular nº 1 de Xangai em Songjiang",
+      "place": "Distrito de Songjiang · Nova Cidade de Songjiang",
+      "amount": "158.800 m² de nova área construída",
+      "summary": "A segunda fase de ampliação do Hospital Popular nº 1 de Xangai (campus de Songjiang) foi concluída recentemente, com 158.800 m² de nova área construída e 600 leitos autorizados; entrará em operação gradualmente a partir deste mês e estará totalmente operacional no próximo ano. O projeto concentra-se em oito grandes centros, incluindo oftalmologia, urologia, transplante de células-tronco, cardiologia, ortopedia e urgências e cuidados intensivos, e reforça simultaneamente áreas carentes como odontologia e reabilitação."
+    },
+    "2026-12-11-02081shtml": {
+      "type": "Início da produção",
+      "title": "Fábrica da Taihu Robot em Xangai inicia operação das 10 linhas de módulos articulares",
+      "place": "Xangai · Fábrica da Taihu Robot",
+      "amount": "",
+      "summary": "As 10 linhas automatizadas de módulos articulares da fábrica de Xangai da Taihu Robot Technology (Xangai) Co., Ltd. já estão em plena operação; cada linha produz todas as especificações de 30 mm a 120 mm e entrega um módulo articular a cada 90 segundos, com montagem e inspeção totalmente automatizadas. A planta tem 80.000 metros quadrados e mais de 1.000 equipamentos de usinagem e montagem; componentes-chave, motores de torque sem escova, módulos articulares e o hardware do equipamento completo são produzidos na própria fábrica."
+    },
+    "2026-12-10-51921shtml": {
+      "type": "Início da produção",
+      "title": "Terminal I da zona oeste 1 de Xiaoyangshan Norte entra em operação",
+      "place": "Nova Área de Lingang · Área de trabalho de Xiaoyangshan Norte",
+      "amount": "",
+      "summary": "Em 10 de dezembro, o terminal I da zona oeste 1 da área de trabalho de Xiaoyangshan Norte, no porto de águas profundas de Yangshan do Centro Internacional de Navegação de Xangai, entrou oficialmente em operação. O terminal tem cerca de 840 metros de cais, 4 berços de contêineres de 20 mil toneladas e 30 guindastes de pórtico automatizados sobre trilhos em plena operação, acrescentando capacidade anual de 1,5 milhão de TEU. O planejamento geral do terminal automatizado de contêineres de Xiaoyangshan Norte prevê 7 berços de 70 mil toneladas e 15 de 20 mil toneladas, com cais total de 6.100 metros e capacidade projetada de 11,6 milhões de TEU."
+    },
+    "2026-12-09-yqg8gl7Ayb": {
+      "type": "Início da produção",
+      "title": "Concluída e em operação a fase II do terminal de contêineres do porto de Luojing, Xangai",
+      "place": "Distrito de Baoshan · Porto de Luojing",
+      "amount": "Área terrestre de 295 mil metros quadrados",
+      "summary": "Em 9 de dezembro, foi concluída e entrou em operação a fase II da reforma do terminal de contêineres do porto de Luojing, em Xangai, resultante da transformação e modernização do antigo cais de depósitos de petróleo de Luojing. A área terrestre total é de 295 mil metros quadrados, com capacidade anual projetada de 1,4 milhão de TEU, além da construção de 1 berço de contêineres de 100 mil toneladas e 3 de 10 mil toneladas, e 6 berços para embarcações de serviço. Com a operação coordenada das fases I e II, o porto passa a ter capacidade anual projetada de 4 milhões de TEU."
     }
   }
 }

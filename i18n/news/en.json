@@ -50,7 +50,8 @@
     "凤凰网科技": "凤凰网科技",
     "凤凰网": "Phoenix Net",
     "美通社": "PR Newswire",
-    "上海新闻": "Shanghai News"
+    "上海新闻": "Shanghai News",
+    "微博": "Weibo"
   },
   "labels": {
     "place": "Location",
@@ -291,6 +292,20 @@
       "place": "Baoshan District · Luojing Port Area",
       "amount": "Land area 295,000 square meters",
       "summary": "On December 9, Phase II of the Luojing container terminal renovation in Shanghai Port was completed and put into operation. Converted and upgraded from the former Luojing oil depot wharf, it covers a total land area of 295,000 square meters, has a designed annual capacity of 1.4 million TEU, and includes one 100,000-tonne and three 10,000-tonne container berths plus six workboat berths. With Phases I and II operating in coordination, the port area reaches a designed annual capacity of 4 million TEU."
+    },
+    "2026-12-14-216a40ea": {
+      "type": "Opening",
+      "title": "OPmobility opens new Shanghai office, establishes Asia regional HQ",
+      "place": "Shanghai · Citywide",
+      "amount": "",
+      "summary": "French automotive supplier OPmobility has inaugurated its new office in Shanghai, bringing together group functions, the Asia regional management team and business divisions to strengthen collaboration and speed up decision-making. The team was established in 2012 and now serves as the group's Asia regional headquarters. Group sales exceeded EUR 11.5 billion in 2025; it has about 40 offices and production sites in China, with China business revenue accounting for roughly 8% of total group revenue."
+    },
+    "2026-11-24-78c65b21": {
+      "type": "Opening",
+      "title": "Desoutter Industrial Tools Opens Drilling Validation Center in Shanghai",
+      "place": "Shanghai · Citywide",
+      "amount": "",
+      "summary": "On November 24, 2026, Desoutter Industrial Tools officially opened its drilling validation center in Shanghai. Drawing on the aerospace drilling expertise of its Setitec subsidiary, the center provides Chinese aerospace manufacturers with drilling process development, test validation and application support, including drillability pre-testing, process parameter development, stacked-structure validation, hole quality inspection and tool life evaluation."
     }
   }
 }

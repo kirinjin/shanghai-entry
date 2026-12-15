@@ -50,7 +50,8 @@
     "凤凰网科技": "凤凰网科技",
     "凤凰网": "Phoenix Net",
     "美通社": "PR Newswire",
-    "上海新闻": "Shanghai News"
+    "上海新闻": "Shanghai News",
+    "微博": "Weibo"
   },
   "labels": {
     "place": "Local",
@@ -291,6 +292,20 @@
       "place": "Distrito de Baoshan · Porto de Luojing",
       "amount": "Área terrestre de 295 mil metros quadrados",
       "summary": "Em 9 de dezembro, foi concluída e entrou em operação a fase II da reforma do terminal de contêineres do porto de Luojing, em Xangai, resultante da transformação e modernização do antigo cais de depósitos de petróleo de Luojing. A área terrestre total é de 295 mil metros quadrados, com capacidade anual projetada de 1,4 milhão de TEU, além da construção de 1 berço de contêineres de 100 mil toneladas e 3 de 10 mil toneladas, e 6 berços para embarcações de serviço. Com a operação coordenada das fases I e II, o porto passa a ter capacidade anual projetada de 4 milhões de TEU."
+    },
+    "2026-12-14-216a40ea": {
+      "type": "Entrada em operação",
+      "title": "OPmobility inaugura novo escritório em Xangai e estabelece sede regional da Ásia",
+      "place": "Xangai · Toda a cidade",
+      "amount": "",
+      "summary": "A empresa francesa de autopeças OPmobility realizou a cerimônia de inauguração de seu novo escritório em Xangai, que reúne as áreas funcionais do grupo, a equipe de gestão regional da Ásia e as diversas divisões para fortalecer a colaboração e acelerar a resposta nas decisões. A equipe foi criada em 2012 e atualmente é a sede regional da Ásia do grupo. As vendas do grupo em 2025 ultrapassaram 11,5 bilhões de euros; possui cerca de 40 escritórios e unidades produtivas na China, e a receita dos negócios no país representa aproximadamente 8% da receita total do grupo."
+    },
+    "2026-11-24-78c65b21": {
+      "type": "Entrada em operação",
+      "title": "Desoutter Industrial Tools inaugura centro de validação de furação em Xangai",
+      "place": "Xangai · Toda a cidade",
+      "amount": "",
+      "summary": "Em 24 de novembro de 2026, foi inaugurado oficialmente em Xangai o centro de validação de furação da Desoutter Industrial Tools. Aproveitando a experiência da Setitec, sua subsidiária, em furação aeronáutica, o centro oferece a fabricantes aeroespaciais chineses desenvolvimento de processos de furação, validação de testes e suporte de aplicação, com ensaios de pré-experimentação de furabilidade, desenvolvimento de parâmetros de processo, validação de estruturas empilhadas, inspeção de qualidade de furos e avaliação da vida útil de ferramentas."
     }
   }
 }

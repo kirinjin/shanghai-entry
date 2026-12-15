@@ -20,6 +20,7 @@
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
+const crypto = require('crypto');
 
 const ROOT = path.resolve(__dirname, '..');
 const DATA_FILE = path.join(ROOT, 'data', 'news.js');
@@ -29,6 +30,17 @@ const API_KEY = (process.env.DEEPSEEK_API_KEY || '').trim();
 const MODEL = (process.env.DEEPSEEK_MODEL || 'deepseek-chat').trim();
 const API_URL = (process.env.DEEPSEEK_BASE_URL || 'https://api.deepseek.com').replace(/\/$/, '') + '/chat/completions';
 const SERPER_KEY = (process.env.SERPER_API_KEY || '').trim();
+
+/* 新鲜度：
+   - 检索窗口只取近 3 天，避免每天拿回同一批一周前的旧闻
+   - 事件日期距今天超过 4 天的不再收录，避免旧闻占用每天的条数配额 */
+const SEARCH_DAYS = 3;
+const MAX_AGE_DAYS = 4;
+const BJ_OFFSET = 8 * 3600 * 1000;
+function bjDate(offsetDays = 0) {
+  return new Date(Date.now() + BJ_OFFSET - offsetDays * 86400000).toISOString().slice(0, 10);
+}
+const FRESH_FLOOR = bjDate(MAX_AGE_DAYS);
 
 const TYPES = ['签约', '拿地', '开工', '投产', '启用', '开园', '运营', '落地', '认定', '政策', '数据', '启动', '揭牌', '预告'];
 const INDS = ['ic', 'bio', 'ai', 'energy', 'mfg', 'digital', 'service', 'mixed'];
@@ -172,7 +184,7 @@ function cleanSource(raw, url) {
   return SOURCE_ALIAS[host] || SOURCE_ALIAS[String(raw || '').toLowerCase()] || (host ? host.replace(/\.[a-z.]+$/, '') : '媒体报道');
 }
 
-async function fetchSerper(query, days = 7) {
+async function fetchSerper(query, days = SEARCH_DAYS) {
   if (!SERPER_KEY) return [];
   const res = await fetch('https://google.serper.dev/news', {
     method: 'POST',
@@ -244,18 +256,62 @@ function judge(item) {
   if (neg) return '排除词:' + neg;
   const pos = POSITIVE.find((k) => item.title.includes(k));
   if (!pos) return '无投资类关键词';
-  if (item.date < '2026-01-01') return '日期过旧';
+  if (item.date < FRESH_FLOOR) return '日期过旧(' + item.date + ')';
   return null;
 }
 
-/* ---------- 去重 ---------- */
-function normalizeTitle(t) {
-  return t.replace(/[\s，。、；：""''（）()《》\-—·,.!?！？:;"']/g, '').toLowerCase();
+/* ---------- 同一事件去重 ----------
+   各家媒体转同一条稿时标题措辞差别很大（"西段-I码头" / "西一段" / "西Ⅰ段"），
+   按整串字符集比相似度挡不住，一个事件能进八九条。
+   做法：先剥掉通用词和标点，再比「标题二元组覆盖率」——
+   同一事件共享实体名（"小洋山北""西段"），覆盖率通常 ≥0.45；
+   不同事件哪怕同区、同类型（如张江两家企业同日启用），剥完通用词只剩实体名，覆盖率很低。 */
+const GENERIC_WORDS = [
+  '上海市', '上海港', '上海', '中国', '我国', '国内', '全球', '首家', '首座', '正式',
+  '项目', '工程', '建设', '投资', '亿元', '万元', '有限公司', '公司', '集团', '股份',
+  '国际', '中心', '研发', '创新', '生产基地', '基地', '产业园', '园区', '产业',
+  '签约', '落地', '开工', '投产', '启用', '竣工', '建成', '开园', '揭牌', '奠基',
+  '启动', '运营', '扩产', '增资', '扩建', '拿地', '认定', '政策', '数据', '预告',
+  '新增', '通过能力', '万标箱', '标准箱', '吞吐量', '集装箱', '码头',
+  '的', '在', '于', '将', '等', '已', '全面', '加速', '助力', '推动', '发展', '合作'
+];
+function stripTitle(t) {
+  let s = String(t || '').replace(/[\s，。、；：""''（）()《》\-—·,.!?！？:;"'|]/g, '').toLowerCase();
+  for (const g of GENERIC_WORDS) s = s.split(g).join('');
+  return s;
 }
-function similarity(a, b) {
-  const A = new Set(a.split('')), B = new Set(b.split(''));
-  const inter = [...A].filter((x) => B.has(x)).length;
-  return inter / Math.max(A.size, B.size, 1);
+function bigrams(s) {
+  const out = new Set();
+  for (let i = 0; i < s.length - 1; i++) out.add(s.slice(i, i + 2));
+  return out;
+}
+function titleCover(a, b) {
+  const A = bigrams(stripTitle(a)), B = bigrams(stripTitle(b));
+  if (!A.size || !B.size) return 0;
+  let inter = 0;
+  for (const x of A) if (B.has(x)) inter++;
+  return inter / Math.min(A.size, B.size);
+}
+function normDate(d) {
+  const s = String(d || '');
+  if (/^\d{4}-\d{2}$/.test(s)) return s + '-01';
+  if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return s;
+  return '9999-99-99';
+}
+function dayDiff(a, b) {
+  const t1 = Date.parse(normDate(a)), t2 = Date.parse(normDate(b));
+  if (isNaN(t1) || isNaN(t2)) return 9999;
+  return Math.abs(t1 - t2) / 86400000;
+}
+/* a / b 形如 { title, date, area? }；area 未知时只按标题+日期判断 */
+function sameEvent(a, b) {
+  const cover = titleCover(a.title, b.title);
+  if (cover < 0.25) return false;
+  const dd = dayDiff(a.date, b.date);
+  if (dd > 45) return false;
+  if (a.area && b.area && a.area !== b.area) return false;
+  if (cover >= 0.45) return true;
+  return dd <= 1; // 0.25~0.45：只有同一天/差一天的近似标题才算同一事件
 }
 
 function loadExisting() {
@@ -370,10 +426,10 @@ async function main() {
   }
 
   const existing = loadExisting();
-  const known = new Set(existing.items.map((i) => normalizeTitle(i.title)));
   const knownUrls = new Set(existing.items.map((i) => i.sourceUrl).filter(Boolean));
 
   console.log('现有条目：' + existing.items.length + ' 条，最新 ' + (existing.items[0]?.date || '-'));
+  console.log('只收 ' + FRESH_FLOOR + ' 及以后的动态（近 ' + MAX_AGE_DAYS + ' 天），检索窗口 ' + SEARCH_DAYS + ' 天');
 
   /* 1. 抓列表：先用 Serper 检索全网新闻，再用官方站兜底 */
   const pool = [];
@@ -404,18 +460,24 @@ async function main() {
     }
   }
 
-  /* 2. 初筛 */
+  /* 2. 初筛（新鲜度 + 地域/关键词 + 同事件去重） */
   const picked = [];
   for (const it of pool) {
     const why = judge(it);
     if (why) { if (verbose) console.log(`  跳过「${it.title.slice(0, 26)}」→ ${why}`); continue; }
-    const nt = normalizeTitle(it.title);
-    if (knownUrls.has(it.url) || [...known].some((k) => similarity(k, nt) > 0.72)) {
-      if (verbose) console.log(`  跳过「${it.title.slice(0, 26)}」→ 已收录`);
+    if (knownUrls.has(it.url)) {
+      if (verbose) console.log(`  跳过「${it.title.slice(0, 26)}」→ 链接已收录`);
+      continue;
+    }
+    const dup = existing.items.find((e) => sameEvent(it, e));
+    if (dup) {
+      if (verbose) console.log(`  跳过「${it.title.slice(0, 26)}」→ 同事件已收录（${dup.title.slice(0, 20)}）`);
       continue;
     }
     picked.push(it);
   }
+  // 新的排前面：每天名额有限，优先给最近发生的动态
+  picked.sort((a, b) => normDate(b.date).localeCompare(normDate(a.date)));
   console.log(`初筛后候选：${picked.length} 条`);
 
   if (picked.length === 0) {
@@ -425,13 +487,17 @@ async function main() {
     return;
   }
 
-  // 去重同批次内相似标题
+  // 同批次去重：同一事件多家媒体转载只留日期最新的那条（已按日期倒序）
   const uniq = [];
   for (const it of picked) {
-    const nt = normalizeTitle(it.title);
-    if (uniq.some((u) => similarity(normalizeTitle(u.title), nt) > 0.72)) continue;
+    const dup = uniq.find((u) => sameEvent(it, u));
+    if (dup) {
+      if (verbose) console.log(`  跳过「${it.title.slice(0, 26)}」→ 与同批「${dup.title.slice(0, 20)}」同事件`);
+      continue;
+    }
     uniq.push(it);
   }
+  console.log(`同事件去重后：${uniq.length} 条`);
 
   /* 3. 抓正文 + 结构化 */
   const accepted = [];
@@ -462,7 +528,8 @@ async function main() {
         continue;
       }
       const entry = {
-        id: rec.date + '-' + String(it.url).replace(/[^a-z0-9]/gi, '').slice(-10),
+        // 模型改写后的标题 + 日期还不够区分来源，id 用链接哈希，避免同尾号的链接撞 id
+        id: rec.date + '-' + crypto.createHash('sha1').update(String(it.url)).digest('hex').slice(0, 8),
         date: rec.date,
         type: rec.type,
         ind: rec.ind,
@@ -475,6 +542,12 @@ async function main() {
         source: it.source + ' · ' + it.date,
         sourceUrl: it.url
       };
+      // 结构化之后标题已统一成「主体+动作+地点」，再和现有/本批条目比一次同事件
+      const clash = existing.items.concat(accepted).find((e) => sameEvent(entry, e));
+      if (clash) {
+        console.log(`  丢弃「${entry.title.slice(0, 24)}」→ 与已收录「${clash.title.slice(0, 22)}」是同一事件`);
+        continue;
+      }
       accepted.push(entry);
       console.log(`  ✓ ${entry.date} ${entry.type}｜${entry.title}`);
       await sleep(600);

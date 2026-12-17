@@ -51,7 +51,8 @@
     "凤凰网": "Phoenix Net",
     "美通社": "PR Newswire",
     "上海新闻": "Shanghai News",
-    "微博": "Weibo"
+    "微博": "Weibo",
+    "中国科技网": "Rede de Ciência e Tecnologia da China"
   },
   "labels": {
     "place": "Local",
@@ -306,6 +307,13 @@
       "place": "Xangai · Toda a cidade",
       "amount": "",
       "summary": "Em 24 de novembro de 2026, foi inaugurado oficialmente em Xangai o centro de validação de furação da Desoutter Industrial Tools. Aproveitando a experiência da Setitec, sua subsidiária, em furação aeronáutica, o centro oferece a fabricantes aeroespaciais chineses desenvolvimento de processos de furação, validação de testes e suporte de aplicação, com ensaios de pré-experimentação de furabilidade, desenvolvimento de parâmetros de processo, validação de estruturas empilhadas, inspeção de qualidade de furos e avaliação da vida útil de ferramentas."
+    },
+    "2026-12-16-810b195b": {
+      "type": "Descerramento",
+      "title": "Estée Lauder e Hospital de Dermatologia de Xangai inauguram laboratório conjunto",
+      "place": "Xangai · Hospital de Dermatologia de Xangai",
+      "amount": "",
+      "summary": "Em 16 de dezembro, o Grupo Estée Lauder e o Hospital de Dermatologia de Xangai assinaram em Xangai um acordo de cooperação científica e inauguraram um laboratório de inovação conjunto. A parceria entre as partes dura há mais de 20 anos, com 436 estudos conjuntos e mais de três mil formulações pesquisadas. Nos próximos três anos, ampliarão a pesquisa conjunta, com foco na construção de uma plataforma de inovação colaborativa para avaliação multimodal precisa do envelhecimento cutâneo, integrando detecção multimodal in vivo, inteligência artificial e pesquisa clínica."
     }
   }
 }

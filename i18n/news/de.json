@@ -51,7 +51,8 @@
     "凤凰网": "Phoenix Net",
     "美通社": "PR Newswire",
     "上海新闻": "Shanghai News",
-    "微博": "Weibo"
+    "微博": "Weibo",
+    "中国科技网": "Chinesisches Wissenschafts- und Technologienetz"
   },
   "labels": {
     "place": "Ort",
@@ -306,6 +307,13 @@
       "place": "Shanghai · Gesamtes Stadtgebiet",
       "amount": "",
       "summary": "Am 24. November 2026 wurde in Shanghai das Bohrvalidierungszentrum von Desoutter Industrial Tools offiziell eröffnet. Aufbauend auf der Erfahrung der Tochtergesellschaft Setitec im Bereich der Luftfahrtbohrung bietet das Zentrum chinesischen Luft- und Raumfahrtfertigern Prozessentwicklung, Testvalidierung und Anwendungsunterstützung für Bohrprozesse sowie Tests zur Bohrvoruntersuchung, Prozessparameterentwicklung, Validierung von Stapelstrukturen, Bohrlochqualitätsprüfung und Werkzeuglebensdauerbewertung."
+    },
+    "2026-12-16-810b195b": {
+      "type": "Enthüllung",
+      "title": "Estée Lauder und Shanghaier Dermatologieklinik eröffnen gemeinsames Innovationslabor",
+      "place": "Shanghai · Shanghaier Dermatologiekrankenhaus",
+      "amount": "",
+      "summary": "Am 16. Dezember unterzeichneten die Estée Lauder Group und das Shanghaier Dermatologiekrankenhaus in Shanghai eine Vereinbarung über wissenschaftliche Zusammenarbeit und eröffneten ein gemeinsames Innovationslabor. Die Zusammenarbeit besteht seit über 20 Jahren und umfasst 436 gemeinsame Forschungsprojekte mit mehr als dreitausend untersuchten Formulierungen. In den nächsten drei Jahren soll die gemeinsame Forschung ausgeweitet werden, mit Schwerpunkt auf dem Aufbau einer kollaborativen Innovationsplattform zur multimodalen präzisen Bewertung der Hautalterung, die multimodale In-vivo-Messungen, künstliche Intelligenz und klinische Forschung integriert."
     }
   }
 }

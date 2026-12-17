@@ -51,7 +51,8 @@
     "凤凰网": "Phoenix Net",
     "美通社": "PR Newswire",
     "上海新闻": "Shanghai News",
-    "微博": "Weibo"
+    "微博": "Weibo",
+    "中国科技网": "Red de Ciencia y Tecnología de China"
   },
   "labels": {
     "place": "Ubicación",
@@ -306,6 +307,13 @@
       "place": "Shanghái · Toda la ciudad",
       "amount": "",
       "summary": "El 24 de noviembre de 2026 se inauguró oficialmente en Shanghái el centro de validación de taladrado de Desoutter Industrial Tools. Aprovechando la experiencia de su filial Setitec en el taladrado aeronáutico, el centro ofrece a los fabricantes aeroespaciales chinos desarrollo de procesos de taladrado, validación de pruebas y soporte de aplicaciones, con ensayos de preexperimentación de taladrabilidad, desarrollo de parámetros de proceso, validación de estructuras apiladas, inspección de calidad de orificios y evaluación de la vida útil de herramientas."
+    },
+    "2026-12-16-810b195b": {
+      "type": "Desvelamiento",
+      "title": "Estée Lauder y el Hospital de Dermatología de Shanghái inauguran laboratorio conjunto",
+      "place": "Shanghái · Hospital de Dermatología de Shanghái",
+      "amount": "",
+      "summary": "El 16 de diciembre, el Grupo Estée Lauder y el Hospital de Dermatología de Shanghái firmaron en Shanghái un acuerdo de cooperación científica e inauguraron un laboratorio de innovación conjunto. La colaboración entre ambas partes se prolonga desde hace más de 20 años, con 436 estudios conjuntos y más de tres mil formulaciones investigadas. En los próximos tres años ampliarán la investigación conjunta, centrándose en una plataforma de innovación colaborativa para la evaluación multimodal precisa del envejecimiento cutáneo, que integrará detección multimodal in vivo, inteligencia artificial e investigación clínica."
     }
   }
 }

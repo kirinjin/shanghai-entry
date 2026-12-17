@@ -51,7 +51,8 @@
     "凤凰网": "Phoenix Net",
     "美通社": "PR Newswire",
     "上海新闻": "Shanghai News",
-    "微博": "Weibo"
+    "微博": "Weibo",
+    "中国科技网": "China Science and Technology Network"
   },
   "labels": {
     "place": "Location",
@@ -306,6 +307,13 @@
       "place": "Shanghai · Citywide",
       "amount": "",
       "summary": "On November 24, 2026, Desoutter Industrial Tools officially opened its drilling validation center in Shanghai. Drawing on the aerospace drilling expertise of its Setitec subsidiary, the center provides Chinese aerospace manufacturers with drilling process development, test validation and application support, including drillability pre-testing, process parameter development, stacked-structure validation, hole quality inspection and tool life evaluation."
+    },
+    "2026-12-16-810b195b": {
+      "type": "Unveiling",
+      "title": "Estée Lauder and Shanghai Skin Disease Hospital unveil joint innovation lab",
+      "place": "Shanghai · Shanghai Skin Disease Hospital",
+      "amount": "",
+      "summary": "On December 16, The Estée Lauder Companies and Shanghai Skin Disease Hospital signed a research cooperation agreement in Shanghai and unveiled a joint innovation laboratory. The partnership has spanned more than 20 years, covering 436 joint studies and over three thousand research formulations. Over the next three years, the parties will expand joint research, focusing on a collaborative innovation platform for multimodal precision assessment of skin aging that integrates multimodal in vivo testing, artificial intelligence and clinical research."
     }
   }
 }

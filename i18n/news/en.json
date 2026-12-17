@@ -52,7 +52,10 @@
     "美通社": "PR Newswire",
     "上海新闻": "Shanghai News",
     "微博": "Weibo",
-    "中国科技网": "China Science and Technology Network"
+    "中国科技网": "China Science and Technology Network",
+    "松江区人民政府": "Songjiang District People's Government",
+    "澎湃新闻": "The Paper",
+    "新华财经": "Xinhua Finance"
   },
   "labels": {
     "place": "Location",
@@ -314,6 +317,34 @@
       "place": "Shanghai · Shanghai Skin Disease Hospital",
       "amount": "",
       "summary": "On December 16, The Estée Lauder Companies and Shanghai Skin Disease Hospital signed a research cooperation agreement in Shanghai and unveiled a joint innovation laboratory. The partnership has spanned more than 20 years, covering 436 joint studies and over three thousand research formulations. Over the next three years, the parties will expand joint research, focusing on a collaborative innovation platform for multimodal precision assessment of skin aging that integrates multimodal in vivo testing, artificial intelligence and clinical research."
+    },
+    "2026-12-16-d1f7b9": {
+      "type": "Construction start",
+      "title": "Construction starts on standard factory project north of Shuhuiyuan Phase I in Songjiang",
+      "place": "Songjiang District · Songjiang Economic Development Zone",
+      "amount": "Annual output value at full capacity: about RMB 2 billion",
+      "summary": "Construction has begun on new standard factory buildings on the north side of Shuhuiyuan Phase I in the Songjiang Economic Development Zone, covering about 120 mu with a total floor area of roughly 91,000 m². The plan includes 10 Category C production buildings, ancillary facilities and an underground parking garage. The project will convert an inefficient old factory site into a high-standard smart manufacturing industrial park focused on high-end equipment and advanced materials; at full capacity, annual output value is projected at about RMB 2 billion and annual tax revenue at about RMB 100 million."
+    },
+    "2026-12-15-a7c3e1": {
+      "type": "Launch",
+      "title": "Yangpu Fuxing Island Liaoyuan Community Launches with Volcano Engine as Co-builder",
+      "place": "Yangpu District · Fuxing Island",
+      "amount": "Dedicated Token fund of no less than RMB 200 million",
+      "summary": "On the afternoon of December 15, the Liaoyuan Community on Fuxing Island in Yangpu officially launched, with Yangpu Sci-Tech Innovation Group and Volcano Engine signing a cooperation agreement to deepen collaboration on community construction and operation, AI tool and resource supply, and business incubation services. The event unveiled the \"Liaoyuan Plan,\" which, with Fuxing Island and Dachuangzhi as core zones, implements the \"Three Thousand Project\": Token subsidies for 1,000 enterprises, FDE training for 1,000 people, and intelligent transformation of 1,000 enterprises, backed by a dedicated Token fund of no less than RMB 200 million; resident enterprises enjoy rent-free and property-fee-free first-year terms."
+    },
+    "2026-12-15-b2d9f4": {
+      "type": "Launch",
+      "title": "Jiading launches 17 key projects with Chinese Academy of Sciences",
+      "place": "Jiading District",
+      "amount": "",
+      "summary": "At the 2026 Shanghai Jiading Science and Technology Innovation Conference held on December 15, 17 key projects jointly advanced by Jiading District and the Chinese Academy of Sciences institutes based in the district were launched, covering frontier fields such as laser fusion, thorium-based molten salt reactors, quantum information and integrated circuit materials. On the same day, Jiading signed new cooperation agreements with Tongji University and Shanghai University to deepen university-district collaboration and technology transfer, while the 9th Yangtze River Delta Science and Technology Achievements Trade Expo was launched simultaneously."
+    },
+    "2026-12-15-c8e4a2": {
+      "type": "Construction start",
+      "title": "Jingpu Electromechanical Smart Instrument R&D and Manufacturing Base Expands in Baoshan High-Tech Park",
+      "place": "Baoshan District · Baoshan High-Tech Park",
+      "amount": "Total investment of about RMB 200 million",
+      "summary": "The Shanghai Jingpu Electromechanical smart instrument R&D and manufacturing base project in Baoshan High-Tech Park has completed pile foundation work and is about to begin earth excavation; it recently obtained four certificates simultaneously: design approval, construction project planning permit, construction permit and real estate ownership certificate. As a capital increase and capacity expansion project by an existing park enterprise, it involves a total investment of about RMB 200 million, a land area of about 14,365.3 square meters, 4 new factory buildings and a total floor area of 29,974 square meters, and will house modern production workshops and a science and technology innovation R&D center upon completion."
     }
   }
 }

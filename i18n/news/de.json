@@ -52,7 +52,10 @@
     "美通社": "PR Newswire",
     "上海新闻": "Shanghai News",
     "微博": "Weibo",
-    "中国科技网": "Chinesisches Wissenschafts- und Technologienetz"
+    "中国科技网": "Chinesisches Wissenschafts- und Technologienetz",
+    "松江区人民政府": "Volksregierung des Bezirks Songjiang",
+    "澎湃新闻": "The Paper",
+    "新华财经": "Xinhua Finance"
   },
   "labels": {
     "place": "Ort",
@@ -314,6 +317,34 @@
       "place": "Shanghai · Shanghaier Dermatologiekrankenhaus",
       "amount": "",
       "summary": "Am 16. Dezember unterzeichneten die Estée Lauder Group und das Shanghaier Dermatologiekrankenhaus in Shanghai eine Vereinbarung über wissenschaftliche Zusammenarbeit und eröffneten ein gemeinsames Innovationslabor. Die Zusammenarbeit besteht seit über 20 Jahren und umfasst 436 gemeinsame Forschungsprojekte mit mehr als dreitausend untersuchten Formulierungen. In den nächsten drei Jahren soll die gemeinsame Forschung ausgeweitet werden, mit Schwerpunkt auf dem Aufbau einer kollaborativen Innovationsplattform zur multimodalen präzisen Bewertung der Hautalterung, die multimodale In-vivo-Messungen, künstliche Intelligenz und klinische Forschung integriert."
+    },
+    "2026-12-16-d1f7b9": {
+      "type": "Baubeginn",
+      "title": "Baustart für Standardfabrikprojekt nördlich von Shuhuiyuan Phase I in Songjiang",
+      "place": "Bezirk Songjiang · Wirtschaftsentwicklungszone Songjiang",
+      "amount": "Jahresproduktionswert bei Vollproduktion: rund 2 Mrd. Yuan",
+      "summary": "In der Wirtschaftsentwicklungszone Songjiang hat der Bau neuer Standardfabriken im nördlichen Teil der Phase I von Shuhuiyuan begonnen. Das Grundstück umfasst rund 120 Mu, die gesamte Bruttogeschossfläche beträgt etwa 91.000 m²; geplant sind zehn Produktionsgebäude der Kategorie C, Nebengebäude und eine Tiefgarage. Das Projekt wandelt ein ineffizientes altes Werksgelände in einen hochwertigen Industriepark für intelligente Fertigung mit Fokus auf Hochtechnologieausrüstung und fortschrittliche Materialien um. Nach Erreichen der Vollproduktion werden ein Jahresproduktionswert von rund 2 Mrd. Yuan und jährliche Steuereinnahmen von rund 100 Mio. Yuan erwartet."
+    },
+    "2026-12-15-a7c3e1": {
+      "type": "Start",
+      "title": "Liaoyuan-Community auf der Fuxing-Insel in Yangpu gestartet – Volcano Engine beteiligt sich am Aufbau",
+      "place": "Bezirk Yangpu · Fuxing-Insel",
+      "amount": "Token-Sonderfonds von mindestens 200 Millionen Yuan",
+      "summary": "Am Nachmittag des 15. Dezember wurde die Liaoyuan-Community auf der Fuxing-Insel in Yangpu offiziell gestartet; die Yangpu Sci-Tech Innovation Group und Volcano Engine unterzeichneten eine Kooperationsvereinbarung zur Vertiefung der Zusammenarbeit bei Aufbau und Betrieb der Community, Bereitstellung von KI-Tools und -Ressourcen sowie Unternehmensinkubation. Vor Ort wurde der „Liaoyuan-Plan“ vorgestellt: Mit der Fuxing-Insel und Dachuangzhi als Kerngebieten werden das „Dreitausend-Projekt“ – Token-Zuschüsse für tausend Unternehmen, FDE-Schulungen für tausend Personen und intelligente Transformation von tausend Unternehmen – umgesetzt und ein Token-Sonderfonds von mindestens 200 Millionen Yuan bereitgestellt; Unternehmen in der Community erhalten im ersten Jahr Miet- und Nebenkostenbefreiung."
+    },
+    "2026-12-15-b2d9f4": {
+      "type": "Start",
+      "title": "Jiading startet 17 Schlüsselprojekte mit der Chinesischen Akademie der Wissenschaften",
+      "place": "Bezirk Jiading",
+      "amount": "",
+      "summary": "Auf der am 15. Dezember abgehaltenen Konferenz für wissenschaftliche und technologische Innovation des Bezirks Jiading 2026 wurden 17 Schlüsselprojekte gestartet, die der Bezirk Jiading gemeinsam mit den im Bezirk ansässigen Forschungsinstituten der Chinesischen Akademie der Wissenschaften vorantreibt; sie umfassen Zukunftsfelder wie Laserfusion, Thorium-Flüssigsalzreaktoren, Quanteninformation und Materialien für integrierte Schaltkreise. Am selben Tag unterzeichnete Jiading neue Kooperationsvereinbarungen mit der Tongji-Universität und der Universität Shanghai zur Vertiefung der Zusammenarbeit zwischen Hochschulen und Region sowie des Ergebnistransfers; zugleich wurde die 9. Messe für den Austausch wissenschaftlicher und technologischer Errungenschaften im Jangtse-Delta eröffnet."
+    },
+    "2026-12-15-c8e4a2": {
+      "type": "Baubeginn",
+      "title": "Kapitalerhöhung und Produktionserweiterung des F&E- und Fertigungsstandorts für intelligente Messgeräte von Jingpu Elektromechanik im Hochtechnologiepark Baoshan",
+      "place": "Bezirk Baoshan · Hochtechnologiepark Baoshan",
+      "amount": "Gesamtinvestition rund 200 Millionen Yuan",
+      "summary": "Das Projekt des F&E- und Fertigungsstandorts für intelligente Messgeräte von Shanghai Jingpu Elektromechanik im Hochtechnologiepark Baoshan hat die Pfahlgründung abgeschlossen und steht kurz vor dem Erdaushub; kürzlich wurden die vier Genehmigungen – Entwurfsfreigabe, Bauplanungsgenehmigung, Baugenehmigung und Immobilienbescheinigung – gleichzeitig erteilt. Es handelt sich um ein Projekt zur Kapitalerhöhung und Produktionserweiterung eines bereits im Park ansässigen Unternehmens mit einer Gesamtinvestition von rund 200 Millionen Yuan, einer Grundstücksfläche von etwa 14365,3 Quadratmetern, dem Neubau von 4 Werkshallen und einer Gesamtbaufläche von 29974 Quadratmetern; nach Fertigstellung werden dort moderne Produktionshallen und ein Forschungs- und Innovationszentrum eingerichtet."
     }
   }
 }

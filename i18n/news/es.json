@@ -52,7 +52,10 @@
     "美通社": "PR Newswire",
     "上海新闻": "Shanghai News",
     "微博": "Weibo",
-    "中国科技网": "Red de Ciencia y Tecnología de China"
+    "中国科技网": "Red de Ciencia y Tecnología de China",
+    "松江区人民政府": "Gobierno Popular del Distrito de Songjiang",
+    "澎湃新闻": "The Paper",
+    "新华财经": "Xinhua Finance"
   },
   "labels": {
     "place": "Ubicación",
@@ -314,6 +317,34 @@
       "place": "Shanghái · Hospital de Dermatología de Shanghái",
       "amount": "",
       "summary": "El 16 de diciembre, el Grupo Estée Lauder y el Hospital de Dermatología de Shanghái firmaron en Shanghái un acuerdo de cooperación científica e inauguraron un laboratorio de innovación conjunto. La colaboración entre ambas partes se prolonga desde hace más de 20 años, con 436 estudios conjuntos y más de tres mil formulaciones investigadas. En los próximos tres años ampliarán la investigación conjunta, centrándose en una plataforma de innovación colaborativa para la evaluación multimodal precisa del envejecimiento cutáneo, que integrará detección multimodal in vivo, inteligencia artificial e investigación clínica."
+    },
+    "2026-12-16-d1f7b9": {
+      "type": "Inicio de obras",
+      "title": "Arranca el proyecto de naves estándar al norte de la fase I de Shuhuiyuan en Songjiang",
+      "place": "Distrito de Songjiang · Zona de Desarrollo Económico de Songjiang",
+      "amount": "Valor de producción anual a pleno rendimiento: unos 2.000 millones de yuanes",
+      "summary": "Ha comenzado la construcción del proyecto de nuevas naves estándar en la zona norte de la fase I de Shuhuiyuan, en la Zona de Desarrollo Económico de Songjiang, con una superficie de unos 120 mu y una superficie construida total de aproximadamente 91.000 m². Se prevén 10 edificios de producción de categoría C, instalaciones auxiliares y un aparcamiento subterráneo. El proyecto transformará una zona industrial antigua y de baja eficiencia en un parque industrial de fabricación inteligente de alto nivel, centrado en equipos de gama alta y materiales avanzados; una vez a pleno rendimiento, se estima un valor de producción anual de unos 2.000 millones de yuanes y una recaudación fiscal anual de unos 100 millones de yuanes."
+    },
+    "2026-12-15-a7c3e1": {
+      "type": "Lanzamiento",
+      "title": "Arranca la comunidad Liaoyuan de la isla Fuxing de Yangpu con la participación de Volcano Engine",
+      "place": "Distrito de Yangpu · Isla Fuxing",
+      "amount": "Fondo especial de Token de no menos de 200 millones de yuanes",
+      "summary": "El 15 de diciembre por la tarde se inauguró oficialmente la comunidad Liaoyuan de la isla Fuxing de Yangpu, y Yangpu Sci-Tech Innovation Group firmó un acuerdo de cooperación con Volcano Engine para profundizar la colaboración en construcción y operación de la comunidad, suministro de herramientas y recursos de IA y servicios de incubación empresarial. En el acto se presentó el «Plan Liaoyuan», que, con la isla Fuxing y Dachuangzhi como zonas núcleo, implementa el «Proyecto de los Tres Mil»: subvenciones de Token para mil empresas, formación de mil FDE y transformación inteligente de mil empresas, con un fondo especial de Token de no menos de 200 millones de yuanes; las empresas instaladas en la comunidad disfrutarán de exención de alquiler y gastos de comunidad el primer año."
+    },
+    "2026-12-15-b2d9f4": {
+      "type": "Lanzamiento",
+      "title": "Jiading pone en marcha 17 proyectos clave con la Academia China de Ciencias",
+      "place": "Distrito de Jiading",
+      "amount": "",
+      "summary": "En la Conferencia de Innovación Científica y Tecnológica de Jiading 2026, celebrada el 15 de diciembre, se pusieron en marcha 17 proyectos clave impulsados de forma conjunta por el distrito de Jiading y los institutos de investigación de la Academia China de Ciencias radicados en la zona, que abarcan ámbitos de vanguardia como la fusión láser, los reactores de sales fundidas de torio, la información cuántica y los materiales para circuitos integrados. Ese mismo día, Jiading firmó nuevos acuerdos de cooperación con la Universidad de Tongji y la Universidad de Shanghái para profundizar la colaboración entre universidad y territorio y la transferencia de resultados, y se inauguró simultáneamente la IX Feria de Intercambio de Logros Científicos y Tecnológicos del Delta del Yangtsé."
+    },
+    "2026-12-15-c8e4a2": {
+      "type": "Inicio de obras",
+      "title": "Ampliación de capital y producción de la base de I+D y fabricación de instrumentos inteligentes de Jingpu Electromecánica en el Parque de Alta Tecnología de Baoshan",
+      "place": "Distrito de Baoshan · Parque de Alta Tecnología de Baoshan",
+      "amount": "Inversión total de aproximadamente 200 millones de yuanes",
+      "summary": "El proyecto de la base de I+D y fabricación de instrumentos inteligentes de Shanghai Jingpu Electromecánica en el Parque de Alta Tecnología de Baoshan ha completado la cimentación de pilotes y está a punto de iniciar la excavación de tierras; recientemente ha logrado la emisión simultánea de los cuatro certificados: aprobación del diseño, licencia de planificación de la construcción, licencia de obra y certificado de propiedad inmobiliaria. Se trata de un proyecto de ampliación de capital y producción de una empresa ya establecida en el parque, con una inversión total de aproximadamente 200 millones de yuanes, una superficie de terreno de unos 14365,3 metros cuadrados, la construcción de 4 naves industriales y una superficie total construida de 29974 metros cuadrados; una vez finalizado, albergará talleres de producción modernos y un centro de I+D e innovación tecnológica, entre otros."
     }
   }
 }

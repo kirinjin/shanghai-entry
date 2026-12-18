@@ -1,8 +1,8 @@
 /* ============================================================
    投资上海 · 外商服务导航  —  投资动态数据源
    ------------------------------------------------------------
-   更新方式：直接编辑本文件的 items 数组，或运行
-   node scripts/update-news.js --add <json>
+   自动维护：GitHub Actions 每日运行 scripts/collect-news.js
+   手工追加：node scripts/update-news.js --add <json>
    日期支持精确到日（2026-12-01）或到月（2026-11）。
    ============================================================ */
 
@@ -36,6 +36,20 @@ window.SH_NEWS = {
       "amount": "",
       "source": "新闻晨报 · 2026-12-18",
       "sourceUrl": "https://k.sina.com.cn/article_7517400647_1c0126e4705909gq5m.html"
+    },
+    {
+      "id": "2026-12-17-31c85805",
+      "date": "2026-12-17",
+      "type": "揭牌",
+      "ind": "ai",
+      "area": "citywide",
+      "foreign": false,
+      "title": "绿地深兰智能体公司揭牌并布局OPC园区",
+      "summary": "上海绿地深兰智能体公司揭牌成立，依托深兰科技一站式智能体开发平台，研发覆盖政务、园区、企业的标准化智能体产品，计划三年内服务超10万OPC创业者，年词元调用收入达百亿级规模。首批布局上海、北京等10个城市，上海智能体OPC产业园区首批企业入驻正在加速落地。",
+      "place": "全市 · 绿地集团",
+      "amount": "",
+      "source": "上观新闻 · 2026-12-18",
+      "sourceUrl": "https://www.jfdaily.com/journal/getMobileArticle.htm?id=526562"
     },
     {
       "id": "2026-12-16-810b195b",
@@ -78,6 +92,20 @@ window.SH_NEWS = {
       "amount": "",
       "source": "上海市国资委 · 2026-12-17",
       "sourceUrl": "https://www.gzw.sh.gov.cn/shgzw_zxzx_gqdt/20261217/27b785fe24de4ed6b55f925c055fcce5.html"
+    },
+    {
+      "id": "2026-12-16-a7092b77",
+      "date": "2026-12-16",
+      "type": "落地",
+      "ind": "mfg",
+      "area": "hongqiao",
+      "foreign": true,
+      "title": "意大利LPR力派尔上海分公司落地虹桥枢纽",
+      "summary": "意大利制动系统制造商LPR力派尔在上海虹桥枢纽核心交通中心完成上海分公司布局，为华东售后客户提供技术支持与服务响应，并支撑其开拓OE原厂配套市场。公司已构建珠海总部、上海服务中心、四大区域中心仓及两大生产基地总仓的多层级服务网络。",
+      "place": "虹桥商务区 · 虹桥枢纽",
+      "amount": "",
+      "source": "新浪网 · 2026-12-18",
+      "sourceUrl": "https://k.sina.com.cn/article_7361705526_1b6cab63600101vyuk.html?from=tech&subch=otech"
     },
     {
       "id": "2026-12-15-a7c3e1",
@@ -190,6 +218,20 @@ window.SH_NEWS = {
       "amount": "",
       "source": "美通社 · 2026-12-14",
       "sourceUrl": "https://www.prnasia.com/story/560208-1.shtml"
+    },
+    {
+      "id": "2026-12-11-53a58596",
+      "date": "2026-12-11",
+      "type": "落地",
+      "ind": "ai",
+      "area": "citywide",
+      "foreign": true,
+      "title": "OpenAI旗下奥链公司在上海设立实体落地",
+      "summary": "12月11日工商信息显示，OpenAI在上海设立名为“奥链”的实体公司，经营范围包括供应链管理、货物进出口、电子产品销售。该实体不是工厂也不是研发中心，现阶段更接近采购与贸易协同平台，指向OpenAI为机器人硬件在中国搭建供应链支点。",
+      "place": "上海市 · 其他",
+      "amount": "",
+      "source": "手机新浪网 · 2026-12-18",
+      "sourceUrl": "https://t.cj.sina.cn/articles/view/2209772264/83b672e8001025kzj"
     },
     {
       "id": "2026-12-10-lid1228236",

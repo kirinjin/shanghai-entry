@@ -55,7 +55,11 @@
     "中国科技网": "Rede de Ciência e Tecnologia da China",
     "松江区人民政府": "Governo Popular do Distrito de Songjiang",
     "澎湃新闻": "The Paper",
-    "新华财经": "Xinhua Finance"
+    "新华财经": "Xinhua Finance",
+    "新闻晨报": "Notícias Matinais",
+    "上海市国资委": "Comissão de Supervisão e Administração de Ativos Estatais de Xangai",
+    "新浪网": "Sina.com",
+    "手机新浪网": "Sina Móvel"
   },
   "labels": {
     "place": "Local",
@@ -345,6 +349,48 @@
       "place": "Distrito de Baoshan · Parque de Alta Tecnologia de Baoshan",
       "amount": "Investimento total de cerca de 200 milhões de yuans",
       "summary": "O projeto da base de P&D e fabricação de instrumentos inteligentes da Shanghai Jingpu Eletromecânica no Parque de Alta Tecnologia de Baoshan concluiu a execução das estacas e está prestes a iniciar a escavação de terra; recentemente, obteve a emissão simultânea dos quatro certificados: aprovação do projeto, licença de planejamento da construção, licença de obra e certidão de propriedade imobiliária. Trata-se de um projeto de ampliação de capital e produção de uma empresa já instalada no parque, com investimento total de cerca de 200 milhões de yuans, área de terreno de aproximadamente 14365,3 metros quadrados, construção de 4 galpões industriais e área total construída de 29974 metros quadrados; após a conclusão, abrigará oficinas de produção modernas e um centro de P&D e inovação tecnológica, entre outros."
+    },
+    "2026-12-17-bc7e2a": {
+      "type": "Compra de terreno",
+      "title": "BoChu Electronics arremata por 570 milhões de yuans terreno em Zizhu, Minhang, para a fase II do centro de P&D",
+      "place": "Distrito de Minhang · Zona de Alta Tecnologia de Zizhu",
+      "amount": "Investimento total de cerca de 570 milhões de yuans",
+      "summary": "Em 17 de dezembro, foi arrematado no mercado de transações de terras de Xangai o lote 10-01, quadra 10, unidade MHP0-1003 do Parque Científico de Zizhu, distrito de Minhang, pela Shanghai BoChu Electronic Technology Co., Ltd. O lote é destinado a pesquisa científica e design, com área transferida de 14.557,3 metros quadrados (21,84 mu), coeficiente de aproveitamento de 3,0 e área construída computável de 43.671,9 metros quadrados. Conforme o plano, será construída a fase II do Centro de P&D da BoChu Electronics, com investimento total previsto de cerca de 570 milhões de yuans e área construída total de cerca de 56.495 metros quadrados, integrando P&D e experimentação; após o início da produção, estimam-se receita anual de vendas de cerca de 1,2 bilhão de yuans e impostos de cerca de 95 milhões de yuans."
+    },
+    "2026-12-17-yjwx08": {
+      "type": "Entrada em operação",
+      "title": "Shanghai Yunjing MixC World inaugura em Jinqiao, Pudong, com cerca de 110 mil m²",
+      "place": "Distrito de Pudong · Jinqiao",
+      "amount": "",
+      "summary": "Em 17 de dezembro, o Shanghai Yunjing MixC World, desenvolvido pelo Pukai Group e pela China Resources MixC Lifestyle, foi oficialmente inaugurado em Jinqiao, Pudong, sendo o primeiro MixC World de Pudong. O projeto está localizado no subcentro urbano de Jinqiao, próximo ao estádio de futebol de Pudong da SAIC, com área comercial de cerca de 110 mil m² e formato aberto de «blocos + Mall». Reúne cerca de 300 marcas, quase metade delas flagships urbanas, concept stores e primeiras marcas regionais, e incorpora formatos de experiência esportiva como uma flagship da 24/7 FITNESS com mais de 4.000 m²."
+    },
+    "2026-12-17-31c85805": {
+      "type": "Descerramento",
+      "title": "Greenland Shenlan Intelligent Agent é inaugurada e implanta parque OPC",
+      "place": "Toda a cidade · Grupo Greenland",
+      "amount": "",
+      "summary": "A Shanghai Greenland Shenlan Intelligent Agent foi inaugurada e, com base na plataforma integrada de desenvolvimento de agentes inteligentes da Shenlan Technology, desenvolverá produtos padronizados de agentes inteligentes para administração pública, parques e empresas. Planeja atender mais de 100 mil empreendedores OPC em três anos e atingir receita anual com chamadas de tokens na escala de 10 bilhões de yuans. A implantação inicial abrange 10 cidades, como Xangai e Pequim, e a entrada das primeiras empresas no parque industrial OPC de agentes inteligentes de Xangai está sendo acelerada."
+    },
+    "2026-12-16-xyjd16": {
+      "type": "Entrada em operação",
+      "title": "Inauguração do Shanghai Disney Wish Hotel, terceiro hotel temático do resort",
+      "place": "Distrito de Pudong · Resort Internacional de Turismo de Xangai",
+      "amount": "",
+      "summary": "Em 16 de dezembro, o Shanghai Disney Wish Hotel, terceiro hotel temático do Shanghai Disney Resort, foi oficialmente inaugurado e recebeu seus primeiros hóspedes. Localizado às margens do Lago Wish e adjacente ao Shanghai Disneyland Hotel, possui 400 quartos e combina a narrativa da Disney com o charme da arquitetura de Xangai do início do século XX, além de oferecer espetáculos de entretenimento, gastronomia e experiências de compras. O Wish Hotel ampliará as opções de hospedagem do resort e impulsionará seu desenvolvimento como destino de «economia de vários dias»."
+    },
+    "2026-12-16-a7092b77": {
+      "type": "Instalação",
+      "title": "LPR, fabricante italiana, abre filial em Xangai no hub de Hongqiao",
+      "place": "Distrito Comercial de Hongqiao · Hub de Hongqiao",
+      "amount": "",
+      "summary": "A fabricante italiana de sistemas de freio LPR estabeleceu sua filial de Xangai no centro de transporte do hub de Hongqiao, para oferecer suporte técnico e resposta de serviço aos clientes de pós-venda do Leste da China e apoiar sua expansão no mercado de equipamento original (OE). A empresa construiu uma rede de serviços multinível com sede em Zhuhai, centro de serviços em Xangai, quatro armazéns regionais centrais e dois armazéns gerais de bases de produção."
+    },
+    "2026-12-11-53a58596": {
+      "type": "Instalação",
+      "title": "OpenAI cria em Xangai a entidade Aolian",
+      "place": "Xangai · Outros",
+      "amount": "",
+      "summary": "Segundo informações comerciais de 11 de dezembro, a OpenAI estabeleceu em Xangai uma entidade chamada “Aolian”, cujo objeto social inclui gestão da cadeia de suprimentos, importação e exportação de mercadorias e venda de produtos eletrônicos. Essa entidade não é uma fábrica nem um centro de P&D; no momento, aproxima-se mais de uma plataforma de coordenação de compras e comércio, indicando que a OpenAI busca criar na China um ponto de apoio para a cadeia de suprimentos de hardware robótico."
     }
   }
 }

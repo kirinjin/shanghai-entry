@@ -55,7 +55,11 @@
     "中国科技网": "China Science and Technology Network",
     "松江区人民政府": "Songjiang District People's Government",
     "澎湃新闻": "The Paper",
-    "新华财经": "Xinhua Finance"
+    "新华财经": "Xinhua Finance",
+    "新闻晨报": "Shanghai Morning Post",
+    "上海市国资委": "Shanghai Municipal State-owned Assets Supervision and Administration Commission",
+    "新浪网": "Sina.com",
+    "手机新浪网": "Sina Mobile"
   },
   "labels": {
     "place": "Location",
@@ -345,6 +349,48 @@
       "place": "Baoshan District · Baoshan High-Tech Park",
       "amount": "Total investment of about RMB 200 million",
       "summary": "The Shanghai Jingpu Electromechanical smart instrument R&D and manufacturing base project in Baoshan High-Tech Park has completed pile foundation work and is about to begin earth excavation; it recently obtained four certificates simultaneously: design approval, construction project planning permit, construction permit and real estate ownership certificate. As a capital increase and capacity expansion project by an existing park enterprise, it involves a total investment of about RMB 200 million, a land area of about 14,365.3 square meters, 4 new factory buildings and a total floor area of 29,974 square meters, and will house modern production workshops and a science and technology innovation R&D center upon completion."
+    },
+    "2026-12-17-bc7e2a": {
+      "type": "Land acquisition",
+      "title": "BoChu Electronics wins Minhang Zizhu plot for RMB 570m R&D Center Phase II",
+      "place": "Minhang District · Zizhu High-Tech Zone",
+      "amount": "Total investment of about RMB 570 million",
+      "summary": "On December 17, plot 10-01, block 10, unit MHP0-1003 of Zizhu Science Park in Minhang District was awarded on the Shanghai land transaction market to Shanghai BoChu Electronic Technology Co., Ltd. The plot is designated for scientific research and design, with a transferred area of 14,557.3 sqm (21.84 mu), a floor area ratio of 3.0 and a computable floor area of 43,671.9 sqm. Under the plan, BoChu Electronics R&D Center Phase II will be built with a total investment of about RMB 570 million and a total floor area of about 56,495 sqm, integrating R&D and testing; once in production, annual sales revenue is expected at about RMB 1.2 billion and tax revenue at about RMB 95 million."
+    },
+    "2026-12-17-yjwx08": {
+      "type": "Opening",
+      "title": "Shanghai Yunjing MixC World opens in Jinqiao, Pudong, at about 110,000 m²",
+      "place": "Pudong New Area · Jinqiao",
+      "amount": "",
+      "summary": "On December 17, Shanghai Yunjing MixC World, developed by Pukai Group and China Resources MixC Lifestyle, officially opened in Jinqiao, Pudong, as Pudong's first MixC World. Located in the Jinqiao urban sub-center next to the SAIC Pudong Football Stadium, the project has about 110,000 m² of commercial space in an open \"blocks + Mall\" format. It brings together nearly 300 brands, nearly half of them city flagships, concept stores and regional debuts, and introduces sports experience formats including a 24/7 FITNESS flagship of over 4,000 m²."
+    },
+    "2026-12-17-31c85805": {
+      "type": "Unveiling",
+      "title": "Greenland Shenlan Intelligent Agent launched, OPC park rollout begins",
+      "place": "Citywide · Greenland Group",
+      "amount": "",
+      "summary": "Shanghai Greenland Shenlan Intelligent Agent has been inaugurated. Leveraging Shenlan Technology's one-stop intelligent agent development platform, it will develop standardized agent products for government services, parks and enterprises, aiming to serve over 100,000 OPC entrepreneurs within three years and reach annual token-call revenue of RMB 10 billion. It is initially deploying in 10 cities including Shanghai and Beijing, while the first cohort of companies is accelerating move-in at Shanghai's Intelligent Agent OPC Industrial Park."
+    },
+    "2026-12-16-xyjd16": {
+      "type": "Opening",
+      "title": "Shanghai Disney Wish Hotel opens as resort's third themed hotel",
+      "place": "Pudong New Area · Shanghai International Tourism and Resorts Zone",
+      "amount": "",
+      "summary": "On December 16, the Shanghai Disney Wish Hotel, the third themed hotel at Shanghai Disney Resort, officially opened and welcomed its first guests. Located on the shores of Wish Lake and adjacent to the Shanghai Disneyland Hotel, it features 400 rooms and blends Disney storytelling with early 20th-century Shanghai architectural charm, alongside entertainment shows, dining and shopping experiences. The Wish Hotel will further expand the resort's accommodation options and advance its development as a multi-day economy destination."
+    },
+    "2026-12-16-a7092b77": {
+      "type": "Landing",
+      "title": "Italy's LPR opens Shanghai branch at Hongqiao Hub",
+      "place": "Hongqiao Business District · Hongqiao Hub",
+      "amount": "",
+      "summary": "Italian brake systems manufacturer LPR has established its Shanghai branch at the core transport center of the Hongqiao Hub to provide technical support and service response for aftermarket customers in East China and support its expansion into the OE original equipment market. The company has built a multi-tier service network comprising its Zhuhai headquarters, a Shanghai service center, four regional central warehouses and two central warehouses at production bases."
+    },
+    "2026-12-11-53a58596": {
+      "type": "Landing",
+      "title": "OpenAI sets up Aolian entity in Shanghai",
+      "place": "Shanghai · Other",
+      "amount": "",
+      "summary": "Corporate registration data dated December 11 shows that OpenAI has established an entity named “Aolian” in Shanghai, with a business scope covering supply chain management, import and export of goods, and sales of electronic products. The entity is neither a factory nor an R&D center; at this stage it is closer to a procurement and trade coordination platform, pointing to OpenAI building a supply chain foothold in China for robot hardware."
     }
   }
 }

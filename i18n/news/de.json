@@ -55,7 +55,11 @@
     "中国科技网": "Chinesisches Wissenschafts- und Technologienetz",
     "松江区人民政府": "Volksregierung des Bezirks Songjiang",
     "澎湃新闻": "The Paper",
-    "新华财经": "Xinhua Finance"
+    "新华财经": "Xinhua Finance",
+    "新闻晨报": "Morgenpost",
+    "上海市国资委": "Kommission zur Aufsicht und Verwaltung von Staatsvermögen der Stadt Shanghai",
+    "新浪网": "Sina.com",
+    "手机新浪网": "Sina Mobil"
   },
   "labels": {
     "place": "Ort",
@@ -345,6 +349,48 @@
       "place": "Bezirk Baoshan · Hochtechnologiepark Baoshan",
       "amount": "Gesamtinvestition rund 200 Millionen Yuan",
       "summary": "Das Projekt des F&E- und Fertigungsstandorts für intelligente Messgeräte von Shanghai Jingpu Elektromechanik im Hochtechnologiepark Baoshan hat die Pfahlgründung abgeschlossen und steht kurz vor dem Erdaushub; kürzlich wurden die vier Genehmigungen – Entwurfsfreigabe, Bauplanungsgenehmigung, Baugenehmigung und Immobilienbescheinigung – gleichzeitig erteilt. Es handelt sich um ein Projekt zur Kapitalerhöhung und Produktionserweiterung eines bereits im Park ansässigen Unternehmens mit einer Gesamtinvestition von rund 200 Millionen Yuan, einer Grundstücksfläche von etwa 14365,3 Quadratmetern, dem Neubau von 4 Werkshallen und einer Gesamtbaufläche von 29974 Quadratmetern; nach Fertigstellung werden dort moderne Produktionshallen und ein Forschungs- und Innovationszentrum eingerichtet."
+    },
+    "2026-12-17-bc7e2a": {
+      "type": "Grundstückskauf",
+      "title": "BoChu Electronics erwirbt Grundstück in Zizhu, Minhang, für 570 Mio. Yuan und baut Phase II des F&E-Zentrums",
+      "place": "Bezirk Minhang · Zizhu-Hochtechnologiezone",
+      "amount": "Gesamtinvestition rund 570 Mio. Yuan",
+      "summary": "Am 17. Dezember wurde auf dem Grundstücksmarkt von Shanghai das Grundstück 10-01, Block 10, Einheit MHP0-1003 im Wissenschaftspark Zizhu, Bezirk Minhang, an die Shanghai BoChu Electronic Technology Co., Ltd. vergeben. Das Grundstück ist für wissenschaftliche Forschung und Design bestimmt; die übertragene Fläche beträgt 14.557,3 Quadratmeter (21,84 Mu), die Grundflächenzahl 3,0 und die anrechenbare Geschossfläche 43.671,9 Quadratmeter. Nach Planung entsteht die Phase II des F&E-Zentrums von BoChu Electronics mit einer Gesamtinvestition von rund 570 Mio. Yuan und einer Gesamtgeschossfläche von rund 56.495 Quadratmetern, die Forschung und Entwicklung sowie Experimente vereint; nach Produktionsanlauf werden jährliche Umsatzerlöse von rund 1,2 Mrd. Yuan und Steuern von rund 95 Mio. Yuan erwartet."
+    },
+    "2026-12-17-yjwx08": {
+      "type": "Inbetriebnahme",
+      "title": "Shanghai Yunjing MixC World eröffnet in Jinqiao, Pudong, mit rund 110.000 m²",
+      "place": "Bezirk Pudong · Jinqiao",
+      "amount": "",
+      "summary": "Am 17. Dezember wurde das von Pukai Group und China Resources MixC Lifestyle entwickelte Shanghai Yunjing MixC World in Jinqiao, Pudong, offiziell eröffnet und ist das erste MixC World in Pudong. Das Projekt liegt im urbanen Subzentrum Jinqiao, direkt neben dem SAIC-Fußballstadion Pudong, umfasst eine Handelsfläche von rund 110.000 m² und nutzt ein offenes Format aus „Blöcken + Mall“. Es vereint knapp 300 Marken, fast die Hälfte davon urbane Flagships, Concept Stores und regionale Erstmarken, und integriert Sport-Erlebnisformate wie einen über 4.000 m² großen 24/7 FITNESS-Flagship-Store."
+    },
+    "2026-12-17-31c85805": {
+      "type": "Enthüllung",
+      "title": "Greenland Shenlan Intelligent Agent gegründet und OPC-Park aufgebaut",
+      "place": "Gesamte Stadt · Greenland-Gruppe",
+      "amount": "",
+      "summary": "Die Shanghai Greenland Shenlan Intelligent Agent wurde gegründet und entwickelt auf Basis der One-Stop-Plattform von Shenlan Technology für intelligente Agenten standardisierte Agentenprodukte für Verwaltung, Parks und Unternehmen. Innerhalb von drei Jahren sollen über 100.000 OPC-Gründer bedient und ein jährlicher Umsatz aus Token-Aufrufen in Höhe von zehn Milliarden Yuan erreicht werden. Der erste Ausbau umfasst 10 Städte, darunter Shanghai und Peking; der Einzug der ersten Unternehmen in den Shanghaier OPC-Industriepark für intelligente Agenten wird beschleunigt."
+    },
+    "2026-12-16-xyjd16": {
+      "type": "Inbetriebnahme",
+      "title": "Shanghai Disney Wish Hotel eröffnet, drittes Themenhotel des Resorts",
+      "place": "Bezirk Pudong · Internationales Tourismusresort Shanghai",
+      "amount": "",
+      "summary": "Am 16. Dezember wurde das Shanghai Disney Wish Hotel, das dritte Themenhotel des Shanghai Disney Resort, offiziell eröffnet und empfing seine ersten Gäste. Das Hotel liegt am Wish-See und neben dem Shanghai Disneyland Hotel, verfügt über 400 Zimmer und verbindet Disney-Storytelling mit dem Charme der Shanghaier Architektur des frühen 20. Jahrhunderts; zudem bietet es Unterhaltungsshows, Gastronomie und Einkaufserlebnisse. Das Wish Hotel erweitert die Übernachtungsmöglichkeiten des Resorts und fördert dessen Entwicklung zu einem Reiseziel der „Mehrtage-Ökonomie“."
+    },
+    "2026-12-16-a7092b77": {
+      "type": "Ansiedlung",
+      "title": "LPR aus Italien eröffnet Niederlassung im Hongqiao-Hub",
+      "place": "Hongqiao Business District · Hongqiao-Hub",
+      "amount": "",
+      "summary": "Der italienische Bremsanlagenhersteller LPR hat seine Shanghaier Niederlassung im zentralen Verkehrszentrum des Hongqiao-Hubs eingerichtet, um Aftermarket-Kunden in Ostchina technischen Support und Service zu bieten und die Erschließung des OE-Erstausrüstermarkts zu unterstützen. Das Unternehmen hat ein mehrstufiges Servicenetz mit Hauptsitz in Zhuhai, Servicezentrum in Shanghai, vier regionalen Zentrallagern und zwei Zentrallagern an Produktionsstandorten aufgebaut."
+    },
+    "2026-12-11-53a58596": {
+      "type": "Ansiedlung",
+      "title": "OpenAI gründet in Shanghai die Einheit Aolian",
+      "place": "Shanghai · Sonstige",
+      "amount": "",
+      "summary": "Laut Handelsregisterinformationen vom 11. Dezember hat OpenAI in Shanghai eine Einheit namens „Aolian“ gegründet, deren Geschäftsbereich Supply-Chain-Management, Warenimport und -export sowie den Verkauf elektronischer Produkte umfasst. Diese Einheit ist weder ein Werk noch ein Forschungszentrum; derzeit ähnelt sie eher einer Plattform zur Koordination von Beschaffung und Handel und deutet darauf hin, dass OpenAI in China einen Stützpunkt für die Lieferkette von Roboter-Hardware aufbauen will."
     }
   }
 }

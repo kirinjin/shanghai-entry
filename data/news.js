@@ -7,8 +7,22 @@
    ============================================================ */
 
 window.SH_NEWS = {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "items": [
+    {
+      "id": "2026-12-18-b3878b82",
+      "date": "2026-12-18",
+      "type": "启动",
+      "ind": "service",
+      "area": "pudong",
+      "foreign": false,
+      "title": "上海国际组织服务中心在前滩世贸中心启动",
+      "summary": "全国首家国际组织服务中心在上海前滩世贸中心正式启动，集办事、办公、办会于一体，配备综合服务窗口、开放式项目路演空间及14间独立办公室与20个共享工位，提供行政注册、出入境居留、税务金融、法律合规等十类综合服务。启动仪式上，世博管理局与4家国际组织签署落户意向书。",
+      "place": "浦东新区 · 世博前滩",
+      "amount": "",
+      "source": "上海国际人才网 · 2026-12-19",
+      "sourceUrl": "https://www.google.com/goto?url=CAESeAHEIkXXb-6W3kYn_taTVI6jZIBrbzwLXaOh06Y1-W5g-EKGM8R2xPLCRaRYQZzdkLn_GILLAlFpNKk7-J9qMtICBn7wMZ5S-P4qsExb6aLGWNRtn3UnN9Ob_g11fwYAEAQq2_UvIUSy4L5BolK2S-hWnfdKsWvmlw&gsessionid=ZtF5LYrGQn9M4vQlGOyetUHaYHB28rXahZq-PI9gBbKgO7pqJUtztQ"
+    },
     {
       "id": "2026-12-17-bc7e2a",
       "date": "2026-12-17",
@@ -50,6 +64,20 @@ window.SH_NEWS = {
       "amount": "",
       "source": "上观新闻 · 2026-12-18",
       "sourceUrl": "https://www.jfdaily.com/journal/getMobileArticle.htm?id=526562"
+    },
+    {
+      "id": "2026-12-17-bc03dc34",
+      "date": "2026-12-17",
+      "type": "启用",
+      "ind": "ai",
+      "area": "pudong",
+      "foreign": false,
+      "title": "索塔无界上海张江总部揭牌启用，加速具身智能出海",
+      "summary": "12月17日，索塔无界生态合作暨乔迁仪式在上海张江总部举行，上海张江总部正式揭牌启用。公司以自研端侧大脑与智能体操作系统为核心，推动机器人规模化商用，已与欧洲头部商超集团达成独家战略合作，计划未来三年在欧洲部署超千台机器人。现场与腾讯云、小派创新科技等签署合作协议，并与旭珂投资、浦东创投、林洋创投举行融资签约。",
+      "place": "浦东新区 · 张江",
+      "amount": "",
+      "source": "具身之家 · 2026-12-19",
+      "sourceUrl": "https://www.jushenhome.com/news/2945"
     },
     {
       "id": "2026-12-16-810b195b",

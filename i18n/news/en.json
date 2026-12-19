@@ -59,7 +59,9 @@
     "新闻晨报": "Shanghai Morning Post",
     "上海市国资委": "Shanghai Municipal State-owned Assets Supervision and Administration Commission",
     "新浪网": "Sina.com",
-    "手机新浪网": "Sina Mobile"
+    "手机新浪网": "Sina Mobile",
+    "上海国际人才网": "Shanghai International Talent Network",
+    "具身之家": "Embodied Home"
   },
   "labels": {
     "place": "Location",
@@ -391,6 +393,20 @@
       "place": "Shanghai · Other",
       "amount": "",
       "summary": "Corporate registration data dated December 11 shows that OpenAI has established an entity named “Aolian” in Shanghai, with a business scope covering supply chain management, import and export of goods, and sales of electronic products. The entity is neither a factory nor an R&D center; at this stage it is closer to a procurement and trade coordination platform, pointing to OpenAI building a supply chain foothold in China for robot hardware."
+    },
+    "2026-12-18-b3878b82": {
+      "type": "Launch",
+      "title": "Shanghai International Organization Service Center Opens at Qian Tan World Trade Center",
+      "place": "Pudong New Area · Expo Qian Tan",
+      "amount": "",
+      "summary": "China's first International Organization Service Center has officially opened at the Qian Tan World Trade Center in Shanghai. Combining administrative services, offices and meeting facilities, it features integrated service counters, an open project roadshow space, 14 private offices and 20 shared workstations, offering ten categories of comprehensive services including administrative registration, entry, exit and residence, tax and finance, and legal compliance. At the launch ceremony, the Expo Administration signed letters of intent on settlement with 4 international organizations."
+    },
+    "2026-12-17-bc03dc34": {
+      "type": "Opening",
+      "title": "Suota Wujie opens Shanghai Zhangjiang HQ, accelerating embodied AI global expansion",
+      "place": "Pudong New Area · Zhangjiang",
+      "amount": "",
+      "summary": "On December 17, Suota Wujie held its ecosystem cooperation and relocation ceremony at its Shanghai Zhangjiang headquarters, which was officially inaugurated. Centered on its self-developed edge brain and agent operating system, the company is driving large-scale commercialization of robots; it has secured an exclusive strategic partnership with a leading European supermarket group and plans to deploy over 1,000 robots in Europe within three years. At the event, it signed cooperation agreements with Tencent Cloud, Xiaopai Innovation Technology and others, and financing agreements with Xuke Investment, Pudong Venture Capital and Linyang Venture Capital."
     }
   }
 }

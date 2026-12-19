@@ -59,7 +59,9 @@
     "新闻晨报": "Notícias Matinais",
     "上海市国资委": "Comissão de Supervisão e Administração de Ativos Estatais de Xangai",
     "新浪网": "Sina.com",
-    "手机新浪网": "Sina Móvel"
+    "手机新浪网": "Sina Móvel",
+    "上海国际人才网": "Rede Internacional de Talentos de Xangai",
+    "具身之家": "Casa da Encarnação"
   },
   "labels": {
     "place": "Local",
@@ -391,6 +393,20 @@
       "place": "Xangai · Outros",
       "amount": "",
       "summary": "Segundo informações comerciais de 11 de dezembro, a OpenAI estabeleceu em Xangai uma entidade chamada “Aolian”, cujo objeto social inclui gestão da cadeia de suprimentos, importação e exportação de mercadorias e venda de produtos eletrônicos. Essa entidade não é uma fábrica nem um centro de P&D; no momento, aproxima-se mais de uma plataforma de coordenação de compras e comércio, indicando que a OpenAI busca criar na China um ponto de apoio para a cadeia de suprimentos de hardware robótico."
+    },
+    "2026-12-18-b3878b82": {
+      "type": "Lançamento",
+      "title": "Centro de Serviços para Organizações Internacionais de Xangai é inaugurado no Qian Tan World Trade Center",
+      "place": "Distrito de Pudong · Expo Qian Tan",
+      "amount": "",
+      "summary": "O primeiro Centro de Serviços para Organizações Internacionais da China foi oficialmente inaugurado no Qian Tan World Trade Center, em Xangai. Integra atendimento, escritórios e salas de reunião, e conta com balcões de serviço integrado, espaço aberto para apresentação de projetos, 14 escritórios individuais e 20 estações de trabalho compartilhadas, oferecendo dez categorias de serviços integrados, como registro administrativo, entrada, saída e residência, tributação e finanças, e conformidade jurídica. Na cerimônia de inauguração, a Administração da Expo assinou cartas de intenção de instalação com 4 organizações internacionais."
+    },
+    "2026-12-17-bc03dc34": {
+      "type": "Entrada em operação",
+      "title": "Suota Wujie inaugura sede em Xangai Zhangjiang e acelera expansão internacional da IA incorporada",
+      "place": "Distrito de Pudong · Zhangjiang",
+      "amount": "",
+      "summary": "Em 17 de dezembro, foi realizada na sede de Xangai Zhangjiang a cerimônia de cooperação ecossistêmica e mudança da Suota Wujie, com a inauguração oficial da sede. A empresa, que tem como núcleo seu cérebro de borda e sistema operacional de agentes desenvolvidos internamente, impulsiona a comercialização em larga escala de robôs; já firmou parceria estratégica exclusiva com um grupo líder de supermercados europeu e planeja implantar mais de mil robôs na Europa nos próximos três anos. No evento, assinou acordos de cooperação com a Tencent Cloud e a Xiaopai Innovation Technology, entre outras, e celebrou contratos de financiamento com Xuke Investment, Pudong Venture Capital e Linyang Venture Capital."
     }
   }
 }

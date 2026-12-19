@@ -59,7 +59,9 @@
     "新闻晨报": "Noticias Matutinas",
     "上海市国资委": "Comisión de Supervisión y Administración de Activos Estatales de Shanghái",
     "新浪网": "Sina.com",
-    "手机新浪网": "Sina Móvil"
+    "手机新浪网": "Sina Móvil",
+    "上海国际人才网": "Red Internacional de Talento de Shanghái",
+    "具身之家": "Casa de la Encarnación"
   },
   "labels": {
     "place": "Ubicación",
@@ -391,6 +393,20 @@
       "place": "Shanghái · Otros",
       "amount": "",
       "summary": "Según la información mercantil del 11 de diciembre, OpenAI ha establecido en Shanghái una entidad denominada «Aolian», cuyo objeto social incluye gestión de la cadena de suministro, importación y exportación de mercancías y venta de productos electrónicos. Esta entidad no es una fábrica ni un centro de I+D; en la actualidad se asemeja más a una plataforma de coordinación de compras y comercio, lo que apunta a que OpenAI busca crear en China un punto de apoyo para la cadena de suministro de hardware robótico."
+    },
+    "2026-12-18-b3878b82": {
+      "type": "Lanzamiento",
+      "title": "Arranca en el Qian Tan World Trade Center el Centro de Servicios para Organizaciones Internacionales de Shanghái",
+      "place": "Distrito de Pudong · Expo Qian Tan",
+      "amount": "",
+      "summary": "El primer Centro de Servicios para Organizaciones Internacionales de China ha iniciado oficialmente su actividad en el Qian Tan World Trade Center de Shanghái. Integra trámites, oficinas y salas de reuniones, y cuenta con ventanillas de servicio integral, un espacio abierto para presentaciones de proyectos, 14 oficinas independientes y 20 puestos de trabajo compartidos, ofreciendo diez categorías de servicios integrales, como registro administrativo, entrada, salida y residencia, fiscalidad y finanzas, y cumplimiento legal. En la ceremonia de inauguración, la Administración de la Expo firmó cartas de intención de instalación con 4 organizaciones internacionales."
+    },
+    "2026-12-17-bc03dc34": {
+      "type": "Puesta en marcha",
+      "title": "Suota Wujie inaugura su sede de Shanghái Zhangjiang y acelera la expansión internacional de la IA encarnada",
+      "place": "Distrito de Pudong · Zhangjiang",
+      "amount": "",
+      "summary": "El 17 de diciembre se celebró en la sede de Shanghái Zhangjiang la ceremonia de cooperación ecológica y traslado de Suota Wujie, con la inauguración oficial de dicha sede. La empresa, centrada en su cerebro de borde y sistema operativo de agentes de desarrollo propio, impulsa la comercialización a gran escala de robots; ya ha alcanzado una alianza estratégica exclusiva con un grupo líder de supermercados europeo y prevé desplegar más de mil robots en Europa en los próximos tres años. En el acto firmó acuerdos de cooperación con Tencent Cloud y Xiaopai Innovation Technology, entre otros, y suscribió acuerdos de financiación con Xuke Investment, Pudong Venture Capital y Linyang Venture Capital."
     }
   }
 }

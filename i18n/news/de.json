@@ -59,7 +59,9 @@
     "新闻晨报": "Morgenpost",
     "上海市国资委": "Kommission zur Aufsicht und Verwaltung von Staatsvermögen der Stadt Shanghai",
     "新浪网": "Sina.com",
-    "手机新浪网": "Sina Mobil"
+    "手机新浪网": "Sina Mobil",
+    "上海国际人才网": "Shanghai Internationales Talentnetzwerk",
+    "具身之家": "Haus der Verkörperung"
   },
   "labels": {
     "place": "Ort",
@@ -391,6 +393,20 @@
       "place": "Shanghai · Sonstige",
       "amount": "",
       "summary": "Laut Handelsregisterinformationen vom 11. Dezember hat OpenAI in Shanghai eine Einheit namens „Aolian“ gegründet, deren Geschäftsbereich Supply-Chain-Management, Warenimport und -export sowie den Verkauf elektronischer Produkte umfasst. Diese Einheit ist weder ein Werk noch ein Forschungszentrum; derzeit ähnelt sie eher einer Plattform zur Koordination von Beschaffung und Handel und deutet darauf hin, dass OpenAI in China einen Stützpunkt für die Lieferkette von Roboter-Hardware aufbauen will."
+    },
+    "2026-12-18-b3878b82": {
+      "type": "Start",
+      "title": "Shanghai startet Servicezentrum für internationale Organisationen im Qian Tan World Trade Center",
+      "place": "Bezirk Pudong · Expo Qian Tan",
+      "amount": "",
+      "summary": "Das erste Servicezentrum für internationale Organisationen Chinas hat offiziell im Qian Tan World Trade Center in Shanghai seinen Betrieb aufgenommen. Es vereint Verwaltung, Büro und Konferenzen und verfügt über integrierte Serviceschalter, einen offenen Raum für Projektpräsentationen, 14 Einzelbüros und 20 geteilte Arbeitsplätze. Geboten werden zehn Kategorien umfassender Dienstleistungen, darunter administrative Registrierung, Ein- und Ausreise sowie Aufenthalt, Steuern und Finanzen und rechtliche Compliance. Bei der Eröffnungsfeier unterzeichnete die Expo-Verwaltung mit 4 internationalen Organisationen Absichtserklärungen zur Ansiedlung."
+    },
+    "2026-12-17-bc03dc34": {
+      "type": "Inbetriebnahme",
+      "title": "Suota Wujie eröffnet Hauptsitz in Shanghai Zhangjiang und beschleunigt internationale Expansion verkörperter KI",
+      "place": "Bezirk Pudong · Zhangjiang",
+      "amount": "",
+      "summary": "Am 17. Dezember fand am Hauptsitz in Shanghai Zhangjiang die Zeremonie für Ökosystemkooperation und Umzug von Suota Wujie statt, bei der der Hauptsitz offiziell eröffnet wurde. Das Unternehmen setzt auf sein selbst entwickeltes Edge-Gehirn und Agenten-Betriebssystem, um die kommerzielle Skalierung von Robotern voranzutreiben; es hat eine exklusive strategische Partnerschaft mit einer führenden europäischen Supermarktgruppe geschlossen und plant, in den nächsten drei Jahren über tausend Roboter in Europa einzusetzen. Vor Ort wurden Kooperationsvereinbarungen mit Tencent Cloud, Xiaopai Innovation Technology und weiteren Partnern sowie Finanzierungsverträge mit Xuke Investment, Pudong Venture Capital und Linyang Venture Capital unterzeichnet."
     }
   }
 }

@@ -61,7 +61,10 @@
     "新浪网": "Sina.com",
     "手机新浪网": "Sina Móvil",
     "上海国际人才网": "Red Internacional de Talento de Shanghái",
-    "具身之家": "Casa de la Encarnación"
+    "具身之家": "Casa de la Encarnación",
+    "崇明区融媒体中心": "Centro de Medios Integrados del Distrito de Chongming",
+    "文汇报": "Wenhui Daily",
+    "赢商网": "Yingshang.com"
   },
   "labels": {
     "place": "Ubicación",
@@ -407,6 +410,34 @@
       "place": "Distrito de Pudong · Zhangjiang",
       "amount": "",
       "summary": "El 17 de diciembre se celebró en la sede de Shanghái Zhangjiang la ceremonia de cooperación ecológica y traslado de Suota Wujie, con la inauguración oficial de dicha sede. La empresa, centrada en su cerebro de borde y sistema operativo de agentes de desarrollo propio, impulsa la comercialización a gran escala de robots; ya ha alcanzado una alianza estratégica exclusiva con un grupo líder de supermercados europeo y prevé desplegar más de mil robots en Europa en los próximos tres años. En el acto firmó acuerdos de cooperación con Tencent Cloud y Xiaopai Innovation Technology, entre otros, y suscribió acuerdos de financiación con Xuke Investment, Pudong Venture Capital y Linyang Venture Capital."
+    },
+    "2026-12-18-qx7m2k": {
+      "type": "Puesta en marcha",
+      "title": "Inaugurado el Puerto de Productos Frescos de Chongming, con capacidad diaria de 300 toneladas",
+      "place": "Distrito de Chongming · Zhongxing",
+      "amount": "",
+      "summary": "El 18 de diciembre se inauguró el Puerto de Productos Frescos de Chongming, ubicado en el municipio de Zhongxing, distrito de Chongming. El proyecto ocupa 21.000 metros cuadrados de superficie y 15.000 metros cuadrados de construcción, e incluye talleres de verduras limpias de alto estándar, talleres de clasificación y montaje automatizados, talleres de envasado y zonas de almacenamiento refrigerado y congelado, además de una flota profesional de cadena de frío. Su capacidad diaria de clasificación y procesamiento alcanza las 300 toneladas y su volumen anual de recogida y distribución de productos agrícolas de calidad puede llegar a 100.000 toneladas, abarcando verduras de hoja, setas características, arroz de Chongming y productos acuáticos típicos, lo que marca la consolidación del sistema integrado de cadena de suministro agrícola de Chongming «preenfriamiento en campo—procesamiento y envasado—recogida y distribución rápida»."
+    },
+    "2026-12-18-7dbbb636": {
+      "type": "Puesta en marcha",
+      "title": "Inaugurado el espacio de arte y tecnología 37℃ del Bund en el Greenland Bund Center de Huangpu",
+      "place": "Distrito de Huangpu · El Bund",
+      "amount": "",
+      "summary": "El 18 de diciembre de 2026 se inauguró en el Greenland Bund Center del distrito de Huangpu de Shanghái el espacio de arte y tecnología 37℃ del Bund, junto con la plataforma de coinversión del Bund del Instituto de Innovación Industrial de Empresas Científicas y Tecnológicas de Shanghái, la Academia Sino-Occidental y el Club de Empresarios de Oriente. El espacio integra arte, tecnología, educación e industria y, en coordinación con el Museo de Arte Aéreo de Greenland, acogerá presentaciones de inversión, formación temática, exhibiciones artísticas, seminarios cerrados y encuentros empresariales."
+    },
+    "2026-12-17-dy8k3p": {
+      "type": "Puesta en marcha",
+      "title": "El Centro Binjiang de Shanghái de Douyin abre en Yangpu",
+      "place": "Distrito de Yangpu · Yangpu Binjiang",
+      "amount": "",
+      "summary": "El Centro Binjiang de Shanghái del Grupo Douyin, ubicado en el antiguo astillero centenario de Yangpu Binjiang, ha abierto oficialmente sus puertas. Se han completado la renovación del nuevo edificio de oficinas y de las naves industriales conservadas; cuatro crujías de las antiguas naves se han transformado en el espacio cultural «Douyin Hall», que acoge mercados creativos e interacciones digitales. Parte del antiguo astillero ha iniciado su apertura de prueba como zona comercial abierta «Old Shipyard MEET178», y espacios públicos como la cubierta de embarque y el parque de observación de olas están abiertos a los ciudadanos fuera de la zona de oficinas, conectados con el carril verde de Yangpu Binjiang."
+    },
+    "2026-12-16-pf4s7w": {
+      "type": "Firma",
+      "title": "Pufa Shangcheng firma con China Resources Mixc Lifestyle la gestión comercial de 90.000 m²",
+      "place": "Distrito de Pudong · Jinqiao",
+      "amount": "",
+      "summary": "El 16 de diciembre, Pufa Group y China Resources Mixc Lifestyle cerraron el acuerdo para la gestión comercial de unos 90.000 m² del proyecto Pufa Shangcheng, cuyo posicionamiento comercial, captación de marcas y organización de clientes avanzarán en paralelo a la construcción. Pufa Shangcheng, situado en Jinqiao, Pudong, es un complejo sobre la estación de Jinhaí Road del metro, con una superficie total cercana a un millón de m²: unos 270.000 m² de oficinas de innovación tecnológica, unos 90.000 m² comerciales, unos 180.000 m² de hotel y apartamentos y unos 80.000 m² de vivienda. Figura entre los proyectos clave de Pudong para 2026; la parte comercial ya ha culminado su estructura y se prevé su finalización total en 2028."
     }
   }
 }

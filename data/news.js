@@ -1,8 +1,8 @@
 /* ============================================================
    投资上海 · 外商服务导航  —  投资动态数据源
    ------------------------------------------------------------
-   更新方式：直接编辑本文件的 items 数组，或运行
-   node scripts/update-news.js --add <json>
+   自动维护：GitHub Actions 每日运行 scripts/collect-news.js
+   手工追加：node scripts/update-news.js --add <json>
    日期支持精确到日（2026-12-01）或到月（2026-11）。
    ============================================================ */
 
@@ -36,6 +36,20 @@ window.SH_NEWS = {
       "amount": "",
       "source": "崇明区融媒体中心 · 2026-12-18",
       "sourceUrl": "https://news.qq.com/rain/a/20261218A07DGS00"
+    },
+    {
+      "id": "2026-12-18-7dbbb636",
+      "date": "2026-12-18",
+      "type": "启用",
+      "ind": "service",
+      "area": "citywide",
+      "foreign": false,
+      "title": "外滩37℃艺术+科创空间在黄浦绿地外滩中心启用",
+      "summary": "2026年12月18日，外滩37℃艺术+科创空间在上海市黄浦区绿地外滩中心启用，上海科企产业创新研究院外滩协同创投平台、中西大学堂、东方企业家俱乐部同步揭牌。该空间融合艺术、科技、教育、产业，与绿地空中美术馆联动，将开展创投路演、主题培训、艺术展演、闭门研讨和企业家交流活动。",
+      "place": "黄浦区 · 外滩",
+      "amount": "",
+      "source": "澎湃新闻 · 2026-12-19",
+      "sourceUrl": "https://www.google.com/goto?url=CAESbwHEIkXXCknsPo8v1a6gMbA_ygwje8ZS02iEZdeLIaF3v0g7jaeiS0Sb4JHvXbFC3dctvbQVs41o6tsKfIXbjd1GpYKEUxv14XmqwNJDjJys8IBbTE-s3d6QzB8JJVhhuu2ib2O3xYCBOktFMLCbyQ&gsessionid=xKCxbd_MaQRI8ch0d9WEp6FHchrLaRe1JJSgfeQIHc55qFrZglkRfg"
     },
     {
       "id": "2026-12-17-bc7e2a",

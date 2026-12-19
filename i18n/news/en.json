@@ -61,7 +61,10 @@
     "新浪网": "Sina.com",
     "手机新浪网": "Sina Mobile",
     "上海国际人才网": "Shanghai International Talent Network",
-    "具身之家": "Embodied Home"
+    "具身之家": "Embodied Home",
+    "崇明区融媒体中心": "Chongming District Integrated Media Center",
+    "文汇报": "Wenhui Daily",
+    "赢商网": "Yingshang.com"
   },
   "labels": {
     "place": "Location",
@@ -407,6 +410,34 @@
       "place": "Pudong New Area · Zhangjiang",
       "amount": "",
       "summary": "On December 17, Suota Wujie held its ecosystem cooperation and relocation ceremony at its Shanghai Zhangjiang headquarters, which was officially inaugurated. Centered on its self-developed edge brain and agent operating system, the company is driving large-scale commercialization of robots; it has secured an exclusive strategic partnership with a leading European supermarket group and plans to deploy over 1,000 robots in Europe within three years. At the event, it signed cooperation agreements with Tencent Cloud, Xiaopai Innovation Technology and others, and financing agreements with Xuke Investment, Pudong Venture Capital and Linyang Venture Capital."
+    },
+    "2026-12-18-qx7m2k": {
+      "type": "Opening",
+      "title": "Chongming Fresh Produce Port Opens, Daily Sorting and Processing Capacity Reaches 300 Tons",
+      "place": "Chongming District · Zhongxing",
+      "amount": "",
+      "summary": "On December 18, the Chongming Fresh Produce Port in Zhongxing Town, Chongming District, was completed and put into operation. The project covers 21,000 square meters with 15,000 square meters of building area, featuring high-standard ready-to-cook vegetable workshops, automated sorting and assembly workshops, packaging workshops, refrigerated and frozen storage areas, and a professional cold-chain fleet. Its daily sorting and processing capacity reaches 300 tons, and its annual collection and distribution volume of quality agricultural products can reach 100,000 tons, covering leafy vegetables, specialty mushrooms, Chongming rice, and specialty aquatic products, marking the formation of Chongming's integrated agricultural supply chain system of \"pre-cooling at the field—processing and packaging—rapid collection and distribution.\""
+    },
+    "2026-12-18-7dbbb636": {
+      "type": "Opening",
+      "title": "Bund 37℃ Art & Tech Space Opens at Greenland Bund Center in Huangpu",
+      "place": "Huangpu District · The Bund",
+      "amount": "",
+      "summary": "On December 18, 2026, the Bund 37℃ Art & Tech Space opened at the Greenland Bund Center in Huangpu District, Shanghai, alongside the unveiling of the Bund co-investment platform of the Shanghai Institute of Industrial Innovation for Tech Enterprises, the Sino-Western Academy, and the Oriental Entrepreneurs Club. Integrating art, technology, education and industry, the space will work with the Greenland Sky Art Museum to host venture capital roadshows, themed training, art performances, closed-door seminars and entrepreneur exchanges."
+    },
+    "2026-12-17-dy8k3p": {
+      "type": "Opening",
+      "title": "Douyin Group Shanghai Binjiang Center opens in Yangpu",
+      "place": "Yangpu District · Yangpu Binjiang",
+      "amount": "",
+      "summary": "The Douyin Group Shanghai Binjiang Center, located on the site of the century-old shipyard in Yangpu Binjiang, has officially opened. The new office building and preserved old factory halls have been renovated, with four bays of the old halls converted into the \"Douyin Hall\" cultural experience space featuring creative markets and digital interactions. Part of the old shipyard has begun trial operation as the open commercial district \"Old Shipyard MEET178,\" and public spaces such as the boarding deck and wave-viewing park are open to the public outside the office area, connected to the Yangpu Binjiang greenway."
+    },
+    "2026-12-16-pf4s7w": {
+      "type": "Signing",
+      "title": "Pufa Shangcheng signs 90,000 m² commercial management deal with Mixc Lifestyle",
+      "place": "Pudong New Area · Jinqiao",
+      "amount": "",
+      "summary": "On December 16, Pufa Group and China Resources Mixc Lifestyle signed an agreement for the commercial management of about 90,000 m² at the Pufa Shangcheng project, with positioning, brand leasing and customer targeting to advance alongside construction. Located in Jinqiao, Pudong, Pufa Shangcheng is a complex above Jinhaí Road metro station with a total floor area of nearly one million m²: about 270,000 m² of tech innovation offices, 90,000 m² of retail, 180,000 m² of hotel and apartments, and 80,000 m² of housing. It is listed among Pudong's 2026 major projects; the retail portion has topped out and full completion is expected in 2028."
     }
   }
 }

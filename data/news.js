@@ -1,8 +1,8 @@
 /* ============================================================
    投资上海 · 外商服务导航  —  投资动态数据源
    ------------------------------------------------------------
-   自动维护：GitHub Actions 每日运行 scripts/collect-news.js
-   手工追加：node scripts/update-news.js --add <json>
+   更新方式：直接编辑本文件的 items 数组，或运行
+   node scripts/update-news.js --add <json>
    日期支持精确到日（2026-12-01）或到月（2026-11）。
    ============================================================ */
 
@@ -22,6 +22,20 @@ window.SH_NEWS = {
       "amount": "",
       "source": "上海国际人才网 · 2026-12-19",
       "sourceUrl": "https://www.google.com/goto?url=CAESeAHEIkXXb-6W3kYn_taTVI6jZIBrbzwLXaOh06Y1-W5g-EKGM8R2xPLCRaRYQZzdkLn_GILLAlFpNKk7-J9qMtICBn7wMZ5S-P4qsExb6aLGWNRtn3UnN9Ob_g11fwYAEAQq2_UvIUSy4L5BolK2S-hWnfdKsWvmlw&gsessionid=ZtF5LYrGQn9M4vQlGOyetUHaYHB28rXahZq-PI9gBbKgO7pqJUtztQ"
+    },
+    {
+      "id": "2026-12-18-qx7m2k",
+      "date": "2026-12-18",
+      "type": "启用",
+      "ind": "mixed",
+      "area": "citywide",
+      "foreign": false,
+      "title": "崇明鲜品港建成投用，日分拣加工能力达300吨",
+      "summary": "12月18日，位于崇明区中兴镇的崇明鲜品港建成投用。项目占地2.1万平方米、建筑面积1.5万平方米，配套高标准净菜车间、自动化分拣组配车间、包装车间及冷藏冷冻库区，并配置专业冷链车队。项目日分拣加工能力可达300吨，年集配优质农产品规模可达10万吨，覆盖绿叶菜、特色菌菇、崇明大米、特色水产等地产鲜品，标志崇明“田头预冷—加工包装—集配速达”一体化农产品供应链体系成型。",
+      "place": "崇明区 · 中兴镇",
+      "amount": "",
+      "source": "崇明区融媒体中心 · 2026-12-18",
+      "sourceUrl": "https://news.qq.com/rain/a/20261218A07DGS00"
     },
     {
       "id": "2026-12-17-bc7e2a",
@@ -80,6 +94,20 @@ window.SH_NEWS = {
       "sourceUrl": "https://www.jushenhome.com/news/2945"
     },
     {
+      "id": "2026-12-17-dy8k3p",
+      "date": "2026-12-17",
+      "type": "启用",
+      "ind": "digital",
+      "area": "citywide",
+      "foreign": false,
+      "title": "抖音集团上海滨江中心在杨浦滨江正式启用",
+      "summary": "位于杨浦滨江百年老船厂旧址的抖音集团上海滨江中心正式启用，新建办公楼与保留的老厂房完成更新，其中四跨老厂房改造为“抖音大厅”文化体验空间，引入创意市集、数字互动等内容。部分厂房旧址以“老船厂MEET178”开放式商业街区形态开启试营业，登船甲板、观浪公园等公共空间除办公区域外已向市民开放，并与杨浦滨江绿道连通。",
+      "place": "杨浦区 · 杨浦滨江",
+      "amount": "",
+      "source": "文汇报 · 2026-12-17",
+      "sourceUrl": "https://mzj.sh.gov.cn/lnb-xw/20261217/cd5c5ba6483c4b959ecb7359e9c0275f.html"
+    },
+    {
       "id": "2026-12-16-810b195b",
       "date": "2026-12-16",
       "type": "揭牌",
@@ -134,6 +162,20 @@ window.SH_NEWS = {
       "amount": "",
       "source": "新浪网 · 2026-12-18",
       "sourceUrl": "https://k.sina.com.cn/article_7361705526_1b6cab63600101vyuk.html?from=tech&subch=otech"
+    },
+    {
+      "id": "2026-12-16-pf4s7w",
+      "date": "2026-12-16",
+      "type": "签约",
+      "ind": "service",
+      "area": "pudong",
+      "foreign": false,
+      "title": "浦发上城9万平方米商业管理输出签约华润万象生活",
+      "summary": "12月16日，浦发集团与华润万象生活就浦发上城项目约9万平方米商业管理输出完成签约，商业定位、品牌招商与客群组织将与工程建设同步推进。浦发上城位于浦东金桥，为轨道交通金海路站上盖综合体，整体体量近百万平方米，规划约27万平方米科创办公、约9万平方米商业、约18万平方米酒店公寓及约8万平方米住宅，已列入浦东2026年重大工程项目，商业部分已结构封顶，预计2028年全面竣备。",
+      "place": "浦东新区 · 金桥",
+      "amount": "",
+      "source": "赢商网 · 2026-12-16",
+      "sourceUrl": "https://m.winshang.com/news743681.html"
     },
     {
       "id": "2026-12-15-a7c3e1",

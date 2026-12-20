@@ -64,7 +64,9 @@
     "具身之家": "Haus der Verkörperung",
     "崇明区融媒体中心": "Integriertes Medienzentrum des Bezirks Chongming",
     "文汇报": "Wenhui Daily",
-    "赢商网": "Yingshang.com"
+    "赢商网": "Yingshang.com",
+    "界面新闻": "Jiemian News",
+    "静安区融媒体中心": "Konvergenz-Medienzentrum des Bezirks Jing'an"
   },
   "labels": {
     "place": "Ort",
@@ -445,6 +447,27 @@
       "place": "Bezirk Jinshan · High-Tech-Zone der Bucht von Shanghai",
       "amount": "",
       "summary": "Die dritte Phase des Projekts der Zheke (China) Engineering Equipment Co., Ltd., einer hundertprozentigen Tochtergesellschaft der US-amerikanischen Zheke, wurde im High-Tech-Zone der Bucht von Shanghai in Jinshan fertiggestellt und in Betrieb genommen und bildet zusammen mit der ersten und zweiten Phase ein Fertigungszentrum für hochwertige Umweltschutzausrüstung. Die dritte Phase, eine von der Plattformgesellschaft umgebaute und erweiterte integrierte Industriebasis mit 22.000 Quadratmetern, wird im September 2026 in Betrieb gehen; das Unternehmen ist seit 7 Jahren in Jinshan ansässig, hat dreimal Kapital und Produktion erweitert, erwartet in diesem Jahr einen Umsatz von 600 Millionen Yuan und hat Auslandsaufträge im Wert von 200 Millionen US-Dollar unterzeichnet."
+    },
+    "2026-12-20-x7q2m9": {
+      "type": "Inbetriebnahme",
+      "title": "Xuntian-Qianhe-Hauptsitz in Songjiang in Betrieb genommen – Unterstützung für Satellitenentwicklung",
+      "place": "Bezirk Songjiang",
+      "amount": "",
+      "summary": "Am 20. Dezember wurde der Hauptsitz der Shanghai Xuntian Qianhe Space Technology Co., Ltd. in Songjiang in Betrieb genommen. Auf einer Fläche von 20.000 Quadratmetern unterstützt er Forschung, Entwicklung und Tests verschiedener Satellitentypen, darunter leistungsstarke Rechen-Satelliten, hochauflösende optische Fernerkundungssatelliten, hochauflösende SAR-Satelliten und Kommunikationssatelliten. Am selben Tag wurde der Pilotversuchssatellit der Rechen-Konstellation des Shanghaier „Xing-Shu-Programms“ fertiggestellt und offiziell ausgeliefert; der Start in die Umlaufbahn ist für Anfang 2027 geplant."
+    },
+    "2026-12-20-h4t8p3": {
+      "type": "Baubeginn",
+      "title": "Shendi Group startet Hotelprojekt im Shanghai International Tourism Resort",
+      "place": "Bezirk Pudong · Shanghai International Tourism Resort",
+      "amount": "",
+      "summary": "Am 20. Dezember begannen offiziell die Bauarbeiten für das Hotelprojekt auf dem südöstlichen Grundstück des Kernbereichs des Shanghai International Tourism Resort. Die Shanghai Shendi (Group) Co., Ltd. fungiert als Investor und Bauherr und treibt das Projekt im Tempo „Baustart unmittelbar nach Grundstückserwerb“ voran. Das Projekt befindet sich auf den beiden Übergangsentwicklungsgrundstücken 4-8A und 4-8F im Kernbereich, angrenzend an Bicester Village, und sieht zwei mehrgeschossige Hotels mit einer Gesamtgeschossfläche von rund 20.000 Quadratmetern und etwa 270 Zimmern vor; die „gemeinsame Ausstellung mehrerer Genehmigungen“ wurde in 6 Werktagen erreicht."
+    },
+    "2026-12-18-w5n2c7": {
+      "type": "Enthüllung",
+      "title": "Maesfei-Kosmetik eröffnet Labor für fortschrittliche Materialien in Jing'an",
+      "place": "Bezirk Jing'an · Daning",
+      "amount": "",
+      "summary": "Am 18. Dezember wurde im „Meichuang Jingjie“ in Daning, Bezirk Jing'an, das Labor für fortschrittliche Materialien von Maesfei Cosmetics eröffnet. Das Labor wurde gemeinsam von Maesfei Cosmetics, Hongzhiwei Technology und Shanghai Xiaoling Biomedicine gegründet und positioniert sich als KI-gestützte Innovationsplattform für fortschrittliche Kosmetikmaterialien mit Fokus auf die Optimierung von Formulierungssystemen, die intelligente Auswahl funktionaler Rohstoffe und die virtuelle Hautzellmodellierung. Zeitgleich zogen das Rohstofflabor Yuyan Xinjie und das F&E-Labor für Babypflege von Qingwa Wangzi ein und bilden gemeinsam den Laborcluster der zweiten Phase von Meichuang Jingjie; in der Community sind bereits mehr als 160 Unternehmen der Beauty-Wertschöpfungskette ansässig."
     }
   }
 }

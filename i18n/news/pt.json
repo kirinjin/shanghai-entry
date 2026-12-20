@@ -64,7 +64,9 @@
     "具身之家": "Casa da Encarnação",
     "崇明区融媒体中心": "Centro de Mídia Integrada do Distrito de Chongming",
     "文汇报": "Wenhui Daily",
-    "赢商网": "Yingshang.com"
+    "赢商网": "Yingshang.com",
+    "界面新闻": "Jiemian News",
+    "静安区融媒体中心": "Centro de Mídia Convergente do Distrito de Jing'an"
   },
   "labels": {
     "place": "Local",
@@ -445,6 +447,27 @@
       "place": "Distrito de Jinshan · Zona de Alta Tecnologia da Baía de Xangai",
       "amount": "",
       "summary": "O projeto da terceira fase da Zheke (China) Engineering Equipment Co., Ltd., subsidiária integral da norte-americana Zheke, foi concluído e entrou em operação na Zona de Alta Tecnologia da Baía de Xangai, em Jinshan, formando, junto com a primeira e a segunda fases, uma base de fabricação de equipamentos ambientais de alta gama. A terceira fase, uma base industrial integrada de 22.000 metros quadrados reformada e ampliada pela empresa de plataforma, entrará em operação em setembro de 2026; a empresa, instalada em Jinshan há 7 anos, ampliou capital e produção três vezes, prevê vendas de 600 milhões de yuans este ano e assinou pedidos externos de 200 milhões de dólares."
+    },
+    "2026-12-20-x7q2m9": {
+      "type": "Entrada em operação",
+      "title": "Sede da Xuntian Qianhe entra em operação em Songjiang para P&D e testes de satélites",
+      "place": "Distrito de Songjiang",
+      "amount": "",
+      "summary": "Em 20 de dezembro, entrou em operação em Songjiang a sede da Shanghai Xuntian Qianhe Space Technology Co., Ltd., com área de 20.000 metros quadrados, capaz de apoiar a P&D e os testes de satélites de computação de grande capacidade, satélites de sensoriamento remoto óptico de alta resolução, satélites SAR de alta resolução e satélites de comunicação, entre outros. No mesmo dia, o satélite-piloto da constelação de computação do «Plano Xing Shu» de Xangai concluiu seu desenvolvimento e saiu oficialmente da fábrica, com lançamento previsto para o início de 2027."
+    },
+    "2026-12-20-h4t8p3": {
+      "type": "Início das obras",
+      "title": "Shendi Group inicia obras de hotel no resort turístico de Xangai",
+      "place": "Distrito de Pudong · Resort Turístico Internacional de Xangai",
+      "amount": "",
+      "summary": "Em 20 de dezembro, foram oficialmente iniciadas as obras do projeto hoteleiro no lote sudeste da área central do Resort Turístico Internacional de Xangai, conduzido pela Shanghai Shendi (Group) Co., Ltd. como investidora e construtora, no ritmo de «início imediato das obras após a aquisição do terreno». O projeto está localizado nos dois lotes de desenvolvimento transitório 4-8A e 4-8F da área central, próximo ao Bicester Village, e prevê a construção de dois hotéis de vários pavimentos, com área total construída de cerca de 20.000 metros quadrados e aproximadamente 270 quartos, alcançando a «emissão conjunta de múltiplas licenças» em 6 dias úteis."
+    },
+    "2026-12-18-w5n2c7": {
+      "type": "Descerramento",
+      "title": "Laboratório de materiais avançados da Maesfei Cosméticos é inaugurado em Jing'an",
+      "place": "Distrito de Jing'an · Daning",
+      "amount": "",
+      "summary": "Em 18 de dezembro, foi inaugurado no 'Meichuang Jingjie', em Daning, distrito de Jing'an, o laboratório de materiais avançados da Maesfei Cosméticos. O laboratório, criado em conjunto pela Maesfei Cosméticos, Hongzhiwei Technology e Shanghai Xiaoling Biomedicina, posiciona-se como uma plataforma de inovação em materiais avançados para cosméticos impulsionada por IA, com foco na otimização de sistemas de formulação, seleção inteligente de matérias-primas funcionais e modelagem de células cutâneas virtuais. Na mesma data, foram instalados o laboratório de matérias-primas Yuyan Xinjie e o laboratório de P&D de cuidados infantis Qingwa Wangzi, que formam o cluster de laboratórios da segunda fase do Meichuang Jingjie; a comunidade já reúne mais de 160 empresas da cadeia industrial de beleza."
     }
   }
 }

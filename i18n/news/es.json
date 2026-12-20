@@ -64,7 +64,9 @@
     "具身之家": "Casa de la Encarnación",
     "崇明区融媒体中心": "Centro de Medios Integrados del Distrito de Chongming",
     "文汇报": "Wenhui Daily",
-    "赢商网": "Yingshang.com"
+    "赢商网": "Yingshang.com",
+    "界面新闻": "Jiemian News",
+    "静安区融媒体中心": "Centro de Medios Convergentes del Distrito de Jing'an"
   },
   "labels": {
     "place": "Ubicación",
@@ -445,6 +447,27 @@
       "place": "Distrito de Jinshan · Zona de Alta Tecnología de la Bahía de Shanghái",
       "amount": "",
       "summary": "El proyecto de la tercera fase de Zheke (China) Engineering Equipment Co., Ltd., filial íntegra de la estadounidense Zheke, se ha completado y puesto en funcionamiento en la Zona de Alta Tecnología de la Bahía de Shanghái, en Jinshan, formando junto con las fases primera y segunda una base de fabricación de equipos medioambientales de alta gama. La tercera fase, una base industrial integrada de 22.000 metros cuadrados ampliada y reformada por la sociedad plataforma, entrará en funcionamiento en septiembre de 2026; la empresa, establecida en Jinshan desde hace 7 años, ha ampliado capital y producción en tres ocasiones, prevé unas ventas de 600 millones de yuanes este año y ha firmado pedidos en el extranjero por 200 millones de dólares."
+    },
+    "2026-12-20-x7q2m9": {
+      "type": "Puesta en marcha",
+      "title": "La sede de Xuntian Qianhe entra en servicio en Songjiang para I+D y pruebas de satélites",
+      "place": "Distrito de Songjiang",
+      "amount": "",
+      "summary": "El 20 de diciembre entró en servicio en Songjiang la sede de Shanghai Xuntian Qianhe Space Technology Co., Ltd., con una superficie de 20.000 metros cuadrados que permitirá la I+D y las pruebas de satélites de computación de gran capacidad, satélites de teledetección óptica de alta resolución, satélites SAR de alta resolución y satélites de comunicaciones, entre otros. Ese mismo día, el satélite piloto de la constelación de computación del «Plan Xing Shu» de Shanghái completó su desarrollo y salió oficialmente de fábrica, con lanzamiento previsto a principios de 2027."
+    },
+    "2026-12-20-h4t8p3": {
+      "type": "Inicio de obras",
+      "title": "Shendi Group inicia obras de hotel en el resort turístico de Shanghái",
+      "place": "Distrito de Pudong · Resort Turístico Internacional de Shanghái",
+      "amount": "",
+      "summary": "El 20 de diciembre se iniciaron oficialmente las obras del proyecto hotelero en la parcela sureste de la zona núcleo del Resort Turístico Internacional de Shanghái, impulsado por Shanghai Shendi (Group) Co., Ltd. como entidad inversora y constructora bajo el ritmo de «inicio de obras inmediato tras la adquisición del suelo». El proyecto se ubica en las dos parcelas de desarrollo transitorio 4-8A y 4-8F de la zona núcleo, junto a Bicester Village, y prevé construir dos hoteles de varias plantas con una superficie total de aproximadamente 20.000 metros cuadrados y unas 270 habitaciones, logrando la «emisión conjunta de múltiples licencias» en 6 días hábiles."
+    },
+    "2026-12-18-w5n2c7": {
+      "type": "Desvelamiento",
+      "title": "Inaugurado en Jing'an el laboratorio de materiales avanzados de Maesfei Cosméticos",
+      "place": "Distrito de Jing'an · Daning",
+      "amount": "",
+      "summary": "El 18 de diciembre se inauguró en el 'Meichuang Jingjie' de Daning, distrito de Jing'an, el laboratorio de materiales avanzados de Maesfei Cosméticos. El laboratorio, creado conjuntamente por Maesfei Cosméticos, Hongzhiwei Technology y Shanghai Xiaoling Biomedicina, se posiciona como una plataforma de innovación en materiales avanzados para cosméticos impulsada por IA, centrada en la optimización de sistemas de formulación, la selección inteligente de materias primas funcionales y el modelado de células cutáneas virtuales. En la misma fecha se incorporaron el laboratorio de materias primas Yuyan Xinjie y el laboratorio de I+D de cuidado infantil de Qingwa Wangzi, que conforman el clúster de laboratorios de la segunda fase de Meichuang Jingjie; la comunidad ya reúne a más de 160 empresas de la cadena industrial de la belleza."
     }
   }
 }

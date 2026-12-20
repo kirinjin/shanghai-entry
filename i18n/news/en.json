@@ -64,7 +64,9 @@
     "具身之家": "Embodied Home",
     "崇明区融媒体中心": "Chongming District Integrated Media Center",
     "文汇报": "Wenhui Daily",
-    "赢商网": "Yingshang.com"
+    "赢商网": "Yingshang.com",
+    "界面新闻": "Jiemian News",
+    "静安区融媒体中心": "Jing'an District Converged Media Center"
   },
   "labels": {
     "place": "Location",
@@ -445,6 +447,27 @@
       "place": "Jinshan District · Shanghai Bay High-Tech Zone",
       "amount": "",
       "summary": "The Phase III project of Zheke (China) Engineering Equipment Co., Ltd., a wholly owned subsidiary of US-based Zheke, has been completed and put into operation in the Shanghai Bay High-Tech Zone in Jinshan, forming a high-end environmental protection equipment manufacturing base together with Phases I and II. Phase III, a 22,000-square-meter integrated industrial base renovated and expanded by the platform company, will be operational in September 2026; the company has been in Jinshan for 7 years with three capital and production expansions, expects sales of RMB 600 million this year, and has signed USD 200 million in overseas orders."
+    },
+    "2026-12-20-x7q2m9": {
+      "type": "Opening",
+      "title": "Xuntian Qianhe HQ opens in Songjiang to support satellite R&D and testing",
+      "place": "Songjiang District",
+      "amount": "",
+      "summary": "On December 20, the headquarters of Shanghai Xuntian Qianhe Space Technology Co., Ltd. opened in Songjiang. Covering 20,000 square meters, it supports R&D and testing for large computing satellites, high-resolution optical remote sensing satellites, high-resolution SAR satellites, and communication satellites. On the same day, the pilot satellite for Shanghai's Xing Shu computing constellation completed development and rolled off the line, with launch planned for early 2027."
+    },
+    "2026-12-20-h4t8p3": {
+      "type": "Construction start",
+      "title": "Shendi Group breaks ground on hotel at Shanghai International Tourism Resort",
+      "place": "Pudong New Area · Shanghai International Tourism Resort",
+      "amount": "",
+      "summary": "On December 20, construction officially began on the hotel project at the southeast plot of the core area of the Shanghai International Tourism Resort, with Shanghai Shendi (Group) Co., Ltd. as investor and developer, advancing at a \"start construction upon land acquisition\" pace. Located on the two transitional development plots 4-8A and 4-8F in the core area, adjacent to Bicester Village, the project plans two multi-storey hotels with a total gross floor area of about 20,000 square meters and around 270 rooms, achieving \"joint issuance of multiple certificates\" in 6 working days."
+    },
+    "2026-12-18-w5n2c7": {
+      "type": "Unveiling",
+      "title": "Maesfei Cosmetics Advanced Materials Lab Opens in Jing'an",
+      "place": "Jing'an District · Daning",
+      "amount": "",
+      "summary": "On December 18, the Maesfei Cosmetics Advanced Materials Lab was inaugurated at Meichuang Jingjie in Daning, Jing'an District. Jointly established by Maesfei Cosmetics, Hongzhiwei Technology and Shanghai Xiaoling Biomedicine, the lab is positioned as an AI-enabled innovation platform for advanced cosmetic materials, focusing on formulation system optimization, intelligent screening of functional ingredients and virtual skin cell modeling. The Yuyan Xinjie Raw Materials Lab and Qingwa Wangzi Baby Care R&D Lab also moved in on the same day, forming the Phase II lab cluster of Meichuang Jingjie, which has gathered more than 160 beauty industry chain companies."
     }
   }
 }

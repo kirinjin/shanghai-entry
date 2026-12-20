@@ -1,8 +1,8 @@
 /* ============================================================
    投资上海 · 外商服务导航  —  投资动态数据源
    ------------------------------------------------------------
-   自动维护：GitHub Actions 每日运行 scripts/collect-news.js
-   手工追加：node scripts/update-news.js --add <json>
+   更新方式：直接编辑本文件的 items 数组，或运行
+   node scripts/update-news.js --add <json>
    日期支持精确到日（2026-12-01）或到月（2026-11）。
    ============================================================ */
 
@@ -22,6 +22,34 @@ window.SH_NEWS = {
       "amount": "",
       "source": "观察者网 · 2026-12-20",
       "sourceUrl": "https://www.guancha.cn/ZhengZhi/2026_12_20_913219.shtml"
+    },
+    {
+      "id": "2026-12-20-x7q2m9",
+      "date": "2026-12-20",
+      "type": "启用",
+      "ind": "mfg",
+      "area": "songjiang",
+      "foreign": false,
+      "title": "巡天千河总部基地在松江启用，支撑多类型卫星研发试验",
+      "summary": "12月20日，上海巡天千河空间技术有限公司总部基地在松江启用，总部占地2万平方米，可支撑大型算力卫星、高分辨率光学遥感卫星、高分辨率SAR卫星、通信卫星等多类型卫星的研发试验。同日，上海“星枢计划”算力星座先导试验星完成研发并正式出厂，计划于2027年初择机发射入轨。",
+      "place": "松江区",
+      "amount": "",
+      "source": "界面新闻 · 2026-12-20",
+      "sourceUrl": "https://news.qq.com/rain/a/20261220A0BKP300"
+    },
+    {
+      "id": "2026-12-20-h4t8p3",
+      "date": "2026-12-20",
+      "type": "开工",
+      "ind": "service",
+      "area": "pudong",
+      "foreign": false,
+      "title": "申迪集团上海国际旅游度假区酒店项目开工",
+      "summary": "12月20日，上海国际旅游度假区核心区东南地块酒店项目正式开工，上海申迪（集团）有限公司作为投资建设主体，以“拿地即开工”节奏推进。项目位于核心区4-8A、4-8F两个过渡性开发地块，毗邻比斯特购物村，规划建设两座多层酒店，总建筑面积约2万平方米，可提供约270间客房，用时6个工作日实现“多证联发”。",
+      "place": "浦东新区 · 上海国际旅游度假区",
+      "amount": "",
+      "source": "观点网 · 2026-12-20",
+      "sourceUrl": "https://news.qq.com/rain/a/20261220A0CWUB00"
     },
     {
       "id": "2026-12-18-b3878b82",
@@ -64,6 +92,20 @@ window.SH_NEWS = {
       "amount": "",
       "source": "澎湃新闻 · 2026-12-19",
       "sourceUrl": "https://www.google.com/goto?url=CAESbwHEIkXXCknsPo8v1a6gMbA_ygwje8ZS02iEZdeLIaF3v0g7jaeiS0Sb4JHvXbFC3dctvbQVs41o6tsKfIXbjd1GpYKEUxv14XmqwNJDjJys8IBbTE-s3d6QzB8JJVhhuu2ib2O3xYCBOktFMLCbyQ&gsessionid=xKCxbd_MaQRI8ch0d9WEp6FHchrLaRe1JJSgfeQIHc55qFrZglkRfg"
+    },
+    {
+      "id": "2026-12-18-w5n2c7",
+      "date": "2026-12-18",
+      "type": "揭牌",
+      "ind": "bio",
+      "area": "citywide",
+      "foreign": false,
+      "title": "迈思飞化妆品先进材料实验室在静安揭牌",
+      "summary": "12月18日，迈思飞化妆品先进材料实验室在静安区大宁“美创静界”揭牌。实验室由迈思飞化妆品联合鸿之微科技、上海小龄生物医药共建，定位为AI赋能的化妆品先进材料创新平台，聚焦配方体系优化、功能性原料智能筛选、皮肤虚拟细胞建模等方向。同期煜颜新界原料实验室、青蛙王子婴童护理研发实验室入驻，共同构成美创静界二期实验室集群，该社区已集聚美妆产业链企业160余家。",
+      "place": "静安区 · 大宁",
+      "amount": "",
+      "source": "静安区融媒体中心 · 2026-12-19",
+      "sourceUrl": "https://news.qq.com/rain/a/20261219A089TP00"
     },
     {
       "id": "2026-12-17-bc7e2a",

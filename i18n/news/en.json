@@ -68,7 +68,8 @@
     "界面新闻": "Jiemian News",
     "静安区融媒体中心": "Jing'an District Converged Media Center",
     "碳索储能网": "TanSuo Energy Storage",
-    "搜狐网": "Sohu"
+    "搜狐网": "Sohu",
+    "全球半导体观察": "Global Semiconductor Observer"
   },
   "labels": {
     "place": "Location",
@@ -484,6 +485,41 @@
       "place": "Pudong New Area · Sanlin Park",
       "amount": "",
       "summary": "The Low-Altitude Safety Lounge at Sanlin Park, Pudong Software Park, was unveiled at the 2026 Shanghai Pudong Software Park Sanlin Park Low-Altitude Economy Development Conference, marking the park's transition to normalized, platform-based low-altitude safety services. The lounge will host safety roundtables, group standard co-development, real-device testing, supply-demand matchmaking and industry-finance roadshows, undertaking six core functions including consensus building, rule co-creation and technical validation."
+    },
+    "2026-12-21-b9n3w6": {
+      "type": "Land acquisition",
+      "title": "ByteDance wins Xuhui Binjiang plot for HQ campus at RMB 2.332bn",
+      "place": "Xuhui District · West Bund Media Port",
+      "amount": "RMB 2.332 billion",
+      "summary": "On December 21, a ByteDance subsidiary won plots 188S-R-1 and 188S-R-3 in Unit WS5 of the southern extension of the Huangpu River in Xuhui District at the starting price of RMB 2.332 billion to build its headquarters campus. Located in the \"Jiugongge\" block of West Bund Media Port, the last commercial-use land in the area, the two plots have a combined planned above-ground gross floor area of about 103,000 sqm (about 88,000 sqm office and 15,000 sqm retail), with two office towers of 80 and 120 meters plus a retail podium planned."
+    },
+    "2026-12-19-856ee198": {
+      "type": "Unveiling",
+      "title": "World AI Cooperation Organization HQ begins operations in Shanghai",
+      "place": "Shanghai · Citywide",
+      "amount": "",
+      "summary": "On December 19, the World AI Cooperation Organization held the first plenary meeting of its council in Shanghai and officially began operating as an entity, with its first secretary-general taking office at the same time and more than 300 representatives of founding member states and international organizations attending. The organization is an intergovernmental international body in the field of artificial intelligence, headquartered in Shanghai, and will regularly pool international exchange resources and advance cooperation projects such as sovereign large models, high-quality corpora and open-source ecosystems."
+    },
+    "2026-12-18-k7m2p9": {
+      "type": "Launch",
+      "title": "Xianfeng Tech CoPoS cleanroom plant completed in Kangqiao, Pudong",
+      "place": "Pudong New Area · Kangqiao",
+      "amount": "",
+      "summary": "On December 18, the completion ceremony for Shanghai Xianfeng Tech's high-grade cleanroom plant was held in Kangqiao, Pudong, with the first batch of CoPoS advanced packaging equipment entering simultaneously. The company focuses on board-level advanced packaging for high-compute AI chips, has completed 3 equity financing rounds totaling nearly RMB 700 million, and secured RMB 1.23 billion in syndicated debt financing led by Bank of Communications, with Phase I funding fully in place. Nearly 100 pieces of equipment for the full CoPoS line have been ordered, the line is scheduled to start operation in the first half of next year and will become China's first CoPoS production line; Phase II plans about 300 mu of land and RMB 8.5 billion in investment, raising capacity to 5 times that of Phase I."
+    },
+    "2026-12-18-t4x8q2": {
+      "type": "Construction start",
+      "title": "Taiyi Detection R&D Center (HQ) Project Breaks Ground in Zizhu, Minhang",
+      "place": "Minhang District · Wujing Town (Zizhu High-Tech Zone)",
+      "amount": "",
+      "summary": "On December 18, the groundbreaking ceremony for Shanghai Taiyi's high-end intelligent inspection equipment R&D center (headquarters) project was held in Zizhu High-Tech Zone, Wujing Town, Minhang District. The new headquarters will house R&D, laboratory, office and global service functions, deepening the application of AI, IoT and spectral detection technologies in food industry quality inspection and digital transformation. Taiyi Detection has been rooted in food quality inspection for 18 years, and the project is being built by Shanghai Construction Group First Construction Group."
+    },
+    "2026-12-18-86b40d37": {
+      "type": "Opening",
+      "title": "Smart Times and Shanghai International Automobile City open new-energy urban lounge",
+      "place": "Jiading District · Shanghai International Automobile City",
+      "amount": "",
+      "summary": "On December 18, the new-energy urban lounge jointly created by Smart Times and Shanghai International Automobile City Group opened in Jiading, integrating brand launches, industry exchange, scenario demonstrations and science outreach while linking testing and certification of three-electric systems, data services, insurance risk control and industry-academia integration. At the opening ceremony, Zhongqi Zhijian, the School of Transportation of Tongji University and several other organizations signed cooperation agreements."
     }
   }
 }

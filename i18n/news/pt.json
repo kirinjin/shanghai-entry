@@ -68,7 +68,8 @@
     "界面新闻": "Jiemian News",
     "静安区融媒体中心": "Centro de Mídia Convergente do Distrito de Jing'an",
     "碳索储能网": "TanSuo Armazenamento de Energia",
-    "搜狐网": "Sohu"
+    "搜狐网": "Sohu",
+    "全球半导体观察": "Observação Global de Semicondutores"
   },
   "labels": {
     "place": "Local",
@@ -484,6 +485,41 @@
       "place": "Distrito de Pudong · Parque Sanlin",
       "amount": "",
       "summary": "O lounge de segurança de baixa altitude do Parque Sanlin do Pudong Software Park foi inaugurado na Conferência de Desenvolvimento Econômico de Baixa Altitude 2026 do parque, marcando o início da operação normalizada e em plataforma dos serviços de segurança de baixa altitude. O lounge realizará mesas-redondas de segurança, construção conjunta de padrões grupais, testes com equipamentos reais, conexão entre oferta e demanda e apresentações de investimento, assumindo seis funções principais, como a formação de consenso, a criação conjunta de regras e a validação técnica."
+    },
+    "2026-12-21-b9n3w6": {
+      "type": "Compra de terreno",
+      "title": "ByteDance arremata por 2,332 bilhões de yuans terreno em Xuhui Binjiang para sede",
+      "place": "Distrito de Xuhui · West Bund Media Port",
+      "amount": "2,332 bilhões de yuans",
+      "summary": "Em 21 de dezembro, uma subsidiária da ByteDance arrematou, pelo preço inicial de 2,332 bilhões de yuans, os terrenos 188S-R-1 e 188S-R-3 da unidade WS5 do trecho de extensão sul do rio Huangpu, no distrito de Xuhui, para construir seu campus-sede. Os dois terrenos ficam no bloco «Jiugongge» do West Bund Media Port, o último terreno comercial da região, com área construída total acima do solo de cerca de 103 mil m² (cerca de 88 mil m² de escritórios e 15 mil m² de comércio), onde se prevê erguer duas torres de escritórios de 80 e 120 metros e um embasamento comercial."
+    },
+    "2026-12-19-856ee198": {
+      "type": "Descerramento",
+      "title": "Sede da Organização Mundial de Cooperação em IA entra em operação em Xangai",
+      "place": "Xangai · Toda a cidade",
+      "amount": "",
+      "summary": "Em 19 de dezembro, a Organização Mundial de Cooperação em IA realizou em Xangai a primeira reunião plenária do seu conselho e iniciou oficialmente sua operação como entidade, com a chegada simultânea do primeiro secretário-geral e a participação de mais de 300 representantes de países fundadores e organizações internacionais. Trata-se de uma organização internacional intergovernamental na área de inteligência artificial, com sede em Xangai, que reunirá de forma permanente recursos de intercâmbio internacional e promoverá a implementação de projetos de cooperação como modelos soberanos, corpora de alta qualidade e ecossistemas de código aberto."
+    },
+    "2026-12-18-k7m2p9": {
+      "type": "Lançamento",
+      "title": "Fábrica limpa CoPoS da Xianfeng Tech é concluída em Kangqiao, Pudong",
+      "place": "Novo Distrito de Pudong · Kangqiao",
+      "amount": "",
+      "summary": "Em 18 de dezembro, foi realizada em Kangqiao, Pudong, a cerimônia de conclusão da fábrica de sala limpa de alto grau da Shanghai Xianfeng Tech, com a entrada simultânea do primeiro lote de equipamentos de empacotamento avançado CoPoS. A empresa atua no empacotamento avançado em nível de placa para chips de IA de alto poder computacional, concluiu 3 rodadas de financiamento de capital totalizando cerca de 700 milhões de yuans e obteve financiamento de dívida sindicada de 1,23 bilhão de yuans liderado pelo Banco de Comunicações, com o financiamento da primeira fase do projeto totalmente assegurado. Quase cem equipamentos de toda a linha CoPoS já foram encomendados, a linha de produção está prevista para entrar em operação no primeiro semestre do próximo ano e, após concluída, será a primeira linha de produção CoPoS do país; a segunda fase prevê ocupar cerca de 300 mu e investir 8,5 bilhões de yuans, elevando a capacidade para 5 vezes a da primeira fase."
+    },
+    "2026-12-18-t4x8q2": {
+      "type": "Início das obras",
+      "title": "Projeto do centro de P&D (sede) da Taiyi Detection tem início em Zizhu, Minhang",
+      "place": "Distrito de Minhang · Wujing (Parque de Alta Tecnologia de Zizhu)",
+      "amount": "",
+      "summary": "Em 18 de dezembro, foi realizada em Wujing, distrito de Minhang, no Parque de Alta Tecnologia de Zizhu, a cerimônia de lançamento da pedra fundamental do projeto do centro de P&D (sede) de equipamentos de detecção inteligente de alta gama da Shanghai Taiyi. A nova sede abrigará funções de P&D, laboratório, escritório e serviço global, aprofundando a aplicação de tecnologias como inteligência artificial, internet das coisas e detecção espectral no controle de qualidade da indústria alimentícia e na transformação digital. A Taiyi Detection atua há 18 anos no controle de qualidade alimentar, e o projeto será construído pelo Shanghai Construction Group First Construction Group."
+    },
+    "2026-12-18-86b40d37": {
+      "type": "Entrada em operação",
+      "title": "Inaugurado o salão urbano de nova energia da Smart Times e da Shanghai International Automobile City",
+      "place": "Distrito de Jiading · Shanghai International Automobile City",
+      "amount": "",
+      "summary": "Em 18 de dezembro, foi inaugurado em Jiading o salão urbano de nova energia criado em conjunto pela Smart Times e pelo Grupo Shanghai International Automobile City, que integra lançamentos de marca, intercâmbio industrial, demonstração de cenários e experiências de divulgação científica, conectando certificação de testes de sistemas de três componentes elétricos, serviços de dados, controle de riscos de seguros e cooperação entre indústria e academia. Na cerimônia de inauguração, a Zhongqi Zhijian e a Faculdade de Transportes da Universidade de Tongji, entre outras entidades, assinaram acordos de cooperação."
     }
   }
 }

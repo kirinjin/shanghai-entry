@@ -1,8 +1,8 @@
 /* ============================================================
    投资上海 · 外商服务导航  —  投资动态数据源
    ------------------------------------------------------------
-   更新方式：直接编辑本文件的 items 数组，或运行
-   node scripts/update-news.js --add <json>
+   自动维护：GitHub Actions 每日运行 scripts/collect-news.js
+   手工追加：node scripts/update-news.js --add <json>
    日期支持精确到日（2026-12-01）或到月（2026-11）。
    ============================================================ */
 
@@ -94,6 +94,20 @@ window.SH_NEWS = {
       "sourceUrl": "https://news.qq.com/rain/a/20261220A0CWUB00"
     },
     {
+      "id": "2026-12-19-856ee198",
+      "date": "2026-12-19",
+      "type": "揭牌",
+      "ind": "ai",
+      "area": "citywide",
+      "foreign": false,
+      "title": "世界人工智能合作组织总部在沪实体化运行",
+      "summary": "12月19日，世界人工智能合作组织在上海召开理事会首次全体会议，正式投入实体化运行，首任秘书长同步到任，三百多位创始成员国及国际组织代表参会。该组织为人工智能领域政府间国际组织，总部设在上海，将常态化汇聚国际交流资源，推动主权大模型、高质量语料库、开源生态等合作项目落地。",
+      "place": "上海市 · 全市",
+      "amount": "",
+      "source": "新浪财经 · 2026-12-21",
+      "sourceUrl": "https://www.google.com/goto?url=CAESfgHEIkXXJMGYxlIpNv6KZFUO58rjDxibXaIoyDVLKUQUhKb8TiFmY6MXDLWY8Ro68vCzeRb67RwQuskVJZk-K0-6m87FZ93CGHRCbo55dPbRXmUxharmOhHzwcDpDiFnxUjHdB2AlaT8UQzd3Neo0ugPjdhY_UsTHw2sUrTj0w&gsessionid=IGO1NfgFFKuzpeOZak2J2gokFrCY2YK267d_lwE0leFFlFVMu1dugQ"
+    },
+    {
       "id": "2026-12-18-b3878b82",
       "date": "2026-12-18",
       "type": "启动",
@@ -176,6 +190,20 @@ window.SH_NEWS = {
       "amount": "",
       "source": "新浪财经 · 2026-12-21",
       "sourceUrl": "https://finance.sina.com.cn/roll/2026-12-21/doc-inkewuyu3013553.shtml"
+    },
+    {
+      "id": "2026-12-18-86b40d37",
+      "date": "2026-12-18",
+      "type": "启用",
+      "ind": "energy",
+      "area": "citywide",
+      "foreign": false,
+      "title": "时代智慧与上海国际汽车城共建新能源城市会客厅启用",
+      "summary": "12月18日，时代智慧与上海国际汽车城集团共同打造的新能源城市会客厅在嘉定启用，集品牌发布、产业交流、场景示范、科普体验于一体，链接三电系统检测认证、数据服务、保险风控与产教融合。启用仪式上，中汽智检与同济大学交通学院等多家单位签约合作。",
+      "place": "嘉定区 · 上海国际汽车城",
+      "amount": "",
+      "source": "澎湃新闻 · 2026-12-21",
+      "sourceUrl": "https://www.google.com/goto?url=CAESbwHEIkXXVF31HDgNDPtG4PBtQsvigixHhKAkdLBmrlKH3IoS0NlhNso-M1yDAsOPugBrMkm1jHTdSreFjmlyk6HowVFRcWVnYheAePc-WsYrYV79uc9tAccJ8kbPQHN5rfgeYXirZqfQHbqRqwf_6A&gsessionid=uQLBFLc-koycb2sp0ljOHw7dvJPsb110dMzkAEXYnslnV4SV5UoPTQ"
     },
     {
       "id": "2026-12-17-bc7e2a",

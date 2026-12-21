@@ -68,7 +68,8 @@
     "界面新闻": "Jiemian News",
     "静安区融媒体中心": "Konvergenz-Medienzentrum des Bezirks Jing'an",
     "碳索储能网": "TanSuo Energiespeicher",
-    "搜狐网": "Sohu"
+    "搜狐网": "Sohu",
+    "全球半导体观察": "Globale Halbleiterbeobachtung"
   },
   "labels": {
     "place": "Ort",
@@ -484,6 +485,41 @@
       "place": "Bezirk Pudong · Sanlin-Park",
       "amount": "",
       "summary": "Die Sicherheitslounge für Tiefflug im Sanlin-Park des Pudong Software Park wurde auf der Konferenz zur Entwicklung der Tiefflugwirtschaft 2026 des Parks eingeweiht und markiert den Übergang zu einem regulären, plattformbasierten Betrieb der Sicherheitsdienste. Die Lounge wird Sicherheitsrundtische, gemeinsame Gruppenstandards, Tests mit realen Geräten, Angebots-Nachfrage-Vermittlung und Investorenpräsentationen durchführen und sechs Kernfunktionen wie Konsensbildung, gemeinsame Regelgestaltung und technische Validierung übernehmen."
+    },
+    "2026-12-21-b9n3w6": {
+      "type": "Grundstückskauf",
+      "title": "ByteDance ersteigert Grundstück in Xuhui Binjiang für 2,332 Mrd. Yuan als Hauptsitz",
+      "place": "Bezirk Xuhui · West Bund Media Port",
+      "amount": "2,332 Mrd. Yuan",
+      "summary": "Am 21. Dezember ersteigerte eine Tochtergesellschaft von ByteDance die Grundstücke 188S-R-1 und 188S-R-3 der Einheit WS5 im südlichen Verlängerungsabschnitt des Huangpu-Flusses im Bezirk Xuhui zum Startpreis von 2,332 Mrd. Yuan für den Bau eines Hauptsitzcampus. Die beiden Grundstücke liegen im Block „Jiugongge“ des West Bund Media Port, dem letzten gewerblichen Grundstück des Gebiets, mit einer gesamten oberirdischen Bruttogeschossfläche von rund 103.000 m² (davon rund 88.000 m² Büro und rund 15.000 m² Handel); geplant sind zwei Bürotürme mit 80 und 120 Metern Höhe sowie ein Handels-Sockelgeschoss."
+    },
+    "2026-12-19-856ee198": {
+      "type": "Enthüllung",
+      "title": "Hauptsitz der Weltorganisation für KI-Zusammenarbeit nimmt Betrieb in Shanghai auf",
+      "place": "Shanghai · Gesamtes Stadtgebiet",
+      "amount": "",
+      "summary": "Am 19. Dezember hielt die Weltorganisation für KI-Zusammenarbeit in Shanghai ihre erste Vollversammlung des Rates ab und nahm offiziell ihren operativen Betrieb auf; zugleich trat der erste Generalsekretär sein Amt an, und mehr als 300 Vertreter von Gründungsmitgliedstaaten und internationalen Organisationen nahmen teil. Die Organisation ist eine zwischenstaatliche internationale Organisation im Bereich der künstlichen Intelligenz mit Sitz in Shanghai und wird internationalen Austausch dauerhaft bündeln sowie die Umsetzung von Kooperationsprojekten wie souveränen Modellen, hochwertigen Korpora und Open-Source-Ökosystemen fördern."
+    },
+    "2026-12-18-k7m2p9": {
+      "type": "Start",
+      "title": "CoPoS-Reinraumwerk von Xianfeng Tech in Kangqiao, Pudong, fertiggestellt",
+      "place": "Neuer Bezirk Pudong · Kangqiao",
+      "amount": "",
+      "summary": "Am 18. Dezember fand in Kangqiao, Pudong, die Fertigstellungsfeier des hochwertigen Reinraumwerks von Shanghai Xianfeng Tech statt, bei der gleichzeitig die erste Charge von CoPoS-Hochtechnologie-Verpackungsanlagen eingebracht wurde. Das Unternehmen konzentriert sich auf Board-Level-Hochtechnologie-Verpackung für KI-Chips mit hoher Rechenleistung, hat drei Eigenkapitalfinanzierungsrunden mit insgesamt knapp 700 Mio. Yuan abgeschlossen und eine von der Bank of Communications geführte syndizierte Fremdkapitalfinanzierung über 1,23 Mrd. Yuan erhalten; die Finanzierung der ersten Projektphase ist vollständig gesichert. Nahezu hundert Anlagen der gesamten CoPoS-Linie sind bereits bestellt, die Produktionslinie soll im ersten Halbjahr des nächsten Jahres in Betrieb gehen und wird nach Fertigstellung die erste CoPoS-Produktionslinie des Landes sein; die zweite Phase ist mit einer Fläche von etwa 300 Mu und Investitionen von 8,5 Mrd. Yuan geplant, wodurch die Kapazität auf das Fünffache der ersten Phase steigt."
+    },
+    "2026-12-18-t4x8q2": {
+      "type": "Baubeginn",
+      "title": "Grundsteinlegung für F&E-Zentrum (Hauptsitz) von Taiyi Detection in Zizhu, Minhang",
+      "place": "Bezirk Minhang · Wujing (Hochtechnologiepark Zizhu)",
+      "amount": "",
+      "summary": "Am 18. Dezember fand im Hochtechnologiepark Zizhu in Wujing, Bezirk Minhang, die Grundsteinlegung für das Projekt des F&E-Zentrums (Hauptsitz) für hochwertige intelligente Prüfgeräte von Shanghai Taiyi statt. Der neue Hauptsitz wird Funktionen für Forschung und Entwicklung, Labor, Büro und globalen Service beherbergen und die Anwendung von Technologien wie künstlicher Intelligenz, Internet der Dinge und Spektraldetektion in der Qualitätskontrolle der Lebensmittelindustrie und der digitalen Transformation vertiefen. Taiyi Detection ist seit 18 Jahren im Bereich der Lebensmittelqualitätskontrolle tätig; das Projekt wird von der Shanghai Construction Group First Construction Group errichtet."
+    },
+    "2026-12-18-86b40d37": {
+      "type": "Inbetriebnahme",
+      "title": "Gemeinsam von Smart Times und Shanghai International Automobile City geschaffener Salon für neue Energie eröffnet",
+      "place": "Bezirk Jiading · Shanghai International Automobile City",
+      "amount": "",
+      "summary": "Am 18. Dezember wurde in Jiading der gemeinsam von Smart Times und der Shanghai International Automobile City Group geschaffene urbane Salon für neue Energie eröffnet. Er vereint Markenpräsentationen, Branchenaustausch, Szenariodemonstrationen und Wissenschaftserlebnisse und verbindet Prüfung und Zertifizierung von Drei-Komponenten-Systemen, Datendienste, Versicherungsrisikomanagement sowie die Verzahnung von Industrie und Hochschule. Bei der Eröffnungsfeier unterzeichneten Zhongqi Zhijian und die Fakultät für Verkehrswissenschaft der Tongji-Universität sowie weitere Einrichtungen Kooperationsvereinbarungen."
     }
   }
 }

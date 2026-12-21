@@ -66,7 +66,9 @@
     "文汇报": "Wenhui Daily",
     "赢商网": "Yingshang.com",
     "界面新闻": "Jiemian News",
-    "静安区融媒体中心": "Jing'an District Converged Media Center"
+    "静安区融媒体中心": "Jing'an District Converged Media Center",
+    "碳索储能网": "TanSuo Energy Storage",
+    "搜狐网": "Sohu"
   },
   "labels": {
     "place": "Location",
@@ -468,6 +470,20 @@
       "place": "Jing'an District · Daning",
       "amount": "",
       "summary": "On December 18, the Maesfei Cosmetics Advanced Materials Lab was inaugurated at Meichuang Jingjie in Daning, Jing'an District. Jointly established by Maesfei Cosmetics, Hongzhiwei Technology and Shanghai Xiaoling Biomedicine, the lab is positioned as an AI-enabled innovation platform for advanced cosmetic materials, focusing on formulation system optimization, intelligent screening of functional ingredients and virtual skin cell modeling. The Yuyan Xinjie Raw Materials Lab and Qingwa Wangzi Baby Care R&D Lab also moved in on the same day, forming the Phase II lab cluster of Meichuang Jingjie, which has gathered more than 160 beauty industry chain companies."
+    },
+    "2026-12-21-254ff893": {
+      "type": "Operations",
+      "title": "Zhongdianjian Songjiang Free Trade Zone independent storage project enters commercial operation",
+      "place": "Songjiang District · Songjiang Economic and Technological Development Zone",
+      "amount": "50MW/200MWh",
+      "summary": "The 50MW/200MWh independent storage project of Zhongdianjian in the Songjiang Free Trade Zone has completed all grid-connection tests and officially entered commercial operation, becoming the first project to achieve commercial operation under Shanghai's first independent storage construction plan for 2026. The project adopts a dual technology route of 35MW/140MWh lithium iron phosphate and 15MW/60MWh semi-solid, supports 4-hour rated charging and discharging, and is connected to Shanghai's unified grid dispatch system."
+    },
+    "2026-12-21-ca5d0e01": {
+      "type": "Unveiling",
+      "title": "Low-Altitude Safety Lounge Unveiled at Sanlin Park, Pudong Software Park",
+      "place": "Pudong New Area · Sanlin Park",
+      "amount": "",
+      "summary": "The Low-Altitude Safety Lounge at Sanlin Park, Pudong Software Park, was unveiled at the 2026 Shanghai Pudong Software Park Sanlin Park Low-Altitude Economy Development Conference, marking the park's transition to normalized, platform-based low-altitude safety services. The lounge will host safety roundtables, group standard co-development, real-device testing, supply-demand matchmaking and industry-finance roadshows, undertaking six core functions including consensus building, rule co-creation and technical validation."
     }
   }
 }

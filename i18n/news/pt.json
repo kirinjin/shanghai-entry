@@ -66,7 +66,9 @@
     "文汇报": "Wenhui Daily",
     "赢商网": "Yingshang.com",
     "界面新闻": "Jiemian News",
-    "静安区融媒体中心": "Centro de Mídia Convergente do Distrito de Jing'an"
+    "静安区融媒体中心": "Centro de Mídia Convergente do Distrito de Jing'an",
+    "碳索储能网": "TanSuo Armazenamento de Energia",
+    "搜狐网": "Sohu"
   },
   "labels": {
     "place": "Local",
@@ -468,6 +470,20 @@
       "place": "Distrito de Jing'an · Daning",
       "amount": "",
       "summary": "Em 18 de dezembro, foi inaugurado no 'Meichuang Jingjie', em Daning, distrito de Jing'an, o laboratório de materiais avançados da Maesfei Cosméticos. O laboratório, criado em conjunto pela Maesfei Cosméticos, Hongzhiwei Technology e Shanghai Xiaoling Biomedicina, posiciona-se como uma plataforma de inovação em materiais avançados para cosméticos impulsionada por IA, com foco na otimização de sistemas de formulação, seleção inteligente de matérias-primas funcionais e modelagem de células cutâneas virtuais. Na mesma data, foram instalados o laboratório de matérias-primas Yuyan Xinjie e o laboratório de P&D de cuidados infantis Qingwa Wangzi, que formam o cluster de laboratórios da segunda fase do Meichuang Jingjie; a comunidade já reúne mais de 160 empresas da cadeia industrial de beleza."
+    },
+    "2026-12-21-254ff893": {
+      "type": "Operação",
+      "title": "Projeto de armazenamento independente da Zhongdianjian na Zona de Livre Comércio de Songjiang entra em operação comercial",
+      "place": "Distrito de Songjiang · Zona de Desenvolvimento Econômico e Tecnológico de Songjiang",
+      "amount": "50MW/200MWh",
+      "summary": "O projeto de armazenamento independente de 50MW/200MWh da Zhongdianjian na Zona de Livre Comércio de Songjiang concluiu todos os testes de conexão à rede e entrou oficialmente em operação comercial, tornando-se o primeiro projeto a atingir a operação comercial no primeiro plano de construção de armazenamento independente de Xangai para 2026. O projeto adota uma dupla rota tecnológica de 35MW/140MWh de fosfato de ferro e lítio e 15MW/60MWh de semissólido, suporta carga e descarga nominal de 4 horas e está conectado ao sistema de despacho unificado da rede elétrica de Xangai."
+    },
+    "2026-12-21-ca5d0e01": {
+      "type": "Descerramento",
+      "title": "Inaugurado o lounge de segurança de baixa altitude do Parque Sanlin do Pudong Software Park",
+      "place": "Distrito de Pudong · Parque Sanlin",
+      "amount": "",
+      "summary": "O lounge de segurança de baixa altitude do Parque Sanlin do Pudong Software Park foi inaugurado na Conferência de Desenvolvimento Econômico de Baixa Altitude 2026 do parque, marcando o início da operação normalizada e em plataforma dos serviços de segurança de baixa altitude. O lounge realizará mesas-redondas de segurança, construção conjunta de padrões grupais, testes com equipamentos reais, conexão entre oferta e demanda e apresentações de investimento, assumindo seis funções principais, como a formação de consenso, a criação conjunta de regras e a validação técnica."
     }
   }
 }

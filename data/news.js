@@ -1,14 +1,42 @@
 /* ============================================================
    投资上海 · 外商服务导航  —  投资动态数据源
    ------------------------------------------------------------
-   更新方式：直接编辑本文件的 items 数组，或运行
-   node scripts/update-news.js --add <json>
+   自动维护：GitHub Actions 每日运行 scripts/collect-news.js
+   手工追加：node scripts/update-news.js --add <json>
    日期支持精确到日（2026-12-01）或到月（2026-11）。
    ============================================================ */
 
 window.SH_NEWS = {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "items": [
+    {
+      "id": "2026-12-21-254ff893",
+      "date": "2026-12-21",
+      "type": "运营",
+      "ind": "energy",
+      "area": "citywide",
+      "foreign": false,
+      "title": "中电建松江保税区独立储能项目投入商业运营",
+      "summary": "中电建松江保税区50MW/200MWh独立储能项目完成全部涉网试验，正式转入商业运行，成为2026年上海首批独立储能建设计划中首个实现商运的项目。项目采用35兆瓦/140兆瓦时磷酸铁锂与15兆瓦/60兆瓦时半固态双技术路线，支持4小时额定充放电，并接入上海电网统一调度体系。",
+      "place": "松江区 · 松江经济技术开发区",
+      "amount": "50MW/200MWh",
+      "source": "碳索储能网 · 2026-12-21",
+      "sourceUrl": "https://www.google.com/goto?url=CAESbwHEIkXXuycWkWVo10yTyhyqwXgARgriPX9Fmg-eGXigZBDUWmAAC57m5f-4ds_wxdcQrR-XCjHY75Kg8dI4xDlXE_ZEK3_o2GGt6v1L1WPNTrwUfYsDisjwGENZsz2qTPV185hySj1sqUFQlQZ_cA&gsessionid=bJkUZ52V_pBRo9X9XBXNt6v_JPrVhQk7rb_RnXAAf4cT2ai_E44Nzw"
+    },
+    {
+      "id": "2026-12-21-ca5d0e01",
+      "date": "2026-12-21",
+      "type": "揭牌",
+      "ind": "digital",
+      "area": "pudong",
+      "foreign": false,
+      "title": "浦东软件园三林园低空安全会客厅正式揭牌",
+      "summary": "上海浦东软件园三林园低空安全会客厅在2026上海浦东软件园三林园低空经济发展大会上揭牌，标志园区低空安全服务进入常态化、平台化运营阶段。会客厅将开展安全圆桌研讨、团体标准共建、实机测试、供需对接、产融路演等工作，承担共识凝聚、规则共建、技术验证等六大功能。",
+      "place": "浦东新区 · 三林园",
+      "amount": "",
+      "source": "搜狐网 · 2026-12-21",
+      "sourceUrl": "https://m.sohu.com/a/1117455390_120988576?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+    },
     {
       "id": "2026-12-20-be91ea43",
       "date": "2026-12-20",

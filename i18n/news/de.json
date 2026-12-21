@@ -66,7 +66,9 @@
     "文汇报": "Wenhui Daily",
     "赢商网": "Yingshang.com",
     "界面新闻": "Jiemian News",
-    "静安区融媒体中心": "Konvergenz-Medienzentrum des Bezirks Jing'an"
+    "静安区融媒体中心": "Konvergenz-Medienzentrum des Bezirks Jing'an",
+    "碳索储能网": "TanSuo Energiespeicher",
+    "搜狐网": "Sohu"
   },
   "labels": {
     "place": "Ort",
@@ -468,6 +470,20 @@
       "place": "Bezirk Jing'an · Daning",
       "amount": "",
       "summary": "Am 18. Dezember wurde im „Meichuang Jingjie“ in Daning, Bezirk Jing'an, das Labor für fortschrittliche Materialien von Maesfei Cosmetics eröffnet. Das Labor wurde gemeinsam von Maesfei Cosmetics, Hongzhiwei Technology und Shanghai Xiaoling Biomedicine gegründet und positioniert sich als KI-gestützte Innovationsplattform für fortschrittliche Kosmetikmaterialien mit Fokus auf die Optimierung von Formulierungssystemen, die intelligente Auswahl funktionaler Rohstoffe und die virtuelle Hautzellmodellierung. Zeitgleich zogen das Rohstofflabor Yuyan Xinjie und das F&E-Labor für Babypflege von Qingwa Wangzi ein und bilden gemeinsam den Laborcluster der zweiten Phase von Meichuang Jingjie; in der Community sind bereits mehr als 160 Unternehmen der Beauty-Wertschöpfungskette ansässig."
+    },
+    "2026-12-21-254ff893": {
+      "type": "Betriebsstart",
+      "title": "Unabhängiges Speicherprojekt von Zhongdianjian in der Songjiang-Freihandelszone nimmt kommerziellen Betrieb auf",
+      "place": "Bezirk Songjiang · Wirtschafts- und Technologieentwicklungszone Songjiang",
+      "amount": "50MW/200MWh",
+      "summary": "Das unabhängige Speicherprojekt von Zhongdianjian in der Songjiang-Freihandelszone mit 50MW/200MWh hat alle Netzanschlusstests abgeschlossen und den kommerziellen Betrieb offiziell aufgenommen. Es ist das erste Projekt, das im ersten Bauplan für unabhängige Speicher in Shanghai für 2026 den kommerziellen Betrieb erreicht. Das Projekt nutzt eine duale Technologieroute aus 35MW/140MWh Lithium-Eisenphosphat und 15MW/60MWh Halbfeststoff, unterstützt eine Nennlade- und -entladezeit von 4 Stunden und ist an das einheitliche Dispatchsystem des Shanghaier Stromnetzes angeschlossen."
+    },
+    "2026-12-21-ca5d0e01": {
+      "type": "Enthüllung",
+      "title": "Sicherheitslounge für Tiefflug im Sanlin-Park des Pudong Software Park eingeweiht",
+      "place": "Bezirk Pudong · Sanlin-Park",
+      "amount": "",
+      "summary": "Die Sicherheitslounge für Tiefflug im Sanlin-Park des Pudong Software Park wurde auf der Konferenz zur Entwicklung der Tiefflugwirtschaft 2026 des Parks eingeweiht und markiert den Übergang zu einem regulären, plattformbasierten Betrieb der Sicherheitsdienste. Die Lounge wird Sicherheitsrundtische, gemeinsame Gruppenstandards, Tests mit realen Geräten, Angebots-Nachfrage-Vermittlung und Investorenpräsentationen durchführen und sechs Kernfunktionen wie Konsensbildung, gemeinsame Regelgestaltung und technische Validierung übernehmen."
     }
   }
 }

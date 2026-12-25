@@ -4,7 +4,7 @@
 
    用法：
      $env:CLOUDFLARE_API_TOKEN="xx"
-     node scripts/email-routing.js --to kairuitanyuan@gmail.com --from hello
+     node scripts/email-routing.js --to you@gmail.com --from hello
      node scripts/email-routing.js --status          # 只看现状
      node scripts/email-routing.js --to x@y.com --from hello,info
 

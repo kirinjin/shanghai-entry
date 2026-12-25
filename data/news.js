@@ -1,13 +1,13 @@
 /* ============================================================
    投资上海 · 外商服务导航  —  投资动态数据源
    ------------------------------------------------------------
-   更新方式：直接编辑本文件的 items 数组，或运行
-   node scripts/update-news.js --add <json>
+   自动维护：GitHub Actions 每日运行 scripts/collect-news.js
+   手工追加：node scripts/update-news.js --add <json>
    日期支持精确到日（2026-12-01）或到月（2026-11）。
    ============================================================ */
 
 window.SH_NEWS = {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "items": [
     {
       "id": "2026-12-24-6bahj3",
@@ -302,6 +302,20 @@ window.SH_NEWS = {
       "amount": "",
       "source": "澎湃新闻 · 2026-12-21",
       "sourceUrl": "https://www.google.com/goto?url=CAESbwHEIkXXVF31HDgNDPtG4PBtQsvigixHhKAkdLBmrlKH3IoS0NlhNso-M1yDAsOPugBrMkm1jHTdSreFjmlyk6HowVFRcWVnYheAePc-WsYrYV79uc9tAccJ8kbPQHN5rfgeYXirZqfQHbqRqwf_6A&gsessionid=uQLBFLc-koycb2sp0ljOHw7dvJPsb110dMzkAEXYnslnV4SV5UoPTQ"
+    },
+    {
+      "id": "2026-12-18-e170d21f",
+      "date": "2026-12-18",
+      "type": "签约",
+      "ind": "service",
+      "area": "hongkou",
+      "foreign": false,
+      "title": "绿城管理签约上海虹口区超高层代建项目",
+      "summary": "绿城管理在监测期内（12月5日至18日）签约上海虹口区超高层项目，落地上海核心城区高端项目，进一步巩固其高端代建品牌优势。该项目为绿城管理本期新增代建项目之一，具体投资额、建筑面积等细节未披露。",
+      "place": "虹口区 · 虹口",
+      "amount": "",
+      "source": "QQNews · 2026-12-25",
+      "sourceUrl": "https://www.google.com/goto?url=CAESZwHEIkXXAP5fLAakcZvKXLBTh9PoFSeKLCOBHC-hjQqdGjV3wms_E8DWWfWXlp4IeNNs-kuocMuH5YHkxhdXAmcGZOXmWrNKdoxwOXp3Sa5uGVBXMfia5WNmpWH-1KHKVsCfM_eQb0w&gsessionid=Ht0bZdb4CXhz8dld8XH5YIuTBi6tpQcjFqvVautJC1R-q5HvmWiSrw"
     },
     {
       "id": "2026-12-17-bc7e2a",
@@ -822,6 +836,20 @@ window.SH_NEWS = {
       "place": "全市",
       "amount": "45 家",
       "source": "商务部 · 2026-12-02"
+    },
+    {
+      "id": "2026-11-18-583560bf",
+      "date": "2026-11-18",
+      "type": "开工",
+      "ind": "bio",
+      "area": "citywide",
+      "foreign": true,
+      "title": "罗氏制药上海生物制药生产基地基建竣工",
+      "summary": "11月18日，投资20.4亿元、占地约53亩的罗氏制药上海生物制药生产基地宣告基建竣工，同日中国药品早期开发卓越中心落地上海，将于2027年初启用，在中国开展首次人体给药试验及早期临床研究。基地全面投产后，药品从全球总部生产到中国患者手中的时间将由2至3个月大幅压缩。",
+      "place": "上海市 · 张江",
+      "amount": "20.4 亿元",
+      "source": "紫牛新闻 · 2026-12-25",
+      "sourceUrl": "https://www.google.com/goto?url=CAESdQHEIkXXkjJeKEwKiOzc5bsFiqTPmoHhqwGxL-doVXyxiTQr2Oq1RVubn1BoXChwYtnb8E_oFHbLFnP_QBN6txRtvdLK3zcTuHrGaifC-dNv7BXqOBOUS8FdI5KYy_w9Hjpfrp-gIpICVjNQHrgvFc_2a24rHg&gsessionid=WC8aYQ4zvkpdrFanxGC4g3dSXqK1qO8qTGoe5JhNOqt5yVmm1wI9Gg"
     },
     {
       "id": "2026-11-bio-bgi",

@@ -69,7 +69,11 @@
     "静安区融媒体中心": "Jing'an District Converged Media Center",
     "碳索储能网": "TanSuo Energy Storage",
     "搜狐网": "Sohu",
-    "全球半导体观察": "Global Semiconductor Observer"
+    "全球半导体观察": "Global Semiconductor Observer",
+    "同花顺财经": "Tonghuashun Finance",
+    "中国证券报": "China Securities Journal",
+    "QQNews": "QQNews",
+    "紫牛新闻": "Ziniu News"
   },
   "labels": {
     "place": "Location",
@@ -520,6 +524,69 @@
       "place": "Jiading District · Shanghai International Automobile City",
       "amount": "",
       "summary": "On December 18, the new-energy urban lounge jointly created by Smart Times and Shanghai International Automobile City Group opened in Jiading, integrating brand launches, industry exchange, scenario demonstrations and science outreach while linking testing and certification of three-electric systems, data services, insurance risk control and industry-academia integration. At the opening ceremony, Zhongqi Zhijian, the School of Transportation of Tongji University and several other organizations signed cooperation agreements."
+    },
+    "2026-12-24-6bahj3": {
+      "type": "Land acquisition",
+      "title": "AECC Commercial Aircraft Engine wins Minhang Wujing plot for RMB 2.37bn operations support base",
+      "place": "Minhang District · Wujing Town (Lianhua South Road Aviation Belt)",
+      "amount": "RMB 2.37 billion",
+      "summary": "On December 24, plot 02-21 of unit MHP0-0701 in Wujing Community, Minhang District, was granted with an industrial project and won by AECC Commercial Aircraft Engine Co., Ltd. at RMB 272 million; the granted area is about 54,300 m², the calculable floor area about 163,000 m², and total project investment RMB 2.37 billion. The plot lies east of Lianhua South Road and south of Yuanjiang Road, adjacent to Yuanjiang Road Station on Metro Line 15, within the Lianhua South Road aviation industry integration belt. The project will build an integrated base for R&D of operations support technologies, handling customer service research, technical problem-solving and full-lifecycle services for domestic aero engines, with space reserved for industrial expansion. AECC Commercial Aircraft Engine is the chief designer and general contractor for the propulsion of China's large aircraft."
+    },
+    "2026-12-23-k7m2xw": {
+      "type": "Landing",
+      "title": "Finnish welding equipment firm Kemppi sets up subsidiary in Minhang and national sales operations center",
+      "place": "Minhang District · Xinhong Subdistrict (Hongqiao)",
+      "amount": "",
+      "summary": "According to The Paper on December 23, Kemppi, a global leader in the welding industry, has established wholly owned subsidiary Kemppi O Welding Technology (Shanghai) Co., Ltd. in Minhang District to build a national sales and operations center and optimize customer service, channel management and marketing. Founded in Finland in 1949, Kemppi has 19 subsidiaries in 16 countries and entered the Chinese market in 1995; its products are widely used in demanding manufacturing sectors such as automotive, shipbuilding and construction aluminum formwork. The project is jointly advanced by the Minhang District Economic Commission, the District Investment Promotion Center, the District Government Service Center and Xinhong Subdistrict, with offices in Hongqiao adjacent to the Hongqiao integrated transport hub."
+    },
+    "2026-12-23-h6n3vq": {
+      "type": "Landing",
+      "title": "Zhejiang Nature lands RMB 210M indium phosphide substrate project in Xinqiao, Songjiang",
+      "place": "Songjiang District · Xinqiao Town",
+      "amount": "RMB 210 million",
+      "summary": "Shanghai Nature Semiconductor Technology Co., Ltd., a wholly owned subsidiary of Zhejiang Nature Outdoor Products Co., Ltd., has obtained the enterprise investment project filing certificate issued by the Songjiang District Development and Reform Commission in Shanghai and plans to invest in an industrialization project producing 150,000 indium phosphide and 50,000 gallium antimonide substrate wafers per year at its existing plant in Xinqiao Town, Songjiang District. The total investment is RMB 210 million, implemented in two phases, with funds mainly for leasing and renovating cleanrooms, building ancillary facilities, and purchasing crystal growth and processing equipment, reaching a combined annual capacity of 200,000 wafers upon completion and full production. The company has also completed the subsidiary's name change and business scope amendment; pre-approval procedures such as environmental and energy assessments are still underway, and construction and production have not yet started."
+    },
+    "2026-12-23-n7bv1y": {
+      "type": "Land acquisition",
+      "title": "Changdian Technology unit wins Lingang site for RMB 7.8bn advanced packaging base",
+      "place": "Pudong New Area · Lingang New Area (Eastern Chip Port)",
+      "amount": "RMB 7.8 billion",
+      "summary": "On December 23, Changrun Xinwei Systems (Shanghai) Co., Ltd. won the R06-02 plot in Block R06, Unit XXCY-02 of the Lingang New Area through a public auction on the Shanghai land transaction market. Located in Lingang's Eastern Chip Port Technology Town, the project covers about 180 mu with total investment of RMB 7.8 billion. Changrun Xinwei is a controlled subsidiary of Changdian Technology; the project targets high-performance computing, AI data centers and optical communications, focusing on advanced multi-dimensional heterogeneous packaging technology. The investment is a major project for Changdian Technology's integration into Shanghai's modern industrial system and will help Lingang accelerate the development of a world-class advanced packaging and testing base."
+    },
+    "2026-12-23-wt9n5z": {
+      "type": "Land acquisition",
+      "title": "Hangfa Tonghang Power buys Lingang land for RMB 1bn general aviation engine base",
+      "place": "Pudong New Area · Lingang New Area",
+      "amount": "RMB 1 billion",
+      "summary": "On December 23, Hangfa Tonghang Power Technology (Shanghai) Co., Ltd. won plot G03-03 in Block G03, Unit 04FX-0002 of the Lingang New Area to build a general aviation engine R&D and production base, with total Phase I investment of about RMB 1 billion and production expected by end-2028. The winner is the specialized general aviation propulsion platform of Aero Engine Corporation of China. Once completed, the project will integrate R&D, prototyping, final assembly and testing, and inspection and certification; per industry admission documents, it is expected to generate annual sales revenue of about RMB 1.4 billion and taxes of about RMB 5 million at full capacity, supporting low-altitude economy aircraft manufacturers with aviation propulsion products."
+    },
+    "2026-12-23-kn98yf": {
+      "type": "Land acquisition",
+      "title": "J&T Wins Qingpu Huaxin Plot for RMB 358M Smart Logistics HQ Base",
+      "place": "Qingpu District · Huaxin Town",
+      "amount": "RMB 358 million",
+      "summary": "On December 23, Shanghai Yunzi Supply Chain Management Co., Ltd. acquired plot 57-01 of unit QPS6-0102 in Huaxin Town, Qingpu District, for RMB 358 million, matching the starting price. The company is wholly owned by J&T Real Estate (Hong Kong) Co., Ltd. The plot covers about 149,000 sqm (about 223 mu) with a FAR of 2.0 and about 298,000 sqm of gross floor area; the permitted use is express delivery services, and the project, named “Smart Logistics HQ Base,” will build an express smart logistics headquarters with an international express hub, a smart logistics center and a cloud warehouse center. The transfer conditions require fixed-asset investment of at least RMB 1.15 billion, reaching full production within 60 months of land delivery, and, in the production year and every 5 years thereafter, average annual revenue of at least RMB 62 billion and tax payments of at least RMB 500 million on a Qingpu basis."
+    },
+    "2026-12-22-r9t4pb": {
+      "type": "Signing",
+      "title": "Chengtou Holding and Tishman Speyer sign Luxiangyuan commercial asset management project",
+      "place": "Huangpu District · Laochengxiang (Luxiangyuan)",
+      "amount": "",
+      "summary": "On the morning of December 22, Shanghai Chengtou Holding and Tishman Speyer held a signing ceremony in the Laochengxiang (Luxiangyuan) area of Huangpu District for their strategic cooperation and the Luxiangyuan commercial asset management project. Under the agreement, Tishman Speyer will provide end-to-end asset management services for the Luxiangyuan commercial project, covering commercial positioning, tenant sourcing and leasing, marketing, operations management and property supervision; this marks Tishman Speyer's first entry into Shanghai's commercial light-asset sector. Luxiangyuan is the largest urban renewal project in Shanghai's Laochengxiang historic and cultural landscape area, with a total gross floor area of about 640,000 square meters; the renewal plans for three distinctive commercial plots—Dadao, Nanxiang and Shili—were also unveiled at the event."
+    },
+    "2026-12-18-e170d21f": {
+      "type": "Signing",
+      "title": "Greentown Management signs high-rise delegated construction project in Hongkou, Shanghai",
+      "place": "Hongkou District · Hongkou",
+      "amount": "",
+      "summary": "Greentown Management signed a high-rise project in Shanghai's Hongkou District during the monitoring period (December 5–18), delivering a high-end project in Shanghai's core urban area and further strengthening its high-end delegated construction brand advantage. The project is one of Greentown Management's newly added delegated construction projects in this period; details such as the specific investment amount and building area were not disclosed."
+    },
+    "2026-11-18-583560bf": {
+      "type": "Construction start",
+      "title": "Roche completes construction of Shanghai biopharma production base",
+      "place": "Shanghai · Zhangjiang",
+      "amount": "RMB 2.04 billion",
+      "summary": "On November 18, Roche announced the completion of construction for its Shanghai biopharma production base, representing an investment of RMB 2.04 billion and covering about 53 mu. On the same day, the China Center of Excellence for Early Drug Development was established in Shanghai and will open in early 2027 to conduct first-in-human dosing trials and early clinical research in China. Once fully operational, the base will sharply cut the time from production at the global headquarters to delivery to Chinese patients from 2–3 months."
     }
   }
 }

@@ -69,7 +69,11 @@
     "静安区融媒体中心": "Konvergenz-Medienzentrum des Bezirks Jing'an",
     "碳索储能网": "TanSuo Energiespeicher",
     "搜狐网": "Sohu",
-    "全球半导体观察": "Globale Halbleiterbeobachtung"
+    "全球半导体观察": "Globale Halbleiterbeobachtung",
+    "同花顺财经": "Tonghuashun Finance",
+    "中国证券报": "China Securities Journal",
+    "QQNews": "QQNews",
+    "紫牛新闻": "Ziniu News"
   },
   "labels": {
     "place": "Ort",
@@ -520,6 +524,69 @@
       "place": "Bezirk Jiading · Shanghai International Automobile City",
       "amount": "",
       "summary": "Am 18. Dezember wurde in Jiading der gemeinsam von Smart Times und der Shanghai International Automobile City Group geschaffene urbane Salon für neue Energie eröffnet. Er vereint Markenpräsentationen, Branchenaustausch, Szenariodemonstrationen und Wissenschaftserlebnisse und verbindet Prüfung und Zertifizierung von Drei-Komponenten-Systemen, Datendienste, Versicherungsrisikomanagement sowie die Verzahnung von Industrie und Hochschule. Bei der Eröffnungsfeier unterzeichneten Zhongqi Zhijian und die Fakultät für Verkehrswissenschaft der Tongji-Universität sowie weitere Einrichtungen Kooperationsvereinbarungen."
+    },
+    "2026-12-24-6bahj3": {
+      "type": "Grundstückskauf",
+      "title": "AECC Commercial Aircraft Engine erwirbt Grundstück in Wujing, Minhang, für 2,37 Mrd. Yuan für Betriebsunterstützungsbasis",
+      "place": "Bezirk Minhang · Wujing (Luftfahrtband Lianhua South Road)",
+      "amount": "2,37 Mrd. Yuan",
+      "summary": "Am 24. Dezember wurde das Grundstück 02-21 der Einheit MHP0-0701 der Gemeinde Wujing im Bezirk Minhang im Wege der Vergabe mit Industrievorhaben an die AECC Commercial Aircraft Engine Co., Ltd. für 272 Mio. Yuan vergeben; die vergebene Fläche beträgt rund 54.300 m², die anrechenbare Bruttogeschossfläche rund 163.000 m² und die Gesamtinvestition des Vorhabens 2,37 Mrd. Yuan. Das Grundstück liegt östlich der Lianhua South Road und südlich der Yuanjiang Road, direkt an der Station Yuanjiang Road der Metro-Linie 15, im integrierten Entwicklungsband der Luftfahrtindustrie an der Lianhua South Road. Das Projekt errichtet eine integrierte Basis für Forschung und Entwicklung von Betriebsunterstützungstechnologien, die Kundenbetreuungsforschung, technische Problemlösung und Dienstleistungen über den gesamten Lebenszyklus nationaler Flugtriebwerke übernimmt und Raum für industrielle Erweiterung vorhält. AECC Commercial Aircraft Engine ist Generaldesigner und Generalauftragnehmer des Antriebs der nationalen Großflugzeuge."
+    },
+    "2026-12-23-k7m2xw": {
+      "type": "Ansiedlung",
+      "title": "Finnischer Schweißgerätehersteller Kemppi gründet Tochtergesellschaft in Minhang und nationales Vertriebs- und Betriebszentrum",
+      "place": "Bezirk Minhang · Unterbezirk Xinhong (Hongqiao)",
+      "amount": "",
+      "summary": "Laut einem Bericht von The Paper vom 23. Dezember hat Kemppi, ein weltweit führendes Unternehmen der Schweißbranche, im Bezirk Minhang die hundertprozentige Tochtergesellschaft Kemppi O Welding Technology (Shanghai) Co., Ltd. gegründet, die ein nationales Vertriebs- und Betriebszentrum aufbauen und Kundenservice, Kanalmanagement und Marketing optimieren wird. Kemppi wurde 1949 in Finnland gegründet, unterhält 19 Tochtergesellschaften in 16 Ländern und ist seit 1995 auf dem chinesischen Markt aktiv; die Produkte werden in anspruchsvollen Fertigungsbereichen wie Automobil, Schiffbau und Aluminiumschalungen für den Bau eingesetzt. Das Projekt wird von der Wirtschaftskommission des Bezirks Minhang, dem Investitionsförderungszentrum des Bezirks, dem Regierungsservicezentrum des Bezirks und dem Unterbezirk Xinhong gemeinsam vorangetrieben; das Büro befindet sich in Hongqiao in unmittelbarer Nähe des integrierten Verkehrsknotens Hongqiao."
+    },
+    "2026-12-23-h6n3vq": {
+      "type": "Ansiedlung",
+      "title": "Zhejiang Nature investiert 210 Mio. Yuan in Indiumphosphid-Substratprojekt in Xinqiao, Songjiang",
+      "place": "Bezirk Songjiang · Xinqiao",
+      "amount": "210 Mio. Yuan",
+      "summary": "Die Shanghai Nature Semiconductor Technology Co., Ltd., eine hundertprozentige Tochtergesellschaft der Zhejiang Nature Outdoor Products Co., Ltd., hat die von der Kommission für Entwicklung und Reform des Bezirks Songjiang in Shanghai ausgestellte Registrierungsbescheinigung für ein Unternehmensinvestitionsprojekt erhalten und plant, auf dem bestehenden Werksgelände in der Gemeinde Xinqiao im Bezirk Songjiang ein Industrialisierungsprojekt für jährlich 150.000 Indiumphosphid- und 50.000 Galliumantimonid-Substratwafer zu errichten. Die Gesamtinvestition beträgt 210 Mio. Yuan und wird in zwei Phasen umgesetzt; die Mittel dienen vor allem der Anmietung und Umgestaltung von Reinräumen, dem Bau von Nebengebäuden sowie dem Erwerb von Kristallzucht- und Bearbeitungsanlagen, wobei nach Fertigstellung und Vollproduktion eine jährliche Gesamtkapazität von 200.000 Wafern erreicht wird. Das Unternehmen hat zugleich die Umbenennung der Tochtergesellschaft und die Änderung ihres Geschäftsbereichs abgeschlossen; die vorgelagerten Verfahren wie Umwelt- und Energieverträglichkeitsprüfung laufen noch, und mit Bau und Produktion wurde noch nicht begonnen."
+    },
+    "2026-12-23-n7bv1y": {
+      "type": "Grundstückskauf",
+      "title": "Changdian-Technology-Tochter ersteigert Grundstück in Lingang für 7,8 Mrd. RMB",
+      "place": "Bezirk Pudong · Neue Zone Lingang (Östlicher Chip-Hafen)",
+      "amount": "7,8 Mrd. RMB",
+      "summary": "Am 23. Dezember ersteigerte die Changrun Xinwei Systems (Shanghai) Co., Ltd. im öffentlichen Bieterverfahren auf dem Shanghaier Grundstücksmarkt das Grundstück R06-02 im Block R06 der Einheit XXCY-02 der Neuen Zone Lingang. Das Projekt liegt in der „Östlichen Chip-Hafen-Technologiestadt Lingang“, umfasst rund 180 mu und hat ein Gesamtinvestitionsvolumen von 7,8 Mrd. RMB. Changrun Xinwei ist eine kontrollierte Tochtergesellschaft von Changdian Technology; das Projekt richtet sich auf Hochleistungsrechnen, KI-Rechenzentren und optische Kommunikation und konzentriert sich auf hochwertige mehrdimensionale heterogene Packaging-Technologie. Die Investition ist ein bedeutendes Projekt für die Integration von Changdian Technology in das moderne Industriesystem Shanghais und wird Lingang dabei unterstützen, den Aufbau einer international führenden Basis für fortschrittliches Packaging und Testing zu beschleunigen."
+    },
+    "2026-12-23-wt9n5z": {
+      "type": "Grundstückskauf",
+      "title": "Hangfa Tonghang Power erwirbt Grundstück in Lingang für 1 Mrd. Yuan und baut Triebwerksbasis",
+      "place": "Bezirk Pudong · Neues Gebiet Lingang",
+      "amount": "1 Mrd. Yuan",
+      "summary": "Am 23. Dezember erwarb die Hangfa Tonghang Power Technology (Shanghai) Co., Ltd. das Grundstück G03-03 im Block G03 der Einheit 04FX-0002 des neuen Gebiets Lingang, um eine Forschungs-, Entwicklungs- und Produktionsbasis für Triebwerke der allgemeinen Luftfahrt zu errichten. Die Gesamtinvestition der ersten Phase beträgt rund 1 Mrd. Yuan; die Inbetriebnahme ist für Ende 2028 geplant. Der Erwerber ist die spezialisierte Plattform für allgemeine Luftfahrtantriebe der Aero Engine Corporation of China. Nach Fertigstellung integriert das Projekt Forschung und Entwicklung, Prototypenbau, Endmontage und Tests sowie Prüfung und Zertifizierung; laut dem Branchenzulassungsdokument werden nach Erreichen der Vollproduktion jährliche Umsatzerlöse von rund 1,4 Mrd. Yuan und Steuern von rund 5 Mio. Yuan erwartet, und es wird Hersteller von Komplettflugzeugen der Niedrigflughöhen-Wirtschaft mit Luftfahrtantriebsprodukten unterstützen."
+    },
+    "2026-12-23-kn98yf": {
+      "type": "Grundstückskauf",
+      "title": "J&T erwirbt Grundstück in Huaxin, Qingpu, für 358 Mio. Yuan – Basis für intelligente Logistikzentrale",
+      "place": "Bezirk Qingpu · Huaxin",
+      "amount": "358 Mio. Yuan",
+      "summary": "Am 23. Dezember erwarb die Shanghai Yunzi Supply Chain Management Co., Ltd. das Grundstück 57-01 der Einheit QPS6-0102 in der Gemeinde Huaxin, Bezirk Qingpu, für 358 Mio. Yuan zum gleichen Preis wie das Startgebot. Das Unternehmen befindet sich vollständig im Besitz der J&T Real Estate (Hong Kong) Co., Ltd. Die veräußerte Fläche beträgt rund 149.000 Quadratmeter (etwa 223 Mu), die Grundflächenzahl 2,0 und die anrechenbare Bruttogeschossfläche rund 298.000 Quadratmeter; zugelassen ist der Kurierdienst, das Projekt trägt den Namen „Basis für intelligente Logistikzentrale“ und umfasst die Zentrale für intelligente Expresslogistik mit einem internationalen Express-Hub, einem Zentrum für intelligente Logistik und einem Cloud-Lagerzentrum. Die Veräußerungsbedingungen verlangen Investitionen in Sachanlagen von mindestens 1,15 Mrd. Yuan, die Produktionsaufnahme innerhalb von 60 Monaten nach Grundstücksübergabe sowie im Produktionsjahr und danach alle 5 Jahre einen durchschnittlichen Jahresumsatz von mindestens 62 Mrd. Yuan und Steuereinnahmen von mindestens 500 Mio. Yuan nach Qingpu-Kriterien."
+    },
+    "2026-12-22-r9t4pb": {
+      "type": "Vertragsunterzeichnung",
+      "title": "Chengtou Holding und Tishman Speyer unterzeichnen Vertrag für das kommerzielle Asset-Management-Projekt Luxiangyuan",
+      "place": "Bezirk Huangpu · Laochengxiang (Luxiangyuan)",
+      "amount": "",
+      "summary": "Am Morgen des 22. Dezember veranstalteten Shanghai Chengtou Holding und Tishman Speyer im Bezirk Huangpu, im Gebiet Laochengxiang (Luxiangyuan), die Unterzeichnungszeremonie für die strategische Zusammenarbeit und das kommerzielle Asset-Management-Projekt Luxiangyuan. Gemäß der Vereinbarung wird Tishman Speyer für das kommerzielle Projekt Luxiangyuan ganzheitliche Asset-Management-Dienstleistungen erbringen, die kommerzielle Positionierung, Mieterakquise und Vermietung, Marketing, Betriebsmanagement sowie Immobilienaufsicht umfassen; dies ist der erste Eintritt von Tishman Speyer in den Bereich der kommerziellen Light-Asset-Immobilien auf dem Markt Shanghai. Luxiangyuan ist das größte Stadtentwicklungsprojekt im historischen und kulturellen Landschaftsgebiet Laochengxiang in Shanghai mit einer gesamten Bruttogeschossfläche von rund 640.000 Quadratmetern; vor Ort wurden zugleich die Erneuerungspläne für drei charakteristische Gewerbegrundstücke – „Dadao“, „Nanxiang“ und „Shili“ – vorgestellt."
+    },
+    "2026-12-18-e170d21f": {
+      "type": "Vertragsunterzeichnung",
+      "title": "Greentown Management unterzeichnet Delegationsbauprojekt für Hochhaus in Hongkou, Shanghai",
+      "place": "Bezirk Hongkou · Hongkou",
+      "amount": "",
+      "summary": "Greentown Management hat im Überwachungszeitraum (5. bis 18. Dezember) ein Hochhausprojekt im Bezirk Hongkou in Shanghai unterzeichnet, ein hochwertiges Projekt im Kernstadtgebiet von Shanghai realisiert und damit seine Marktstellung als hochwertige Marke für Delegationsbau weiter gefestigt. Das Projekt ist eines der neu hinzugekommenen Delegationsbauprojekte von Greentown Management in diesem Zeitraum; Details wie die konkrete Investitionssumme und die Gebäudefläche wurden nicht veröffentlicht."
+    },
+    "2026-11-18-583560bf": {
+      "type": "Baubeginn",
+      "title": "Roche schließt Rohbau des Biopharma-Produktionsstandorts Shanghai ab",
+      "place": "Shanghai · Zhangjiang",
+      "amount": "2,04 Mrd. Yuan",
+      "summary": "Am 18. November wurde der Abschluss der Rohbauarbeiten für den Biopharma-Produktionsstandort von Roche in Shanghai bekannt gegeben; die Investition beträgt 2,04 Milliarden Yuan, die Fläche rund 53 Mu. Am selben Tag wurde in Shanghai das Exzellenzzentrum für frühe Arzneimittelentwicklung China eingerichtet, das Anfang 2027 in Betrieb gehen und in China erste Studien zur Verabreichung am Menschen sowie frühe klinische Studien durchführen soll. Nach vollständiger Inbetriebnahme des Standorts verkürzt sich die Zeit von der Produktion am globalen Hauptsitz bis zu den chinesischen Patienten drastisch von zwei bis drei Monaten."
     }
   }
 }

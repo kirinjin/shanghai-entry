@@ -74,7 +74,9 @@
     "中国证券报": "China Securities Journal",
     "QQNews": "QQNews",
     "紫牛新闻": "Ziniu News",
-    "大河财立方": "Dahe Cailifang"
+    "大河财立方": "Dahe Cailifang",
+    "科创板日报": "KeChuangBan Daily",
+    "网易新闻": "NetEase News"
   },
   "labels": {
     "place": "Ort",
@@ -595,6 +597,27 @@
       "place": "Neuer Bezirk Pudong · Führungszone",
       "amount": "20 Mrd. Yuan",
       "summary": "Die Shanghai Social Security Preferred Project Private Investment Fund Partnership (Limited Partnership) hat die Registrierung bei der AMAC abgeschlossen; Fondsmanager ist die Shanghai Guotou Xiandao Private Fund Management Co., Ltd., das Volumen beträgt 20 Mrd. Yuan. Der Nationale Sozialversicherungsfonds zeichnet 6 Mrd. Yuan (30 %), gemeinsam mit der Shanghai-Guotou-Gruppe, der Bank-of-Communications-Gruppe, der China-Life-Gruppe und dem Investitionszentrum der Führungszone Pudong; gefördert werden vorrangig die drei Leitindustrien integrierte Schaltkreise, Biomedizin und künstliche Intelligenz."
+    },
+    "2026-12-26-k3m8x2": {
+      "type": "Inbetriebnahme",
+      "title": "Changtan Harbour City startet Testbetrieb in Baoshan: 180.000 m² großes zollfreies Outlet-Zentrum",
+      "place": "Bezirk Baoshan · Ufer (Tourismus- und Feriengebiet des internationalen Kreuzfahrthafens Wusongkou)",
+      "amount": "",
+      "summary": "Am 26. Dezember nahm Changtan Harbour City den Testbetrieb am Ufer von Baoshan (Tourismus- und Feriengebiet des internationalen Kreuzfahrthafens Wusongkou) auf und veranstaltete am selben Abend die Beleuchtungszeremonie. Das Projekt mit einer Gesamtbaufläche von rund 180.000 Quadratmetern setzt auf „zollfrei + Outlet + Erlebnis“ und beherbergt den innerstädtischen Zollfreiladen von Zhongfu in Shanghai sowie das Outlet Fengye Xiaozhen; bestätigt sind Marken wie Adidas, Skechers, Bosideng und das Kino SFC Shangying. Betrieben wird es von der Shanghai Changtan Harbour City Commercial Co., Ltd.; mit Kuppel-Lichtshow und Kuppelkino positioniert es sich als Mikro-Urlaubsziel am Ufer im Norden Shanghais."
+    },
+    "2026-12-24-p7q4zt": {
+      "type": "Inbetriebnahme",
+      "title": "Globales Innovationszentrum für Consumer-Gehirn-Computer-Schnittstellen eröffnet in Changning",
+      "place": "Bezirk Changning · Hongqiao Shangcheng (Tongxie-Straße)",
+      "amount": "",
+      "summary": "Am 24. Dezember wurde in Hongqiao Shangcheng, Tongxie-Straße, Bezirk Changning, das von Yugou Zhihe (Shanghai) KI-Technologie GmbH geschaffene Globale Demonstrationszentrum für Innovation bei Consumer-Gehirn-Computer-Schnittstellen eröffnet. Es umfasst rund 500 Quadratmeter und erhielt von der Wissenschafts- und Technologievereinigung Changning die Auszeichnung „Kleines Museum für Gehirn-KI-Technologie“. Das Zentrum gliedert sich in fünf Bereiche – Bildung, Kultur und Unterhaltung, Gesundheit und Pflege, verkörperte Intelligenz sowie wissenschaftliche Forschung – und bietet über zwanzig Erlebnisangebote wie EEG-Messungen, Gedankeninteraktion und Lehrmittel für wissenschaftlich-technische Innovation; alle ausgestellten Geräte sind Standardprodukte, die verkauft oder vermietet werden können. Yugou Zhihe konzentriert sich auf Forschung, Entwicklung und Kommerzialisierung nicht-invasiver Gehirn-Computer-Schnittstellen, beschäftigt ein F&E-Team von über 50 Personen und plant für 2027 den Ausbau in Schulen, im Kultur- und Gesundheitstourismus sowie auf Auslandsmärkten."
+    },
+    "2026-12-23-w5h9nd": {
+      "type": "Inbetriebnahme",
+      "title": "Xinzhansu eröffnet KI-Forschungszentrum in Pudong, Shanghai",
+      "place": "Neuer Stadtbezirk Pudong",
+      "amount": "",
+      "summary": "Am 23. Dezember wurde in Pudong das KI-Forschungs- und Entwicklungszentrum von Xinzhansu in Shanghai eröffnet, das als wichtige Forschungsplattform des KI-Instituts von Xinzhansu dient. Xinzhansu konzentriert sich auf KI-nativen Speicher und hat eine Produktmatrix für „Speichern, Verbinden und Verwalten“ mit Enterprise-SSDs, PCIe-Retimer/Redriver-Verbindungschips sowie integrierten KI-Trainings- und Inferenzlösungen aufgebaut; dazu gehören Produkte wie die Inferenzbeschleunigungskarte AI90 für große Modelle und Gen6-SSDs. Das Zentrum wird zu KI-nativem Speicher, Speicher-Computing-Kooperation, Optimierung der Inferenz großer Modelle und intelligenten Agenten forschen; Li Changliang, ehemaliger Leiter des Instituts für Künstliche Intelligenz von Kingsoft, übernimmt die Leitung des KI-Instituts von Xinzhansu."
     }
   }
 }

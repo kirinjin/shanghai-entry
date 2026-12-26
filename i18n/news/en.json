@@ -74,7 +74,9 @@
     "中国证券报": "China Securities Journal",
     "QQNews": "QQNews",
     "紫牛新闻": "Ziniu News",
-    "大河财立方": "Dahe Cailifang"
+    "大河财立方": "Dahe Cailifang",
+    "科创板日报": "STAR Market Daily",
+    "网易新闻": "NetEase News"
   },
   "labels": {
     "place": "Location",
@@ -595,6 +597,27 @@
       "place": "Pudong New Area · Leading Zone",
       "amount": "RMB 20 billion",
       "summary": "Shanghai Social Security Preferred Project Private Investment Fund Partnership (Limited Partnership) has completed filing with AMAC, managed by Shanghai Guotou Xiandao Private Fund Management Co., Ltd., with a scale of RMB 20 billion. The National Social Security Fund subscribes RMB 6 billion (30%), co-funded by the Shanghai Guotou group, Bank of Communications group, China Life group and Pudong Leading Zone Investment Center, focusing on integrated circuits, biomedicine and artificial intelligence."
+    },
+    "2026-12-26-k3m8x2": {
+      "type": "Opening",
+      "title": "Changtan Harbour City opens in trial at Baoshan waterfront: 180,000 m² duty-free outlet complex",
+      "place": "Baoshan District · Waterfront (Wusongkou International Cruise Tourism Resort)",
+      "amount": "",
+      "summary": "On December 26, Changtan Harbour City began trial operations at the Baoshan waterfront (Wusongkou International Cruise Tourism Resort) and held a lighting ceremony that evening. With about 180,000 square meters of total floor area, the project centers on \"duty-free + outlet + experience\" and brings in Zhongfu's downtown Shanghai duty-free store and the Fengye Xiaozhen outlet, with confirmed brands including Adidas, Skechers, Bosideng and SFC Shangying Cinema. Operated by Shanghai Changtan Harbour City Commercial Co., Ltd., it features a dome light show and dome cinema and is positioned as an urban micro-vacation landmark on Shanghai's northern waterfront."
+    },
+    "2026-12-24-p7q4zt": {
+      "type": "Opening",
+      "title": "Global Consumer Brain-Computer Interface Innovation Demo Center Opens in Changning",
+      "place": "Changning District · Hongqiao Shangcheng (Tongxie Road)",
+      "amount": "",
+      "summary": "On December 24, the Global Consumer Brain-Computer Interface Innovation Demonstration Center, built by Yugou Zhihe (Shanghai) AI Technology Co., Ltd., opened at Hongqiao Shangcheng on Tongxie Road in Changning District. Covering about 500 square meters, it was awarded the title “Brain-Computer AI Science and Technology Mini Museum” by the Changning District Science and Technology Association. The center covers five areas—education, culture and entertainment, health and wellness, embodied intelligence, and scientific research—and offers more than 20 experience programs, including EEG assessment, thought-based interaction, and science innovation teaching aids; all displayed devices are standard products available for sale or rental. Yugou Zhihe focuses on R&D and industrialization of non-invasive brain-computer interfaces, has an R&D team of over 50 people, and plans in 2027 to advance school programs, cultural tourism and wellness, and overseas market expansion."
+    },
+    "2026-12-23-w5h9nd": {
+      "type": "Opening",
+      "title": "Xinzhansu opens Shanghai AI R&D center in Pudong",
+      "place": "Pudong New Area",
+      "amount": "",
+      "summary": "On December 23, Xinzhansu opened its Shanghai AI R&D Center in Pudong as a key R&D platform of the Xinzhansu AI Research Institute. Xinzhansu focuses on AI-native storage and has built a \"storage, connectivity and management\" product matrix covering enterprise SSDs, PCIe Retimer/Redriver connectivity chips and integrated AI training and inference solutions, including the AI90 large-model inference accelerator card and Gen6 SSD. The center will conduct research on AI-native storage, storage-computing collaboration, large-model inference optimization and agents; Li Changliang, former head of Kingsoft's AI Research Institute, has been appointed head of the Xinzhansu AI Research Institute."
     }
   }
 }

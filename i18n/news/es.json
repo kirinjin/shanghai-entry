@@ -74,7 +74,9 @@
     "中国证券报": "China Securities Journal",
     "QQNews": "QQNews",
     "紫牛新闻": "Ziniu News",
-    "大河财立方": "Dahe Cailifang"
+    "大河财立方": "Dahe Cailifang",
+    "科创板日报": "KeChuangBan Daily",
+    "网易新闻": "NetEase News"
   },
   "labels": {
     "place": "Ubicación",
@@ -595,6 +597,27 @@
       "place": "Distrito Nuevo de Pudong · Zona de Liderazgo",
       "amount": "20.000 millones de yuanes",
       "summary": "La sociedad de inversión privada Shanghai Social Security Preferred Project Private Investment Fund Partnership (Limited Partnership) ha completado su registro ante la AMAC, con Shanghai Guotou Xiandao Private Fund Management Co., Ltd. como gestor y un tamaño de 20.000 millones de yuanes. El Consejo Nacional de la Seguridad Social suscribe 6.000 millones de yuanes (30%), y el grupo Shanghai Guotou, el grupo Bank of Communications, el grupo China Life y el Centro de Inversión de la Zona de Liderazgo de Pudong cofinancian, apoyando prioritariamente las tres industrias pioneras: circuitos integrados, biomedicina e inteligencia artificial."
+    },
+    "2026-12-26-k3m8x2": {
+      "type": "Puesta en marcha",
+      "title": "Changtan Harbour City abre en pruebas en el frente ribereño de Baoshan: complejo outlet libre de impuestos de 180.000 m²",
+      "place": "Distrito de Baoshan · Frente ribereño (zona turística y vacacional del crucero internacional de Wusongkou)",
+      "amount": "",
+      "summary": "El 26 de diciembre, Changtan Harbour City inició su apertura en pruebas en el frente ribereño de Baoshan (zona turística y vacacional del crucero internacional de Wusongkou) y celebró esa noche la ceremonia de iluminación. El proyecto, con una superficie construida total de unos 180.000 metros cuadrados, se centra en «libre de impuestos + outlet + experiencia», e incorpora la tienda urbana libre de impuestos de Zhongfu en Shanghái y el outlet Fengye Xiaozhen, con marcas confirmadas como Adidas, Skechers, Bosideng y el cine SFC Shangying. Lo opera Shanghai Changtan Harbour City Commercial Co., Ltd. y cuenta con un espectáculo lumínico de cúpula y un cine de cúpula, posicionándose como referente de microvacaciones urbanas en el frente ribereño del norte de Shanghái."
+    },
+    "2026-12-24-p7q4zt": {
+      "type": "Puesta en marcha",
+      "title": "Centro mundial de innovación en interfaces cerebro-máquina de consumo abre en Changning",
+      "place": "Distrito de Changning · Hongqiao Shangcheng (calle Tongxie)",
+      "amount": "",
+      "summary": "El 24 de diciembre se inauguró en Hongqiao Shangcheng, calle Tongxie, distrito de Changning, el Centro Mundial de Demostración de Innovación en Interfaces Cerebro-Máquina de Consumo, creado por Yugou Zhihe (Shanghái) Tecnología de Inteligencia Artificial Co., Ltd., con una superficie de unos 500 metros cuadrados y reconocido por la Asociación de Ciencia y Tecnología de Changning como «Pequeño Museo de Ciencia y Tecnología de IA Cerebral». El centro abarca cinco áreas —educación, cultura y ocio, salud y bienestar, inteligencia encarnada e investigación científica— y ofrece más de veinte experiencias, como evaluación de ondas cerebrales, interacción por intención y material didáctico de innovación científica; todos los equipos expuestos son productos estándar disponibles para venta y alquiler. Yugou Zhihe se especializa en I+D y comercialización de interfaces cerebro-máquina no invasivas, cuenta con un equipo de I+D de más de 50 personas y planea para 2027 impulsar su entrada en escuelas, el turismo cultural y la salud, y la expansión a mercados internacionales."
+    },
+    "2026-12-23-w5h9nd": {
+      "type": "Puesta en marcha",
+      "title": "Xinzhansu inaugura en Pudong su centro de I+D de IA en Shanghái",
+      "place": "Nuevo Distrito de Pudong",
+      "amount": "",
+      "summary": "El 23 de diciembre se inauguró en Pudong el Centro de I+D de IA de Xinzhansu en Shanghái, como importante plataforma de investigación del Instituto de IA de Xinzhansu. Xinzhansu se centra en el almacenamiento nativo de IA y ha formado una matriz de productos de «almacenamiento, conexión y gestión» que incluye SSD empresariales, chips de conexión PCIe Retimer/Redriver y soluciones integradas de entrenamiento e inferencia de IA, con productos como la tarjeta aceleradora de inferencia para grandes modelos AI90 y el Gen6 SSD. El centro investigará en almacenamiento nativo de IA, sinergia entre almacenamiento y cómputo, optimización de inferencia de grandes modelos y agentes inteligentes; Li Changliang, exdirector del Instituto de Inteligencia Artificial de Kingsoft, asume la dirección del Instituto de IA de Xinzhansu."
     }
   }
 }

@@ -76,7 +76,8 @@
     "紫牛新闻": "Ziniu News",
     "大河财立方": "Dahe Cailifang",
     "科创板日报": "KeChuangBan Daily",
-    "网易新闻": "NetEase News"
+    "网易新闻": "NetEase News",
+    "上海宝山": "Shanghai Baoshan"
   },
   "labels": {
     "place": "Ubicación",
@@ -618,6 +619,13 @@
       "place": "Nuevo Distrito de Pudong",
       "amount": "",
       "summary": "El 23 de diciembre se inauguró en Pudong el Centro de I+D de IA de Xinzhansu en Shanghái, como importante plataforma de investigación del Instituto de IA de Xinzhansu. Xinzhansu se centra en el almacenamiento nativo de IA y ha formado una matriz de productos de «almacenamiento, conexión y gestión» que incluye SSD empresariales, chips de conexión PCIe Retimer/Redriver y soluciones integradas de entrenamiento e inferencia de IA, con productos como la tarjeta aceleradora de inferencia para grandes modelos AI90 y el Gen6 SSD. El centro investigará en almacenamiento nativo de IA, sinergia entre almacenamiento y cómputo, optimización de inferencia de grandes modelos y agentes inteligentes; Li Changliang, exdirector del Instituto de Inteligencia Artificial de Kingsoft, asume la dirección del Instituto de IA de Xinzhansu."
+    },
+    "2026-12-24-q75bog": {
+      "type": "Certificación",
+      "title": "Troax (Shanghái) es reconocida como sede regional de Asia-Pacífico",
+      "place": "Distrito de Baoshan",
+      "amount": "",
+      "summary": "Tras la certificación de la Comisión Municipal de Comercio de Shanghái, Troax (Shanghái) Safety Systems Co., Ltd., principal entidad operativa en China del grupo sueco Troax, ha sido reconocida como sede regional de una empresa multinacional (Asia-Pacífico), convirtiéndose en la primera sede regional de Asia-Pacífico de una multinacional en el distrito de Baoshan. La empresa se estableció en Baoshan en 2012 y ha conformado una estructura operativa de «sede en Shanghái + base de producción en Changshu + centro técnico en Ningbo», con un capital registrado acumulado en China de aproximadamente 23,9 millones de euros y una inversión operativa total superior a 300 millones de yuanes; tras la mejora, coordinará la toma de decisiones estratégicas, el control operativo, la I+D y la expansión de mercado de 7 filiales en 5 países de Asia-Pacífico."
     }
   }
 }

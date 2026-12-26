@@ -76,7 +76,8 @@
     "紫牛新闻": "Ziniu News",
     "大河财立方": "Dahe Cailifang",
     "科创板日报": "STAR Market Daily",
-    "网易新闻": "NetEase News"
+    "网易新闻": "NetEase News",
+    "上海宝山": "Shanghai Baoshan"
   },
   "labels": {
     "place": "Location",
@@ -618,6 +619,13 @@
       "place": "Pudong New Area",
       "amount": "",
       "summary": "On December 23, Xinzhansu opened its Shanghai AI R&D Center in Pudong as a key R&D platform of the Xinzhansu AI Research Institute. Xinzhansu focuses on AI-native storage and has built a \"storage, connectivity and management\" product matrix covering enterprise SSDs, PCIe Retimer/Redriver connectivity chips and integrated AI training and inference solutions, including the AI90 large-model inference accelerator card and Gen6 SSD. The center will conduct research on AI-native storage, storage-computing collaboration, large-model inference optimization and agents; Li Changliang, former head of Kingsoft's AI Research Institute, has been appointed head of the Xinzhansu AI Research Institute."
+    },
+    "2026-12-24-q75bog": {
+      "type": "Certification",
+      "title": "Troax (Shanghai) recognized as Asia-Pacific regional HQ",
+      "place": "Baoshan District",
+      "amount": "",
+      "summary": "Certified by the Shanghai Municipal Commission of Commerce, Troax (Shanghai) Safety Systems Co., Ltd., the core China operating entity of Sweden's Troax Group, has been recognized as a multinational regional headquarters (Asia-Pacific), becoming the first Asia-Pacific regional headquarters of a multinational in Baoshan District. Established in Baoshan in 2012, the company has built an operating structure of \"Shanghai HQ + Changshu production base + Ningbo technical center,\" with cumulative registered capital in China of about EUR 23.9 million and total operating investment exceeding RMB 300 million; after the upgrade, it will coordinate strategic decisions, operational control, R&D and market expansion for 7 subsidiaries in 5 Asia-Pacific countries."
     }
   }
 }

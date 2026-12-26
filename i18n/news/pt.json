@@ -76,7 +76,8 @@
     "紫牛新闻": "Ziniu News",
     "大河财立方": "Dahe Cailifang",
     "科创板日报": "KeChuangBan Daily",
-    "网易新闻": "NetEase News"
+    "网易新闻": "NetEase News",
+    "上海宝山": "Xangai Baoshan"
   },
   "labels": {
     "place": "Local",
@@ -618,6 +619,13 @@
       "place": "Novo Distrito de Pudong",
       "amount": "",
       "summary": "Em 23 de dezembro, foi inaugurado em Pudong o Centro de P&D de IA da Xinzhansu em Xangai, como importante plataforma de pesquisa do Instituto de IA da Xinzhansu. A Xinzhansu atua em armazenamento nativo de IA e formou uma matriz de produtos de «armazenamento, conexão e gestão» com SSDs corporativos, chips de conexão PCIe Retimer/Redriver e soluções integradas de treinamento e inferência de IA, lançando produtos como a placa aceleradora de inferência para grandes modelos AI90 e o Gen6 SSD. O centro desenvolverá pesquisas em armazenamento nativo de IA, sinergia entre armazenamento e computação, otimização de inferência de grandes modelos e agentes inteligentes; Li Changliang, ex-diretor do Instituto de Inteligência Artificial da Kingsoft, assume a presidência do Instituto de IA da Xinzhansu."
+    },
+    "2026-12-24-q75bog": {
+      "type": "Certificação",
+      "title": "Troax (Xangai) é reconhecida como sede regional da Ásia-Pacífico",
+      "place": "Distrito de Baoshan",
+      "amount": "",
+      "summary": "Após certificação da Comissão Municipal de Comércio de Xangai, a Troax (Xangai) Safety Systems Co., Ltd., principal entidade operacional na China do grupo sueco Troax, foi reconhecida como sede regional de empresa multinacional (Ásia-Pacífico), tornando-se a primeira sede regional da Ásia-Pacífico de uma multinacional no distrito de Baoshan. A empresa se estabeleceu em Baoshan em 2012 e formou uma estrutura operacional de «sede em Xangai + base de produção em Changshu + centro técnico em Ningbo», com capital registrado acumulado na China de aproximadamente 23,9 milhões de euros e investimento operacional total superior a 300 milhões de yuans; após a promoção, coordenará a tomada de decisões estratégicas, o controle operacional, a P&D e a expansão de mercado de 7 subsidiárias em 5 países da Ásia-Pacífico."
     }
   }
 }

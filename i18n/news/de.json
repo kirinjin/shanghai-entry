@@ -76,7 +76,8 @@
     "紫牛新闻": "Ziniu News",
     "大河财立方": "Dahe Cailifang",
     "科创板日报": "KeChuangBan Daily",
-    "网易新闻": "NetEase News"
+    "网易新闻": "NetEase News",
+    "上海宝山": "Shanghai Baoshan"
   },
   "labels": {
     "place": "Ort",
@@ -618,6 +619,13 @@
       "place": "Neuer Stadtbezirk Pudong",
       "amount": "",
       "summary": "Am 23. Dezember wurde in Pudong das KI-Forschungs- und Entwicklungszentrum von Xinzhansu in Shanghai eröffnet, das als wichtige Forschungsplattform des KI-Instituts von Xinzhansu dient. Xinzhansu konzentriert sich auf KI-nativen Speicher und hat eine Produktmatrix für „Speichern, Verbinden und Verwalten“ mit Enterprise-SSDs, PCIe-Retimer/Redriver-Verbindungschips sowie integrierten KI-Trainings- und Inferenzlösungen aufgebaut; dazu gehören Produkte wie die Inferenzbeschleunigungskarte AI90 für große Modelle und Gen6-SSDs. Das Zentrum wird zu KI-nativem Speicher, Speicher-Computing-Kooperation, Optimierung der Inferenz großer Modelle und intelligenten Agenten forschen; Li Changliang, ehemaliger Leiter des Instituts für Künstliche Intelligenz von Kingsoft, übernimmt die Leitung des KI-Instituts von Xinzhansu."
+    },
+    "2026-12-24-q75bog": {
+      "type": "Zertifizierung",
+      "title": "Troax (Shanghai) als Asien-Pazifik-Regionalzentrale anerkannt",
+      "place": "Bezirk Baoshan",
+      "amount": "",
+      "summary": "Nach Anerkennung durch die Handelskommission der Stadt Shanghai wurde die Troax (Shanghai) Safety Systems Co., Ltd., die zentrale operative Einheit der schwedischen Troax-Gruppe in China, als Regionalzentrale eines multinationalen Unternehmens (Asien-Pazifik) anerkannt und ist damit die erste Asien-Pazifik-Regionalzentrale eines multinationalen Unternehmens im Bezirk Baoshan. Das Unternehmen ließ sich 2012 in Baoshan nieder und hat eine Betriebsstruktur aus „Hauptsitz Shanghai + Produktionsbasis Changshu + Technikzentrum Ningbo“ aufgebaut; das kumulierte registrierte Kapital in China beträgt rund 23,9 Mio. Euro, die gesamten Betriebsinvestitionen übersteigen 300 Mio. Yuan. Nach der Aufwertung wird es die strategischen Entscheidungen, die operative Steuerung, Forschung und Entwicklung sowie die Markterschließung von 7 Tochtergesellschaften in 5 Ländern im Asien-Pazifik-Raum koordinieren."
     }
   }
 }

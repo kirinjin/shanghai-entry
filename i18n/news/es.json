@@ -73,7 +73,8 @@
     "同花顺财经": "Tonghuashun Finance",
     "中国证券报": "China Securities Journal",
     "QQNews": "QQNews",
-    "紫牛新闻": "Ziniu News"
+    "紫牛新闻": "Ziniu News",
+    "大河财立方": "Dahe Cailifang"
   },
   "labels": {
     "place": "Ubicación",
@@ -587,6 +588,13 @@
       "place": "Shanghái · Zhangjiang",
       "amount": "2.040 millones de yuanes",
       "summary": "El 18 de noviembre se anunció la finalización de las obras de la base de producción biofarmacéutica de Roche en Shanghái, con una inversión de 2.040 millones de yuanes y una superficie de unas 53 mu. Ese mismo día se estableció en Shanghái el Centro de Excelencia para el Desarrollo Temprano de Medicamentos de China, que abrirá a principios de 2027 para realizar en China los primeros ensayos de administración en humanos y estudios clínicos tempranos. Una vez que la base opere a plena capacidad, el tiempo desde la producción en la sede global hasta la llegada de los medicamentos a los pacientes chinos se reducirá drásticamente de 2 a 3 meses."
+    },
+    "2026-12-23-01ef4658": {
+      "type": "Instalación",
+      "title": "El fondo de proyectos preferentes de la seguridad social de Shanghái se registra y aterriza en Pudong",
+      "place": "Distrito Nuevo de Pudong · Zona de Liderazgo",
+      "amount": "20.000 millones de yuanes",
+      "summary": "La sociedad de inversión privada Shanghai Social Security Preferred Project Private Investment Fund Partnership (Limited Partnership) ha completado su registro ante la AMAC, con Shanghai Guotou Xiandao Private Fund Management Co., Ltd. como gestor y un tamaño de 20.000 millones de yuanes. El Consejo Nacional de la Seguridad Social suscribe 6.000 millones de yuanes (30%), y el grupo Shanghai Guotou, el grupo Bank of Communications, el grupo China Life y el Centro de Inversión de la Zona de Liderazgo de Pudong cofinancian, apoyando prioritariamente las tres industrias pioneras: circuitos integrados, biomedicina e inteligencia artificial."
     }
   }
 }

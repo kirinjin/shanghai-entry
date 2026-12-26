@@ -73,7 +73,8 @@
     "同花顺财经": "Tonghuashun Finance",
     "中国证券报": "China Securities Journal",
     "QQNews": "QQNews",
-    "紫牛新闻": "Ziniu News"
+    "紫牛新闻": "Ziniu News",
+    "大河财立方": "Dahe Cailifang"
   },
   "labels": {
     "place": "Ort",
@@ -587,6 +588,13 @@
       "place": "Shanghai · Zhangjiang",
       "amount": "2,04 Mrd. Yuan",
       "summary": "Am 18. November wurde der Abschluss der Rohbauarbeiten für den Biopharma-Produktionsstandort von Roche in Shanghai bekannt gegeben; die Investition beträgt 2,04 Milliarden Yuan, die Fläche rund 53 Mu. Am selben Tag wurde in Shanghai das Exzellenzzentrum für frühe Arzneimittelentwicklung China eingerichtet, das Anfang 2027 in Betrieb gehen und in China erste Studien zur Verabreichung am Menschen sowie frühe klinische Studien durchführen soll. Nach vollständiger Inbetriebnahme des Standorts verkürzt sich die Zeit von der Produktion am globalen Hauptsitz bis zu den chinesischen Patienten drastisch von zwei bis drei Monaten."
+    },
+    "2026-12-23-01ef4658": {
+      "type": "Ansiedlung",
+      "title": "Shanghaier Sozialversicherungs-Vorzugsfonds registriert und in Pudong gestartet",
+      "place": "Neuer Bezirk Pudong · Führungszone",
+      "amount": "20 Mrd. Yuan",
+      "summary": "Die Shanghai Social Security Preferred Project Private Investment Fund Partnership (Limited Partnership) hat die Registrierung bei der AMAC abgeschlossen; Fondsmanager ist die Shanghai Guotou Xiandao Private Fund Management Co., Ltd., das Volumen beträgt 20 Mrd. Yuan. Der Nationale Sozialversicherungsfonds zeichnet 6 Mrd. Yuan (30 %), gemeinsam mit der Shanghai-Guotou-Gruppe, der Bank-of-Communications-Gruppe, der China-Life-Gruppe und dem Investitionszentrum der Führungszone Pudong; gefördert werden vorrangig die drei Leitindustrien integrierte Schaltkreise, Biomedizin und künstliche Intelligenz."
     }
   }
 }

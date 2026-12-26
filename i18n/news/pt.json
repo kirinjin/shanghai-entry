@@ -73,7 +73,8 @@
     "同花顺财经": "Tonghuashun Finance",
     "中国证券报": "China Securities Journal",
     "QQNews": "QQNews",
-    "紫牛新闻": "Ziniu News"
+    "紫牛新闻": "Ziniu News",
+    "大河财立方": "Dahe Cailifang"
   },
   "labels": {
     "place": "Local",
@@ -587,6 +588,13 @@
       "place": "Xangai · Zhangjiang",
       "amount": "2,04 bilhões de yuans",
       "summary": "Em 18 de novembro, foi anunciada a conclusão das obras da base de produção biofarmacêutica da Roche em Xangai, com investimento de 2,04 bilhões de yuans e área de cerca de 53 mu. No mesmo dia, foi estabelecido em Xangai o Centro de Excelência para o Desenvolvimento Precoce de Medicamentos da China, que entrará em operação no início de 2027 para realizar na China os primeiros testes de administração em humanos e estudos clínicos iniciais. Após a operação plena da base, o tempo entre a produção na sede global e a chegada dos medicamentos aos pacientes chineses será drasticamente reduzido de 2 a 3 meses."
+    },
+    "2026-12-23-01ef4658": {
+      "type": "Instalação",
+      "title": "Fundo de projetos preferenciais da previdência social de Xangai é registrado e chega a Pudong",
+      "place": "Distrito Novo de Pudong · Zona de Liderança",
+      "amount": "20 bilhões de yuans",
+      "summary": "A sociedade de investimento privado Shanghai Social Security Preferred Project Private Investment Fund Partnership (Limited Partnership) concluiu seu registro na AMAC, com a Shanghai Guotou Xiandao Private Fund Management Co., Ltd. como gestora e tamanho de 20 bilhões de yuans. O Conselho Nacional de Seguridade Social subscreve 6 bilhões de yuans (30%), e o grupo Shanghai Guotou, o grupo Bank of Communications, o grupo China Life e o Centro de Investimento da Zona de Liderança de Pudong cofinanciam, apoiando prioritariamente as três indústrias pioneiras: circuitos integrados, biomedicina e inteligência artificial."
     }
   }
 }

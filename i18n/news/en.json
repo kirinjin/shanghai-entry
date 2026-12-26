@@ -73,7 +73,8 @@
     "同花顺财经": "Tonghuashun Finance",
     "中国证券报": "China Securities Journal",
     "QQNews": "QQNews",
-    "紫牛新闻": "Ziniu News"
+    "紫牛新闻": "Ziniu News",
+    "大河财立方": "Dahe Cailifang"
   },
   "labels": {
     "place": "Location",
@@ -587,6 +588,13 @@
       "place": "Shanghai · Zhangjiang",
       "amount": "RMB 2.04 billion",
       "summary": "On November 18, Roche announced the completion of construction for its Shanghai biopharma production base, representing an investment of RMB 2.04 billion and covering about 53 mu. On the same day, the China Center of Excellence for Early Drug Development was established in Shanghai and will open in early 2027 to conduct first-in-human dosing trials and early clinical research in China. Once fully operational, the base will sharply cut the time from production at the global headquarters to delivery to Chinese patients from 2–3 months."
+    },
+    "2026-12-23-01ef4658": {
+      "type": "Landing",
+      "title": "Shanghai social security preferred project fund completes filing, lands in Pudong",
+      "place": "Pudong New Area · Leading Zone",
+      "amount": "RMB 20 billion",
+      "summary": "Shanghai Social Security Preferred Project Private Investment Fund Partnership (Limited Partnership) has completed filing with AMAC, managed by Shanghai Guotou Xiandao Private Fund Management Co., Ltd., with a scale of RMB 20 billion. The National Social Security Fund subscribes RMB 6 billion (30%), co-funded by the Shanghai Guotou group, Bank of Communications group, China Life group and Pudong Leading Zone Investment Center, focusing on integrated circuits, biomedicine and artificial intelligence."
     }
   }
 }

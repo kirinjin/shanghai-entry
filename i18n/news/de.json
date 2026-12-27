@@ -77,7 +77,11 @@
     "大河财立方": "Dahe Cailifang",
     "科创板日报": "KeChuangBan Daily",
     "网易新闻": "NetEase News",
-    "上海宝山": "Shanghai Baoshan"
+    "上海宝山": "Shanghai Baoshan",
+    "上海证券报": "Shanghai Securities News",
+    "上海市土地交易市场": "Grundstückshandelsmarkt Shanghai",
+    "睿思网": "Ruisinet",
+    "中国电建上海电建": "PowerChina Shanghai Electric Power Construction"
   },
   "labels": {
     "place": "Ort",
@@ -626,6 +630,41 @@
       "place": "Bezirk Baoshan",
       "amount": "",
       "summary": "Nach Anerkennung durch die Handelskommission der Stadt Shanghai wurde die Troax (Shanghai) Safety Systems Co., Ltd., die zentrale operative Einheit der schwedischen Troax-Gruppe in China, als Regionalzentrale eines multinationalen Unternehmens (Asien-Pazifik) anerkannt und ist damit die erste Asien-Pazifik-Regionalzentrale eines multinationalen Unternehmens im Bezirk Baoshan. Das Unternehmen ließ sich 2012 in Baoshan nieder und hat eine Betriebsstruktur aus „Hauptsitz Shanghai + Produktionsbasis Changshu + Technikzentrum Ningbo“ aufgebaut; das kumulierte registrierte Kapital in China beträgt rund 23,9 Mio. Euro, die gesamten Betriebsinvestitionen übersteigen 300 Mio. Yuan. Nach der Aufwertung wird es die strategischen Entscheidungen, die operative Steuerung, Forschung und Entwicklung sowie die Markterschließung von 7 Tochtergesellschaften in 5 Ländern im Asien-Pazifik-Raum koordinieren."
+    },
+    "2026-12-27-xiwhqa": {
+      "type": "Ansiedlung",
+      "title": "Haisco plant in Zhangjiang ein internationales F&E- und Innovationszentrum für 1,1 Mrd. Yuan",
+      "place": "Bezirk Pudong · Zhangjiang (Zhangheng Road)",
+      "amount": "1,1 Mrd. Yuan",
+      "summary": "Am 27. Dezember gab Haisco (002653) bekannt, dass der Vorstand am 25. Dezember den Vorschlag zum Immobilienerwerb genehmigt hat. Das Unternehmen beabsichtigt, mit Eigenmitteln und Bankkrediten von höchstens 1,1 Mrd. Yuan das gesamte Gebäude A2 in der Zhangheng Road 1986, Gasse 12-15, Bezirk Pudong, im Wege der maßgeschneiderten Errichtung und Übertragung zu erwerben; die Bruttogeschossfläche beträgt rund 33.000 Quadratmeter, die geplante Nutzung ist Forschungs- und Designfläche. Die Immobilie soll als internationales F&E- und Innovationszentrum von Haisco positioniert werden und der frühen Entdeckung innovativer Arzneimittel, der CMC-Prozessentwicklung, der Pilotmaßstabsvergrößerung und der globalen Geschäftsentwicklung dienen; die Fertigstellungsmeldung des Projekts ist für März 2027 vorgesehen. Vertragspartner ist die staatlich kontrollierte Shanghai Quancheng Development and Construction Co., Ltd., an der Shanghai Real Estate (Group), Shanghai Building Materials (Group) und Zhangjiang Group jeweils 55 %, 30 % und 15 % halten."
+    },
+    "2026-12-24-2rkbbi": {
+      "type": "Grundstückskauf",
+      "title": "Shanghai Renben Tianjun Automotive Bearing erwirbt Industriegrundstück in Pujiang, Minhang, für 94,81 Mio. Yuan",
+      "place": "Bezirk Minhang · Pujiang",
+      "amount": "94,81 Mio. Yuan",
+      "summary": "Am 24. Dezember erwarb die Shanghai Renben Tianjun Automotive Bearing Co., Ltd. das Grundstück 20-08 der Einheit MHP0-1321 im Bezirk Minhang (Pujiang Town Gong-390) für 94,81 Mio. Yuan; der Veräußerungsvertrag wurde am selben Tag unterzeichnet. Das Grundstück liegt im Gebiet zwischen dem Fluss Liansheng und der Straße Lianheng, hat eine Fläche von 56.427,28 Quadratmetern, die Nutzung ist Industriegrundstück der Klasse I, die Branchenklassifikation ist Herstellung von allgemeinen Geräten, die Veräußerungsdauer beträgt 50 Jahre und die maximale Grundflächenzahl 2,3. Gemäß Vertrag wird das Grundstück im März 2027 übergeben, der Baubeginn erfolgt im März 2028 und die Fertigstellung im September 2029."
+    },
+    "2026-12-24-266d1d96": {
+      "type": "Enthüllung",
+      "title": "Marinehospital 905 wird Standort Changning des Changzheng-Krankenhauses Shanghai",
+      "place": "Bezirk Changning · Platanenviertel der Huashan-Straße",
+      "amount": "",
+      "summary": "Am 24. Dezember wurde das Marinehospital 905, das im Platanenviertel der Huashan-Straße in Changning verwurzelt ist, offiziell als Standort Changning des Changzheng-Krankenhauses Shanghai eingeweiht; damit entsteht für das Changzheng-Krankenhaus eine koordinierte Entwicklung in den drei Bezirken Huangpu, Pudong und Changning. Der Standort bündelt Fachressourcen und richtet zehn spezialisierte Krankheitszentren ein, darunter ein Zentrum für die ganzheitliche Diagnostik und Therapie von kolorektalen und Beckentumoren sowie ein Zentrum für medikamenten- und toxisch bedingte Leberschäden; zudem wurde ein strategischer Beirat mit 23 Experten als Think-Tank-Berater berufen."
+    },
+    "2026-12-23-q3ylbl": {
+      "type": "Baubeginn",
+      "title": "Rohbau von 130.000 m² auf Grundstück A4B-01 im Vorbereich des Osthubs Shanghai Ost abgeschlossen",
+      "place": "Bezirk Pudong · Osthub (Vorbereich des Bahnhofs Shanghai Ost)",
+      "amount": "",
+      "summary": "Am 23. Dezember wurde der Neubau auf dem Grundstück A4B-01 im Vorbereich des Osthubs Shanghai Ost, der von der Shanghai Construction Group First Construction Group als Generalunternehmer errichtet wird, vollständig fertiggestellt. Die Gesamtgeschossfläche beträgt rund 130.700 Quadratmeter und umfasst fünf achtgeschossige Bürogebäude, eine gleichzeitig errichtete Tiefgarage mit zwei Untergeschossen sowie eine Bahnhofsvorplatz-Passage mit einer Verbindungsbrücke zur Planstraße Drei. Nach Fertigstellung wird das Projekt die städtischen Funktionen im Vorbereich des Bahnhofs Shanghai Ost weiter verbessern."
+    },
+    "2026-12-23-4g1qsf": {
+      "type": "Produktionsstart",
+      "title": "96-MW-Agrivoltaikprojekt in Miaozhen, Chongming, erreicht Volllastanschluss",
+      "place": "Bezirk Chongming · Miaozhen",
+      "amount": "",
+      "summary": "Am 23. Dezember fand die Netzanschlussfeier des von Shanghai Electric Power Construction errichteten Agrivoltaikprojekts in Miaozhen, Chongming, statt, das die volle Einspeisekapazität erreichte. Das Projekt befindet sich auf dem Nebenbetriebshof Jiangkou in Miaozhen, Bezirk Chongming, und nutzt rund 1600 Mu Aquakulturfläche für die Installation von Photovoltaikanlagen; die installierte Leistung auf der Gleichstromseite beträgt 96,00438 MW, mit 27 Photovoltaik-Erzeugungseinheiten, 148.800 bifazialen Doppelglasmodulen mit 645 W sowie einer neu errichteten 110-kV-Umspannstation. Nach Inbetriebnahme wird eine jährliche Stromerzeugung von rund 106 Mio. kWh, eine jährliche Einsparung von rund 31.800 Tonnen Steinkohleeinheiten und eine CO2-Reduktion von rund 87.200 Tonnen erwartet."
     }
   }
 }

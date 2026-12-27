@@ -77,7 +77,11 @@
     "大河财立方": "Dahe Cailifang",
     "科创板日报": "KeChuangBan Daily",
     "网易新闻": "NetEase News",
-    "上海宝山": "Shanghai Baoshan"
+    "上海宝山": "Shanghai Baoshan",
+    "上海证券报": "Shanghai Securities News",
+    "上海市土地交易市场": "Mercado de Transacciones de Tierras de Shanghái",
+    "睿思网": "Ruisinet",
+    "中国电建上海电建": "PowerChina Shanghai Electric Power Construction"
   },
   "labels": {
     "place": "Ubicación",
@@ -626,6 +630,41 @@
       "place": "Distrito de Baoshan",
       "amount": "",
       "summary": "Tras la certificación de la Comisión Municipal de Comercio de Shanghái, Troax (Shanghái) Safety Systems Co., Ltd., principal entidad operativa en China del grupo sueco Troax, ha sido reconocida como sede regional de una empresa multinacional (Asia-Pacífico), convirtiéndose en la primera sede regional de Asia-Pacífico de una multinacional en el distrito de Baoshan. La empresa se estableció en Baoshan en 2012 y ha conformado una estructura operativa de «sede en Shanghái + base de producción en Changshu + centro técnico en Ningbo», con un capital registrado acumulado en China de aproximadamente 23,9 millones de euros y una inversión operativa total superior a 300 millones de yuanes; tras la mejora, coordinará la toma de decisiones estratégicas, el control operativo, la I+D y la expansión de mercado de 7 filiales en 5 países de Asia-Pacífico."
+    },
+    "2026-12-27-xiwhqa": {
+      "type": "Instalación",
+      "title": "Haisco planea construir en Zhangjiang un centro internacional de I+D e innovación por 1.100 millones de yuanes",
+      "place": "Distrito de Pudong · Zhangjiang (Zhangheng Road)",
+      "amount": "1.100 millones de yuanes",
+      "summary": "El 27 de diciembre, Haisco (002653) anunció que su consejo de administración aprobó el 25 de diciembre la propuesta de compra de un inmueble. La compañía prevé adquirir, mediante fondos propios y préstamos bancarios por un importe no superior a 1.100 millones de yuanes, el edificio completo A2 situado en el n.º 12-15 del callejón 1986 de Zhangheng Road, distrito de Pudong, mediante la modalidad de construcción a medida y cesión, con una superficie construida de aproximadamente 33.000 metros cuadrados y uso planificado de suelo para investigación científica y diseño. El inmueble se posicionará como el centro internacional de I+D e innovación de Haisco, destinado al descubrimiento temprano de fármacos innovadores, al desarrollo de procesos CMC, al escalado piloto y a la expansión comercial global; se prevé que el proyecto obtenga el registro de finalización de obra en marzo de 2027. La contraparte es Shanghai Quancheng Development and Construction Co., Ltd., de control estatal, participada en un 55 %, 30 % y 15 % por Shanghai Real Estate (Group), Shanghai Building Materials (Group) y Zhangjiang Group, respectivamente."
+    },
+    "2026-12-24-2rkbbi": {
+      "type": "Compra de terreno",
+      "title": "Shanghai Renben Tianjun Automotive Bearing adquiere suelo industrial en Pujiang, Minhang, por 94,81 millones de yuanes",
+      "place": "Distrito de Minhang · Pujiang",
+      "amount": "94,81 millones de yuanes",
+      "summary": "El 24 de diciembre, Shanghai Renben Tianjun Automotive Bearing Co., Ltd. adquirió por 94,81 millones de yuanes la parcela 20-08 de la unidad MHP0-1321 del distrito de Minhang (Pujiang Town Gong-390), con contrato de cesión firmado el mismo día. La parcela está situada en la zona delimitada por el río Liansheng y la carretera Lianheng, con una superficie de 56.427,28 metros cuadrados, uso industrial de primera clase, clasificación sectorial de fabricación de equipos generales, plazo de cesión de 50 años y coeficiente de edificabilidad máximo de 2,3. Según lo pactado, la parcela se entregará en marzo de 2027, las obras comenzarán en marzo de 2028 y finalizarán en septiembre de 2029."
+    },
+    "2026-12-24-266d1d96": {
+      "type": "Desvelamiento",
+      "title": "El Hospital Naval 905 se incorpora como sede de Changning del Hospital Changzheng de Shanghái",
+      "place": "Distrito de Changning · Barrio de plátanos de la calle Huashan",
+      "amount": "",
+      "summary": "El 24 de diciembre, el Hospital Naval 905, arraigado en el barrio de plátanos de la calle Huashan, en Changning, quedó oficialmente inaugurado como sede de Changning del Hospital Changzheng de Shanghái, con lo que este último configura un desarrollo coordinado en los distritos de Huangpu, Pudong y Changning. La sede integra recursos de especialidades y se centra en crear diez centros especializados, entre ellos el de diagnóstico y tratamiento integral de ciclo completo de tumores colorrectales y pélvicos y el de lesiones hepáticas de origen farmacológico y tóxico, además de constituir un comité de asesoramiento estratégico con 23 expertos como consejeros de think tank."
+    },
+    "2026-12-23-q3ylbl": {
+      "type": "Inicio de obras",
+      "title": "Culminan la estructura de 130.000 m² en la parcela A4B-01 del área frente a la Estación de Shanghái Este del Hub Oriental",
+      "place": "Distrito de Pudong · Hub Oriental (área frente a la Estación de Shanghái Este)",
+      "amount": "",
+      "summary": "El 23 de diciembre, la nueva construcción de la parcela A4B-01 del área frente a la Estación de Shanghái Este del Hub Oriental, ejecutada como contratista general por Shanghai Construction Group First Construction Group, alcanzó la culminación total de su estructura. La superficie construida total es de unos 130.700 metros cuadrados e incluye cinco edificios de oficinas de ocho plantas, un garaje auxiliar de dos sótanos construido en paralelo y una pasarela frente a la estación con un puente de conexión hacia la Carretera Planificada Tres. Una vez finalizado, el proyecto mejorará aún más las funciones urbanas del área frente a la Estación de Shanghái Este."
+    },
+    "2026-12-23-4g1qsf": {
+      "type": "Inicio de producción",
+      "title": "El proyecto fotovoltaico agrivoltaico de 96 MW de Miaozhen, Chongming, conecta a plena capacidad",
+      "place": "Distrito de Chongming · Miaozhen",
+      "amount": "",
+      "summary": "El 23 de diciembre se celebró la ceremonia de conexión del proyecto agrivoltaico de Miaozhen, Chongming, construido por Shanghai Electric Power Construction, que alcanzó la generación conectada a plena capacidad. El proyecto se ubica en la granja auxiliar de Jiangkou, Miaozhen, distrito de Chongming, y utiliza unos 1600 mu de superficie de acuicultura para instalar paneles fotovoltaicos; cuenta con una capacidad instalada en el lado de corriente continua de 96,00438 MW, 27 unidades de generación fotovoltaica, 148.800 módulos bifaciales de doble vidrio de 645 W y una nueva subestación elevadora de 110 kV. Tras su puesta en marcha, se prevé una generación anual de unos 106 millones de kWh, un ahorro anual de unas 31.800 toneladas de carbón estándar y una reducción de unas 87.200 toneladas de CO2."
     }
   }
 }

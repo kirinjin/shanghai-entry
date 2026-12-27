@@ -77,7 +77,11 @@
     "大河财立方": "Dahe Cailifang",
     "科创板日报": "KeChuangBan Daily",
     "网易新闻": "NetEase News",
-    "上海宝山": "Xangai Baoshan"
+    "上海宝山": "Xangai Baoshan",
+    "上海证券报": "Shanghai Securities News",
+    "上海市土地交易市场": "Mercado de Transações de Terras de Xangai",
+    "睿思网": "Ruisinet",
+    "中国电建上海电建": "PowerChina Shanghai Electric Power Construction"
   },
   "labels": {
     "place": "Local",
@@ -626,6 +630,41 @@
       "place": "Distrito de Baoshan",
       "amount": "",
       "summary": "Após certificação da Comissão Municipal de Comércio de Xangai, a Troax (Xangai) Safety Systems Co., Ltd., principal entidade operacional na China do grupo sueco Troax, foi reconhecida como sede regional de empresa multinacional (Ásia-Pacífico), tornando-se a primeira sede regional da Ásia-Pacífico de uma multinacional no distrito de Baoshan. A empresa se estabeleceu em Baoshan em 2012 e formou uma estrutura operacional de «sede em Xangai + base de produção em Changshu + centro técnico em Ningbo», com capital registrado acumulado na China de aproximadamente 23,9 milhões de euros e investimento operacional total superior a 300 milhões de yuans; após a promoção, coordenará a tomada de decisões estratégicas, o controle operacional, a P&D e a expansão de mercado de 7 subsidiárias em 5 países da Ásia-Pacífico."
+    },
+    "2026-12-27-xiwhqa": {
+      "type": "Instalação",
+      "title": "Haisco planeja construir em Zhangjiang centro internacional de P&D e inovação por 1,1 bilhão de yuans",
+      "place": "Distrito de Pudong · Zhangjiang (Zhangheng Road)",
+      "amount": "1,1 bilhão de yuans",
+      "summary": "Em 27 de dezembro, a Haisco (002653) anunciou que seu conselho de administração aprovou, em 25 de dezembro, a proposta de compra de imóvel. A empresa pretende adquirir, com recursos próprios e empréstimos bancários de até 1,1 bilhão de yuans, o edifício A2 completo localizado no nº 12-15 do Beco 1986 da Zhangheng Road, distrito de Pudong, por meio de construção sob medida e cessão, com área construída de aproximadamente 33 mil metros quadrados e uso planejado de solo para pesquisa científica e design. O imóvel será posicionado como o centro internacional de P&D e inovação da Haisco, destinado à descoberta precoce de medicamentos inovadores, ao desenvolvimento de processos CMC, à ampliação em escala piloto e à expansão comercial global; a conclusão e o registro do projeto estão previstos para março de 2027. A contraparte é a Shanghai Quancheng Development and Construction Co., Ltd., de controle estatal, com participação de 55%, 30% e 15% da Shanghai Real Estate (Group), Shanghai Building Materials (Group) e Zhangjiang Group, respectivamente."
+    },
+    "2026-12-24-2rkbbi": {
+      "type": "Compra de terreno",
+      "title": "Shanghai Renben Tianjun Automotive Bearing arremata terreno industrial em Pujiang, Minhang, por 94,81 milhões de yuans",
+      "place": "Distrito de Minhang · Pujiang",
+      "amount": "94,81 milhões de yuans",
+      "summary": "Em 24 de dezembro, a Shanghai Renben Tianjun Automotive Bearing Co., Ltd. arrematou por 94,81 milhões de yuans o lote 20-08 da unidade MHP0-1321 do distrito de Minhang (Pujiang Town Gong-390), com contrato de cessão assinado no mesmo dia. O lote está localizado na área delimitada pelo rio Liansheng e pela estrada Lianheng, com área de 56.427,28 metros quadrados, uso industrial de primeira classe, classificação setorial de fabricação de equipamentos gerais, prazo de cessão de 50 anos e coeficiente de aproveitamento máximo de 2,3. Conforme o contrato, o lote será entregue em março de 2027, as obras começarão em março de 2028 e serão concluídas em setembro de 2029."
+    },
+    "2026-12-24-266d1d96": {
+      "type": "Descerramento",
+      "title": "Hospital Naval 905 passa a ser a unidade Changning do Hospital Changzheng de Xangai",
+      "place": "Distrito de Changning · Bairro dos plátanos da rua Huashan",
+      "amount": "",
+      "summary": "Em 24 de dezembro, o Hospital Naval 905, enraizado no bairro dos plátanos da rua Huashan, em Changning, foi oficialmente inaugurado como unidade Changning do Hospital Changzheng de Xangai, que passa assim a contar com um desenvolvimento coordenado nos distritos de Huangpu, Pudong e Changning. A unidade integra recursos de especialidades e prioriza a criação de dez centros especializados, entre eles o de diagnóstico e tratamento integral de ciclo completo de tumores colorretais e pélvicos e o de lesões hepáticas de origem medicamentosa e tóxica, além de constituir um comitê de assessoramento estratégico com 23 especialistas como consultores de think tank."
+    },
+    "2026-12-23-q3ylbl": {
+      "type": "Início das obras",
+      "title": "Concluída a estrutura de 130 mil m² no lote A4B-01 da área em frente à Estação Xangai Leste do Hub Oriental",
+      "place": "Distrito de Pudong · Hub Oriental (área em frente à Estação Xangai Leste)",
+      "amount": "",
+      "summary": "Em 23 de dezembro, a nova obra do lote A4B-01 da área em frente à Estação Xangai Leste do Hub Oriental, executada como contratada geral pelo Shanghai Construction Group First Construction Group, atingiu a conclusão total da estrutura. A área construída total é de cerca de 130,7 mil metros quadrados e inclui cinco edifícios de escritórios de oito pavimentos, garagem auxiliar de dois subsolos construída simultaneamente e uma passarela em frente à estação com ponte de ligação para a Estrada Planejada Três. Após a conclusão, o projeto aprimorará ainda mais as funções urbanas da área em frente à Estação Xangai Leste."
+    },
+    "2026-12-23-4g1qsf": {
+      "type": "Início da produção",
+      "title": "Projeto fotovoltaico agrivoltaico de 96 MW em Miaozhen, Chongming, conecta em plena capacidade",
+      "place": "Distrito de Chongming · Miaozhen",
+      "amount": "",
+      "summary": "Em 23 de dezembro, foi realizada a cerimônia de conexão do projeto agrivoltaico de Miaozhen, Chongming, construído pela Shanghai Electric Power Construction, que alcançou a geração conectada em plena capacidade. O projeto está localizado na granja auxiliar de Jiangkou, Miaozhen, distrito de Chongming, e utiliza cerca de 1600 mu de área de aquicultura para instalar painéis fotovoltaicos; possui capacidade instalada no lado de corrente contínua de 96,00438 MW, 27 unidades de geração fotovoltaica, 148.800 módulos bifaciais de vidro duplo de 645 W e uma nova subestação elevadora de 110 kV. Após a entrada em operação, estima-se geração anual de cerca de 106 milhões de kWh, economia anual de cerca de 31.800 toneladas de carvão-padrão e redução de cerca de 87.200 toneladas de CO2."
     }
   }
 }

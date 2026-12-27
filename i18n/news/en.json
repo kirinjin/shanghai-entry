@@ -77,7 +77,11 @@
     "大河财立方": "Dahe Cailifang",
     "科创板日报": "STAR Market Daily",
     "网易新闻": "NetEase News",
-    "上海宝山": "Shanghai Baoshan"
+    "上海宝山": "Shanghai Baoshan",
+    "上海证券报": "Shanghai Securities News",
+    "上海市土地交易市场": "Shanghai Land Transaction Market",
+    "睿思网": "Ruisinet",
+    "中国电建上海电建": "PowerChina Shanghai Electric Power Construction"
   },
   "labels": {
     "place": "Location",
@@ -626,6 +630,41 @@
       "place": "Baoshan District",
       "amount": "",
       "summary": "Certified by the Shanghai Municipal Commission of Commerce, Troax (Shanghai) Safety Systems Co., Ltd., the core China operating entity of Sweden's Troax Group, has been recognized as a multinational regional headquarters (Asia-Pacific), becoming the first Asia-Pacific regional headquarters of a multinational in Baoshan District. Established in Baoshan in 2012, the company has built an operating structure of \"Shanghai HQ + Changshu production base + Ningbo technical center,\" with cumulative registered capital in China of about EUR 23.9 million and total operating investment exceeding RMB 300 million; after the upgrade, it will coordinate strategic decisions, operational control, R&D and market expansion for 7 subsidiaries in 5 Asia-Pacific countries."
+    },
+    "2026-12-27-xiwhqa": {
+      "type": "Landing",
+      "title": "Haisco to build international R&D innovation center in Zhangjiang for RMB 1.1 billion",
+      "place": "Pudong New Area · Zhangjiang (Zhangheng Road)",
+      "amount": "RMB 1.1 billion",
+      "summary": "On December 27, Haisco (002653) announced that its board approved a property purchase proposal on December 25. The company plans to acquire the entire Building A2 at No. 12-15, Lane 1986, Zhangheng Road, Pudong New Area, through build-to-suit transfer using own funds and bank loans of no more than RMB 1.1 billion; the gross floor area is about 33,000 square meters, with planned use as research and design land. The property will be positioned as Haisco's international R&D innovation center for early discovery of innovative drugs, CMC process development, pilot-scale scale-up and global business development, with completion filing expected in March 2027. The counterparty is state-controlled Shanghai Quancheng Development and Construction Co., Ltd., held 55%, 30% and 15% by Shanghai Real Estate (Group), Shanghai Building Materials (Group) and Zhangjiang Group, respectively."
+    },
+    "2026-12-24-2rkbbi": {
+      "type": "Land acquisition",
+      "title": "Shanghai Renben Tianjun Automotive Bearing wins Minhang Pujiang industrial land for RMB 94.81 million",
+      "place": "Minhang District · Pujiang Town",
+      "amount": "RMB 94.81 million",
+      "summary": "On December 24, Shanghai Renben Tianjun Automotive Bearing Co., Ltd. acquired Plot 20-08 of Unit MHP0-1321 in Minhang District (Pujiang Town Gong-390) for RMB 94.81 million, with the transfer contract signed the same day. The plot is located in the area enclosed by Liansheng River and Lianheng Road, with a land area of 56,427.28 square meters, Class I industrial use, general equipment manufacturing industry classification, a 50-year transfer term and a maximum floor area ratio of 2.3. Per the transfer agreement, the land will be delivered in March 2027, construction will start in March 2028 and completion is scheduled for September 2029."
+    },
+    "2026-12-24-266d1d96": {
+      "type": "Unveiling",
+      "title": "Naval Hospital 905 Opens as Changning Campus of Shanghai Changzheng Hospital",
+      "place": "Changning District · Huashan Road Plane-Tree Neighborhood",
+      "amount": "",
+      "summary": "On December 24, Naval Hospital 905, rooted in the plane-tree neighborhood of Huashan Road in Changning, was officially inaugurated as the Changning Campus of Shanghai Changzheng Hospital, giving the hospital a coordinated three-district footprint across Huangpu, Pudong and Changning. The campus integrates specialty resources and focuses on building ten specialized disease centers, including a full-cycle comprehensive center for colorectal and pelvic tumors and a center for drug- and toxin-induced liver injury, and has formed a strategic advisory committee with 23 experts as think-tank advisors."
+    },
+    "2026-12-23-q3ylbl": {
+      "type": "Construction start",
+      "title": "130,000 m² topped out at Plot A4B-01 in front of Shanghai East Station, Oriental Hub",
+      "place": "Pudong New Area · Oriental Hub (area in front of Shanghai East Station)",
+      "amount": "",
+      "summary": "On December 23, the new construction at Plot A4B-01 in the area in front of Shanghai East Station of the Oriental Hub, built by Shanghai Construction Group First Construction Group as general contractor, was fully topped out. The total floor area is about 130,700 square meters, comprising five eight-story office buildings, a two-level underground parking garage built in parallel, and a station-front deck with a connecting bridge to Planned Road No. 3. Once completed, the project will further improve urban functions in the area in front of Shanghai East Station."
+    },
+    "2026-12-23-4g1qsf": {
+      "type": "Production start",
+      "title": "96 MW agrivoltaic project in Miaozhen, Chongming, reaches full-capacity grid connection",
+      "place": "Chongming District · Miaozhen",
+      "amount": "",
+      "summary": "On December 23, the grid connection ceremony was held for the Miaozhen, Chongming agrivoltaic project built by Shanghai Electric Power Construction, achieving full-capacity grid-connected generation. Located at the Jiangkou auxiliary farm in Miaozhen, Chongming District, the project uses about 1,600 mu of aquaculture water surface for photovoltaic arrays, with 96.00438 MW of DC-side installed capacity, 27 PV generation units, 148,800 bifacial double-glass modules of 645 W, and a new 110 kV step-up substation. Once operational, it is expected to generate about 106 million kWh annually, saving about 31,800 tonnes of standard coal and cutting CO2 emissions by about 87,200 tonnes per year."
     }
   }
 }

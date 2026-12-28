@@ -81,7 +81,8 @@
     "上海证券报": "Shanghai Securities News",
     "上海市土地交易市场": "Grundstückshandelsmarkt Shanghai",
     "睿思网": "Ruisinet",
-    "中国电建上海电建": "PowerChina Shanghai Electric Power Construction"
+    "中国电建上海电建": "PowerChina Shanghai Electric Power Construction",
+    "上海土地市场": "Shanghaier Grundstücksmarkt"
   },
   "labels": {
     "place": "Ort",
@@ -672,6 +673,20 @@
       "place": "Bezirk Pudong · Pudong",
       "amount": "",
       "summary": "Am 25. Dezember wurde in Pudong das von der Landwirtschafts- und Landentwicklungsbehörde der Provinz Hainan organisierte Offline-Auswahlzentrum „Hainan Fresh“ in Shanghai eröffnet. Es vereint Markenpräsentation, Produktauswahl, Vertriebskanalkontakte, Konsumerlebnis und Lieferketten-Services und präsentiert typische Meeresfrüchte, Tropenfrüchte, Fleisch und Geflügel, Tee sowie verarbeitete Lebensmittel aus Hainan; zudem werden Produktions- und Vertriebskontakte mit Gastronomie-, Supermarkt-, E-Commerce- und Lieferkettenunternehmen in Shanghai geknüpft."
+    },
+    "2026-12-27-s6k3va": {
+      "type": "Vertragsunterzeichnung",
+      "title": "Erste Unternehmen unterzeichnen Einzug in die SaS-Innovationsgemeinschaft Jing'an",
+      "place": "Bezirk Jing'an · Jiangning Road (SaS-Innovationsgemeinschaft)",
+      "amount": "",
+      "summary": "Am 27. Dezember fand in der SaS-Innovationsgemeinschaft Jing'an (Jiangning Road 588) die Ostchina-Veranstaltung des Tiefenbeobachtungsberichts 2027 der CAICT und die Veranstaltung zum gemeinsamen Aufbau des KI-Innovationsökosystems Jing'an statt, bei der die ersten ansässigen Unternehmen – Yuanxing Shuzhi, Zhenming Technology, Shencai Online und Lujian Information – ihre Einzugsvereinbarungen unterzeichneten. Die SaS-Innovationsgemeinschaft (Service as Software, Dienstleistung als Software) wird vom Investitionszentrum Jing'an operativ betrieben, konzentriert sich auf die tiefe Integration von künstlicher Intelligenz und professionellen Dienstleistungen und hat bereits rund 30 Aktivitäten wie die „SaS-Akademie“ und FDE-Praxisschulungen regelmäßig durchgeführt. Die Unterzeichnung der ersten Unternehmen markiert den Übergang der Gemeinschaft von der Infrastrukturentwicklung und Ressourceneinführung in eine neue Phase der Unternehmensansiedlung und Ökosystembetreibung; am selben Tag eröffnete Jing'an das erste städtische Förderzentrum für KI-Anwendungsszenarien und veröffentlichte die „Landkarte intelligenter nativer Anwendungsszenarien 2026“ sowie die ersten 10 SaS-Praxisbeispiele."
+    },
+    "2026-12-24-ng5t7w": {
+      "type": "Grundstückskauf",
+      "title": "CNPC-Institut für neue Materialien ersteigert Forschungsgrundstück in Lingang für 49,41 Mio. Yuan",
+      "place": "Bezirk Pudong · Neues Gebiet Lingang",
+      "amount": "49,41 Mio. Yuan",
+      "summary": "Am 24. Dezember veröffentlichte der Shanghaier Grundstücksmarkt die Bekanntmachung des Ergebnisses der Veräußerung des staatlichen Baulandnutzungsrechts Nr. 107/2026 (Hu Gao Zi), wonach die PetroChina (Shanghai) New Materials Research Institute Co., Ltd. das Grundstück I03-01 der Einheit PDC1-0401 im Neuen Gebiet Lingang der Freihandelszone für 49,41 Mio. Yuan ersteigert hat. Das Grundstück liegt im Neuen Gebiet Lingang, grenzt im Osten an die Straße NS 7, im Süden an die Straße EW 5, im Westen an die Straße NS 4 und im Norden an die Straße EW 4, hat eine Fläche von 0,023359 Quadratkilometern (rund 23.400 Quadratmeter), ist für Forschung und Design bestimmt und hat eine Veräußerungsdauer von 50 Jahren. Das Ergebnis wurde am 24. Dezember veröffentlicht und im Register für öffentliche Ressourcentransaktionen beurkundet."
     }
   }
 }

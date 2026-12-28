@@ -81,7 +81,8 @@
     "上海证券报": "Shanghai Securities News",
     "上海市土地交易市场": "Mercado de Transacciones de Tierras de Shanghái",
     "睿思网": "Ruisinet",
-    "中国电建上海电建": "PowerChina Shanghai Electric Power Construction"
+    "中国电建上海电建": "PowerChina Shanghai Electric Power Construction",
+    "上海土地市场": "Mercado de Tierras de Shanghái"
   },
   "labels": {
     "place": "Ubicación",
@@ -672,6 +673,20 @@
       "place": "Distrito de Pudong · Pudong",
       "amount": "",
       "summary": "El 25 de diciembre se inauguró en Pudong el centro de selección presencial de «Hainan Fresh» en Shanghái, organizado por el Departamento de Agricultura y Asuntos Rurales de la provincia de Hainan. Integra exhibición de marcas, selección de productos, conexión de canales, experiencia de consumo y servicios de cadena de suministro, y muestra productos acuáticos, frutas tropicales, carnes y aves, té y alimentos procesados característicos de Hainan, además de impulsar la conexión entre producción y venta con empresas de restauración, supermercados, comercio electrónico y cadena de suministro de Shanghái."
+    },
+    "2026-12-27-s6k3va": {
+      "type": "Firma",
+      "title": "Primeras empresas firman su entrada en la comunidad de innovación SaS de Jing'an",
+      "place": "Distrito de Jing'an · Jiangning Road (comunidad de innovación SaS)",
+      "amount": "",
+      "summary": "El 27 de diciembre se celebró en la comunidad de innovación SaS de Jing'an (n.º 588 de Jiangning Road) la sede de la región Este del Informe de Observación Profunda 2027 de la CAICT y el evento de construcción conjunta del ecosistema de innovación en IA de Jing'an, donde las primeras empresas residentes —Yuanxing Shuzhi, Zhenming Technology, Shencai Online y Lujian Information— firmaron sus acuerdos de entrada. La comunidad de innovación SaS (Service as Software, servicio como software), operada de forma material por el Centro de Inversión de Jing'an, se centra en la integración profunda de la inteligencia artificial y los servicios profesionales, y ya ha celebrado de forma habitual cerca de 30 actividades como la «Academia SaS» y la formación práctica FDE. La firma de las primeras empresas marca el paso de la comunidad de la construcción de instalaciones y la incorporación de recursos a una nueva etapa de concentración empresarial y operación del ecosistema; ese mismo día Jing'an inauguró el primer centro municipal de promoción de escenarios de aplicación de IA y presentó el «Mapa de escenarios de aplicación nativa inteligente 2026» y los primeros 10 casos prácticos de SaS."
+    },
+    "2026-12-24-ng5t7w": {
+      "type": "Compra de terreno",
+      "title": "El Instituto de Nuevos Materiales de CNPC adjudica por 49,41 millones de yuanes un suelo de I+D en Lingang",
+      "place": "Distrito de Pudong · Nueva Área de Lingang",
+      "amount": "49,41 millones de yuanes",
+      "summary": "El 24 de diciembre, el mercado de suelo de Shanghái publicó el anuncio de resultado de la cesión del derecho de uso de suelo estatal n.º 107 de 2026 (Hu Gao Zi), mediante el cual PetroChina (Shanghái) New Materials Research Institute Co., Ltd. adjudicó por 49,41 millones de yuanes la parcela I03-01 de la unidad PDC1-0401 de la Nueva Área de Lingang de la Zona de Libre Comercio. La parcela está situada en la Nueva Área de Lingang, limita al este con la carretera NS 7, al sur con la carretera EW 5, al oeste con la carretera NS 4 y al norte con la carretera EW 4, tiene una superficie de 0,023359 kilómetros cuadrados (unos 23.400 metros cuadrados), uso de suelo para investigación y diseño y un plazo de cesión de 50 años. El resultado se publicó el 24 de diciembre y se completó su registro en la plataforma de transacciones de recursos públicos."
     }
   }
 }

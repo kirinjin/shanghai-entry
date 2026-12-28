@@ -81,7 +81,8 @@
     "上海证券报": "Shanghai Securities News",
     "上海市土地交易市场": "Shanghai Land Transaction Market",
     "睿思网": "Ruisinet",
-    "中国电建上海电建": "PowerChina Shanghai Electric Power Construction"
+    "中国电建上海电建": "PowerChina Shanghai Electric Power Construction",
+    "上海土地市场": "Shanghai Land Market"
   },
   "labels": {
     "place": "Location",
@@ -672,6 +673,20 @@
       "place": "Pudong New Area · Pudong",
       "amount": "",
       "summary": "On December 25, the Hainan Fresh offline selection center in Shanghai, hosted by the Hainan Provincial Department of Agriculture and Rural Affairs, opened in Pudong. It integrates brand display, product selection, channel matching, consumer experience and supply chain services, showcasing Hainan's specialty aquatic products, tropical fruits, livestock and poultry, tea and processed foods, and facilitating production-sales matching with Shanghai catering, supermarket, e-commerce and supply chain companies."
+    },
+    "2026-12-27-s6k3va": {
+      "type": "Signing",
+      "title": "First companies sign on to Jing'an SaS Innovation Community",
+      "place": "Jing'an District · Jiangning Road (SaS Innovation Community)",
+      "amount": "",
+      "summary": "On December 27, the East China session of the 2027 CAICT In-depth Observation Report and the Jing'an AI Innovation Ecosystem Co-building Event were held at the SaS Innovation Community in Jing'an District (588 Jiangning Road), where the first resident companies—Yuanxing Shuzhi, Zhenming Technology, Shencai Online and Lujian Information—signed move-in agreements. The SaS (Service as Software) Innovation Community, operated as a physical entity by the Jing'an Investment Center, focuses on deep integration of AI and professional services and has regularly held nearly 30 activities such as the \"SaS Academy\" and FDE practical training. The signing marks the community's transition from facility construction and resource introduction to a new stage of enterprise clustering and ecosystem operation; the same day, Jing'an unveiled the city's first AI application scenario promotion center and released the 2026 Intelligent Native Application Scenario Map and the first 10 SaS practice cases."
+    },
+    "2026-12-24-ng5t7w": {
+      "type": "Land acquisition",
+      "title": "CNPC New Materials Institute wins Lingang R&D land for RMB 49.41 million",
+      "place": "Pudong New Area · Lingang New Area",
+      "amount": "RMB 49.41 million",
+      "summary": "On December 24, the Shanghai land market published the result notice for the transfer of state-owned construction land use rights No. 107 of 2026 (Hu Gao Zi), under which PetroChina (Shanghai) New Materials Research Institute Co., Ltd. won plot I03-01 in unit PDC1-0401 of the Lingang New Area of the Free Trade Zone for RMB 49.41 million. The plot is located in the Lingang New Area, bounded by NS 7 Road to the east, EW 5 Road to the south, NS 4 Road to the west and EW 4 Road to the north, with a land area of 0.023359 square kilometers (about 23,400 square meters), designated for research and design use, with a 50-year transfer term. The result was published on December 24 and recorded on the public resources trading platform."
     }
   }
 }

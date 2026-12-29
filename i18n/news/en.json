@@ -82,7 +82,8 @@
     "上海市土地交易市场": "Shanghai Land Transaction Market",
     "睿思网": "Ruisinet",
     "中国电建上海电建": "PowerChina Shanghai Electric Power Construction",
-    "上海土地市场": "Shanghai Land Market"
+    "上海土地市场": "Shanghai Land Market",
+    "雪球": "Xueqiu"
   },
   "labels": {
     "place": "Location",
@@ -687,6 +688,27 @@
       "place": "Pudong New Area · Lingang New Area",
       "amount": "RMB 49.41 million",
       "summary": "On December 24, the Shanghai land market published the result notice for the transfer of state-owned construction land use rights No. 107 of 2026 (Hu Gao Zi), under which PetroChina (Shanghai) New Materials Research Institute Co., Ltd. won plot I03-01 in unit PDC1-0401 of the Lingang New Area of the Free Trade Zone for RMB 49.41 million. The plot is located in the Lingang New Area, bounded by NS 7 Road to the east, EW 5 Road to the south, NS 4 Road to the west and EW 4 Road to the north, with a land area of 0.023359 square kilometers (about 23,400 square meters), designated for research and design use, with a 50-year transfer term. The result was published on December 24 and recorded on the public resources trading platform."
+    },
+    "2026-12-28-e20f4cd8": {
+      "type": "Construction start",
+      "title": "Construction starts on Jiamin Line north extension, invested by Shanghai Shentie",
+      "place": "Citywide · Loutang, Jiading",
+      "amount": "",
+      "summary": "On December 28, construction began on the north extension of the Jiamin Line of Shanghai's suburban rail network, built by Shanghai Shentie Investment Co., Ltd. The roughly 9.8 km route runs from the under-construction Chengbei Road Station to the Shanghai-Jiangsu provincial border along Shengzhu Road and Shengxin North Road, passes through Loutang Town and includes three stations: Huiwang East Road, Baoqian Highway and Beihe Highway; trains are designed for 160 km/h, and the line will connect to the Taicang pilot section of Jiangsu's Su-Xi-Chang intercity railway upon completion."
+    },
+    "2026-12-28-24775bd4": {
+      "type": "Signing",
+      "title": "Zhang Qiang Varicose Vein Center signs for Shanghai Tower",
+      "place": "Pudong New Area · Lujiazui",
+      "amount": "",
+      "summary": "On December 28, 2026, the cooperation agreement for the Zhang Qiang Varicose Vein Center (Shanghai Tower) was signed. Leveraging the medical platform of Shanghai Zhongkang Clinic and supported by the international vein specialist team of Zhang Qiang Doctors Group, the project provides CHIVA-centered specialized diagnosis and treatment for varicose veins, focusing on urban Shanghai patients and inbound international medical visitors to build a model medical tourism project for varicose vein care in Shanghai that complements the varicose vein center at New Hongqiao International Medical Center."
+    },
+    "2026-12-16-028baf51": {
+      "type": "Signing",
+      "title": "Gaoge Office Space signs Shanghai Jiuguang Center shared-office project",
+      "place": "Jing'an District · Daning",
+      "amount": "First-phase area: over 4,200 square meters",
+      "summary": "On December 16, 2026, Gaoge Office Space signed an agreement with Lifestyle China Group to jointly develop Shanghai Jiuguang Center · Gaoge Office Space, with Cushman & Wakefield as channel advisor. Located at No. 2188 Gonghexin Road in the core Daning commercial area of Jing'an District, the first phase covers over 4,200 square meters and is expected to launch in March 2027, offering small and medium-sized, fully fitted and flexible office products for businesses."
     }
   }
 }

@@ -82,7 +82,8 @@
     "上海市土地交易市场": "Grundstückshandelsmarkt Shanghai",
     "睿思网": "Ruisinet",
     "中国电建上海电建": "PowerChina Shanghai Electric Power Construction",
-    "上海土地市场": "Shanghaier Grundstücksmarkt"
+    "上海土地市场": "Shanghaier Grundstücksmarkt",
+    "雪球": "Xueqiu"
   },
   "labels": {
     "place": "Ort",
@@ -687,6 +688,27 @@
       "place": "Bezirk Pudong · Neues Gebiet Lingang",
       "amount": "49,41 Mio. Yuan",
       "summary": "Am 24. Dezember veröffentlichte der Shanghaier Grundstücksmarkt die Bekanntmachung des Ergebnisses der Veräußerung des staatlichen Baulandnutzungsrechts Nr. 107/2026 (Hu Gao Zi), wonach die PetroChina (Shanghai) New Materials Research Institute Co., Ltd. das Grundstück I03-01 der Einheit PDC1-0401 im Neuen Gebiet Lingang der Freihandelszone für 49,41 Mio. Yuan ersteigert hat. Das Grundstück liegt im Neuen Gebiet Lingang, grenzt im Osten an die Straße NS 7, im Süden an die Straße EW 5, im Westen an die Straße NS 4 und im Norden an die Straße EW 4, hat eine Fläche von 0,023359 Quadratkilometern (rund 23.400 Quadratmeter), ist für Forschung und Design bestimmt und hat eine Veräußerungsdauer von 50 Jahren. Das Ergebnis wurde am 24. Dezember veröffentlicht und im Register für öffentliche Ressourcentransaktionen beurkundet."
+    },
+    "2026-12-28-e20f4cd8": {
+      "type": "Baubeginn",
+      "title": "Baubeginn für die Nordverlängerung der Linie Jiamin durch Shanghai Shentie",
+      "place": "Gesamtstadt · Loutang, Jiading",
+      "amount": "",
+      "summary": "Am 28. Dezember begann der Bau der Nordverlängerung der Linie Jiamin des Vorortbahnsystems von Shanghai, ausgeführt von der Shanghai Shentie Investment Co., Ltd. Die Strecke verläuft von der im Bau befindlichen Station Chengbei Road bis zur Provinzgrenze zwischen Shanghai und Jiangsu, ist rund 9,8 km lang, folgt der Shengzhu Road und der Shengxin North Road, durchquert die Gemeinde Loutang und umfasst drei Stationen: Huiwang East Road, Baoqian Highway und Beihe Highway; die Züge sind für 160 km/h ausgelegt, und nach Fertigstellung erfolgt der Anschluss an den Pilotabschnitt Taicang der Intercity-Bahn Su-Xi-Chang in Jiangsu."
+    },
+    "2026-12-28-24775bd4": {
+      "type": "Vertragsunterzeichnung",
+      "title": "Zhang Qiang Krampfaderzentrum unterzeichnet Vertrag für Shanghai Tower",
+      "place": "Bezirk Pudong · Lujiazui",
+      "amount": "",
+      "summary": "Am 28. Dezember 2026 wurde der Kooperationsvertrag für das Projekt Zhang Qiang Krampfaderzentrum (Shanghai Tower) unterzeichnet. Das Projekt nutzt die medizinische Plattform der Klinik Zhongkang Shanghai und wird vom internationalen Venenspezialistenteam der Zhang Qiang Ärztegruppe unterstützt, das eine auf CHIVA ausgerichtete spezialisierte Diagnostik und Behandlung von Krampfadern anbietet. Der Schwerpunkt liegt auf Patienten im Stadtgebiet von Shanghai sowie auf internationalen Medizintouristen und zielt darauf ab, ein Modellprojekt für medizinischen Tourismus bei Krampfadern in Shanghai zu schaffen, das den Standort des Krampfaderzentrums im Internationalen Medizinzentrum Neues Hongqiao räumlich ergänzt."
+    },
+    "2026-12-16-028baf51": {
+      "type": "Vertragsunterzeichnung",
+      "title": "Gaoge Office Space unterzeichnet mit Shanghai Jiuguang Center Projekt für geteilte Büros",
+      "place": "Bezirk Jing'an · Daning",
+      "amount": "Fläche der ersten Phase: mehr als 4.200 Quadratmeter",
+      "summary": "Am 16. Dezember 2026 unterzeichnete Gaoge Office Space einen Vertrag mit der Lifestyle China Group, um gemeinsam das Shanghai Jiuguang Center · Gaoge Office Space zu entwickeln; Cushman & Wakefield fungiert als Kanalberater. Das Projekt befindet sich im Kernhandelsbezirk Daning im Bezirk Jing'an, Gonghexin Road 2188, die erste Phase umfasst mehr als 4.200 Quadratmeter und soll im März 2027 eröffnet werden; angeboten werden flexible Büroprodukte mit kleinen und mittleren Flächen und schlüsselfertiger Ausstattung für Unternehmen."
     }
   }
 }

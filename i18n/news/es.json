@@ -82,7 +82,8 @@
     "上海市土地交易市场": "Mercado de Transacciones de Tierras de Shanghái",
     "睿思网": "Ruisinet",
     "中国电建上海电建": "PowerChina Shanghai Electric Power Construction",
-    "上海土地市场": "Mercado de Tierras de Shanghái"
+    "上海土地市场": "Mercado de Tierras de Shanghái",
+    "雪球": "Xueqiu"
   },
   "labels": {
     "place": "Ubicación",
@@ -687,6 +688,27 @@
       "place": "Distrito de Pudong · Nueva Área de Lingang",
       "amount": "49,41 millones de yuanes",
       "summary": "El 24 de diciembre, el mercado de suelo de Shanghái publicó el anuncio de resultado de la cesión del derecho de uso de suelo estatal n.º 107 de 2026 (Hu Gao Zi), mediante el cual PetroChina (Shanghái) New Materials Research Institute Co., Ltd. adjudicó por 49,41 millones de yuanes la parcela I03-01 de la unidad PDC1-0401 de la Nueva Área de Lingang de la Zona de Libre Comercio. La parcela está situada en la Nueva Área de Lingang, limita al este con la carretera NS 7, al sur con la carretera EW 5, al oeste con la carretera NS 4 y al norte con la carretera EW 4, tiene una superficie de 0,023359 kilómetros cuadrados (unos 23.400 metros cuadrados), uso de suelo para investigación y diseño y un plazo de cesión de 50 años. El resultado se publicó el 24 de diciembre y se completó su registro en la plataforma de transacciones de recursos públicos."
+    },
+    "2026-12-28-e20f4cd8": {
+      "type": "Inicio de obras",
+      "title": "Comienza la construcción de la extensión norte de la línea Jiamin, invertida por Shanghai Shentie",
+      "place": "Toda la ciudad · Loutang, Jiading",
+      "amount": "",
+      "summary": "El 28 de diciembre comenzó la construcción de la extensión norte de la línea Jiamin del ferrocarril suburbano de Shanghái, a cargo de Shanghai Shentie Investment Co., Ltd. La obra va desde la estación Chengbei Road, en construcción, hasta el límite provincial entre Shanghái y Jiangsu, con unos 9,8 km de longitud por Shengzhu Road y Shengxin North Road, atraviesa el municipio de Loutang y contará con tres estaciones: Huiwang East Road, Baoqian Highway y Beihe Highway; los trenes tendrán una velocidad de diseño de 160 km/h y, una vez terminada, conectará con el tramo pionero de Taicang del ferrocarril interurbano Su-Xi-Chang de Jiangsu."
+    },
+    "2026-12-28-24775bd4": {
+      "type": "Firma",
+      "title": "El Centro de Varices Zhang Qiang firma su instalación en la Torre de Shanghái",
+      "place": "Distrito de Pudong · Lujiazui",
+      "amount": "",
+      "summary": "El 28 de diciembre de 2026 se firmó el acuerdo del proyecto de colaboración del Centro de Varices Zhang Qiang (Torre de Shanghái). El proyecto se apoya en la plataforma médica de la Clínica Zhongkang de Shanghái y cuenta con el respaldo del equipo internacional de especialistas en venas del Grupo Médico Zhang Qiang, que ofrece diagnóstico y tratamiento especializado de varices con CHIVA como núcleo, atendiendo principalmente a pacientes del área urbana de Shanghái y a visitantes médicos internacionales, para crear un proyecto modelo de turismo médico especializado en varices en Shanghái que complementa territorialmente al Centro de Varices del Centro Médico Internacional de Nuevo Hongqiao."
+    },
+    "2026-12-16-028baf51": {
+      "type": "Firma",
+      "title": "Gaoge Office Space firma con Shanghai Jiuguang Center un proyecto de oficinas compartidas",
+      "place": "Distrito de Jing'an · Daning",
+      "amount": "Superficie de la primera fase: más de 4.200 metros cuadrados",
+      "summary": "El 16 de diciembre de 2026, Gaoge Office Space firmó un acuerdo con el Grupo Lifestyle China para desarrollar conjuntamente Shanghai Jiuguang Center · Gaoge Office Space, con Cushman & Wakefield como asesor de canales. El proyecto se ubica en el núcleo comercial de Daning, distrito de Jing'an, en el n.º 2188 de Gonghexin Road; la primera fase cuenta con más de 4.200 metros cuadrados y está prevista para marzo de 2027, con productos de oficina de superficie pequeña y mediana, entrega con acabados y flexibilidad para empresas."
     }
   }
 }

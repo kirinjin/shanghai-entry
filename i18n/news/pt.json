@@ -84,7 +84,8 @@
     "中国电建上海电建": "PowerChina Shanghai Electric Power Construction",
     "上海土地市场": "Mercado de Terras de Xangai",
     "雪球": "Xueqiu",
-    "中国日报网": "China Daily"
+    "中国日报网": "China Daily",
+    "中国能建投资公司": "China Energy Engineering Investment Corporation"
   },
   "labels": {
     "place": "Local",
@@ -724,6 +725,34 @@
       "place": "Distrito de Pudong · Zona Piloto de Livre Comércio",
       "amount": "Capital registrado: 100 milhões de yuans",
       "summary": "Em 28 de dezembro, foi inaugurada a Shanghai Pudong Anju Construction and Development Co., Ltd., com 100% de participação do Pufa Group, capital registrado de 100 milhões de yuans e posicionada como plataforma especializada de gestão de habitação garantida do distrito de Pudong. A empresa está registrada no nº 1229 da Dongxiu Road, Zona Piloto de Livre Comércio da China (Xangai), e seu objeto social abrange a construção, o arrendamento e a gestão de habitação pública para aluguel na cidade."
+    },
+    "2026-12-30-g7k2m9": {
+      "type": "Início da produção",
+      "title": "Primeiro projeto de conexão direta de energia verde de Xangai entra em operação em Chongming",
+      "place": "Distrito de Chongming",
+      "amount": "",
+      "summary": "Em 30 de dezembro, o projeto de conexão direta de energia verde eólica Guanhua Chongming, construído pela Shanghai Guanhua Stainless Steel Products Co., Ltd., concluiu sua conexão à rede e se tornou o primeiro projeto de conexão direta de energia verde de Xangai. A capacidade instalada eólica é de 16,68 megawatts e adota o modelo de conexão direta de energia verde com conexão à rede para usuário único; estima-se uma geração anual de cerca de 40 milhões de quilowatts-hora e uma redução anual de emissões de dióxido de carbono de cerca de 21,2 mil toneladas. Após a entrada em operação, cerca de 60% da energia eólica poderá ser consumida diretamente nos processos produtivos da empresa, e o excedente injetado na rede para comercialização ainda poderá gerar receita anual próxima de 10 milhões de yuans."
+    },
+    "2026-12-29-r4t8wx": {
+      "type": "Início da produção",
+      "title": "China Energy Engineering conecta à rede projeto fotovoltaico de 100 MW em Chongming",
+      "place": "Distrito de Chongming · Zhongxing",
+      "amount": "",
+      "summary": "Em 29 de dezembro, o projeto fotovoltaico de Chongming da China Energy Engineering Investment Corporation iniciou a geração conectada à rede, sendo o primeiro projeto de energia renovável da empresa em Xangai. Localizado no município de Zhongxing, distrito de Chongming, tem capacidade instalada no lado de corrente contínua de 100 MW e uma nova subestação elevadora de 110 kV, construído no modelo de complementaridade pesca-fotovoltaica «geração sobre a água, aquicultura sob a água» com aproveitamento de tanques de caranguejos locais. A geração média anual é de cerca de 108 milhões de kWh, com economia anual de cerca de 35.100 toneladas de carvão-padrão e redução de cerca de 84.900 toneladas de CO2."
+    },
+    "2026-12-28-d6n3pq": {
+      "type": "Início das obras",
+      "title": "Centro Internacional de Inovação Médica de Xangai tem estrutura concluída em Xuhui",
+      "place": "Distrito de Xuhui · Xietu Road",
+      "amount": "",
+      "summary": "Em 28 de dezembro, foi concluída a estrutura principal do Centro Nacional de Medicina — Centro Internacional de Inovação Médica de Xangai e das obras de melhoria funcional do estacionamento de ônibus da Xietu Road, executadas pela Shanghai Construction Group Wujian. A área construída total das duas obras é de cerca de 175 mil metros quadrados, dos quais o centro de inovação ocupa 89,6 mil metros quadrados, com 26 pavimentos acima do solo e 3 subsolos, e altura de 120 metros. O centro é parte importante da construção do Centro Nacional de Medicina integral do Hospital Zhongshan, afiliado à Universidade Fudan, e prevê 500 leitos de pesquisa, com foco na convergência médico-engenharia, tecnologias de ponta de diagnóstico e tratamento clínico, pesquisa clínica de doenças graves e construção de hospitais inteligentes, com meta de entrada em operação no final de outubro de 2027."
+    },
+    "2026-12-28-7e7f354e": {
+      "type": "Início das obras",
+      "title": "Começa a obra do Parque de Inovação Médica de Hongqiao da Universidade de Fudan; 1ª fase fica pronta até o fim de 2030",
+      "place": "Distrito Comercial Central Internacional de Hongqiao · Hongqiao",
+      "amount": "Ocupa cerca de 384 mu",
+      "summary": "O projeto do Parque de Inovação Médica de Hongqiao da Universidade de Fudan teve início no dia 28. A primeira fase construirá inicialmente três blocos — plataformas de pesquisa e públicas, apoio ao ensino e serviços complementares —, com 10 projetos iniciados simultaneamente e conclusão preliminar prevista para o fim de 2030. O parque ocupa cerca de 384 mu e tem área construída planejada total de aproximadamente 707 mil metros quadrados, com foco em inovação em ciência e tecnologia médica, incubação da indústria biomédica e transformação de recursos clínicos."
     }
   }
 }

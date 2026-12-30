@@ -84,7 +84,8 @@
     "中国电建上海电建": "PowerChina Shanghai Electric Power Construction",
     "上海土地市场": "Shanghaier Grundstücksmarkt",
     "雪球": "Xueqiu",
-    "中国日报网": "China Daily"
+    "中国日报网": "China Daily",
+    "中国能建投资公司": "China Energy Engineering Investment Corporation"
   },
   "labels": {
     "place": "Ort",
@@ -724,6 +725,34 @@
       "place": "Bezirk Pudong · Pilot-Freihandelszone",
       "amount": "Stammkapital: 100 Mio. RMB",
       "summary": "Am 28. Dezember wurde die Shanghai Pudong Anju Construction and Development Co., Ltd. gegründet. Die Pufa Group hält 100 % der Anteile, das Stammkapital beträgt 100 Mio. RMB, und das Unternehmen positioniert sich als spezialisierte Betreiberplattform für Wohnraumförderung im Bezirk Pudong. Die Gesellschaft ist in der Dongxiu Road 1229, Pilot-Freihandelszone China (Shanghai), registriert; ihr Geschäftsbereich umfasst Bau, Vermietung und Verwaltung öffentlicher Mietwohnungen in der Stadt."
+    },
+    "2026-12-30-g7k2m9": {
+      "type": "Produktionsstart",
+      "title": "Shanghais erstes Direktanbindungsprojekt für Grünstrom geht in Chongming ans Netz",
+      "place": "Bezirk Chongming",
+      "amount": "",
+      "summary": "Am 30. Dezember wurde das von Shanghai Guanhua Stainless Steel Products Co., Ltd. errichtete Windkraft-Grünstrom-Direktanbindungsprojekt Guanhua Chongming ans Netz angeschlossen und ist damit Shanghais erstes realisiertes Grünstrom-Direktanbindungsprojekt. Die installierte Windkraftleistung beträgt 16,68 Megawatt; das Projekt nutzt ein netzgekoppeltes Grünstrom-Direktanbindungsmodell für einen einzigen Nutzer. Die jährliche Stromerzeugung wird auf etwa 40 Millionen Kilowattstunden geschätzt, wodurch jährlich rund 21.200 Tonnen Kohlendioxidemissionen eingespart werden können. Nach Inbetriebnahme können etwa 60 % des Windstroms direkt in den Produktionsprozessen des Unternehmens verbraucht werden; der überschüssige Strom, der ins Netz eingespeist und gehandelt wird, kann zudem jährlich Einnahmen von nahezu 10 Millionen Yuan erbringen."
+    },
+    "2026-12-29-r4t8wx": {
+      "type": "Produktionsstart",
+      "title": "China Energy Engineering: 100-MW-Fotovoltaik-Fischprojekt in Chongming am Netz",
+      "place": "Bezirk Chongming · Zhongxing",
+      "amount": "",
+      "summary": "Am 29. Dezember nahm das Fotovoltaikprojekt Chongming der China Energy Engineering Investment Corporation den netzgekoppelten Betrieb auf; es ist das erste Projekt für erneuerbare Energien des Unternehmens in Shanghai. Das Projekt in der Gemeinde Zhongxing, Bezirk Chongming, hat eine installierte Leistung von 100 MW auf der Gleichstromseite und eine neu errichtete 110-kV-Umspannstation und wurde nach dem Modell der Fisch-Fotovoltaik-Komplementarität „Stromerzeugung über dem Wasser, Aquakultur unter dem Wasser“ unter Nutzung lokaler Krabbenbecken errichtet. Die durchschnittliche Jahreserzeugung beträgt rund 108 Mio. kWh; jährlich werden etwa 35.100 Tonnen Steinkohleeinheiten eingespart und rund 84.900 Tonnen CO2 reduziert."
+    },
+    "2026-12-28-d6n3pq": {
+      "type": "Baubeginn",
+      "title": "Shanghai International Medical Innovation Center in Xuhui strukturell fertiggestellt",
+      "place": "Bezirk Xuhui · Xietu Road",
+      "amount": "",
+      "summary": "Am 28. Dezember wurde die Hauptstruktur des Nationalen Medizinzentrums — Shanghai International Medical Innovation Center sowie der Funktionsverbesserung des Busparkplatzes an der Xietu Road fertiggestellt; die Bauausführung lag bei Shanghai Construction Group Wujian. Die Gesamtgeschossfläche beider Projekte beträgt rund 175.000 Quadratmeter, davon entfallen 89.600 Quadratmeter auf das Innovationszentrum mit 26 oberirdischen und 3 unterirdischen Geschossen sowie einer Gebäudehöhe von 120 Metern. Das Zentrum ist ein wichtiger Bestandteil des Aufbaus des integrierten Nationalen Medizinzentrums des Zhongshan-Krankenhauses der Fudan-Universität, plant 500 Forschungsbetten und konzentriert sich auf Medizin-Engineering-Konvergenz, klinische Spitzentechnologien, klinische Forschung zu schweren Erkrankungen und den Aufbau intelligenter Krankenhäuser; die Inbetriebnahme ist für Ende Oktober 2027 geplant."
+    },
+    "2026-12-28-7e7f354e": {
+      "type": "Baubeginn",
+      "title": "Baubeginn für den Medizin-Innovationspark Hongqiao der Fudan-Universität; erste Phase bis Ende 2030 fertig",
+      "place": "Internationales Zentrales Geschäftsviertel Hongqiao · Hongqiao",
+      "amount": "Fläche rund 384 Mu",
+      "summary": "Das Projekt Medizin-Innovationspark Hongqiao der Fudan-Universität wurde am 28. gestartet. In der ersten Phase werden zunächst drei Bereiche errichtet – Forschungs- und öffentliche Plattformen, Lehrunterstützung und ergänzende Dienstleistungen –, wobei 10 Projekte gleichzeitig anlaufen und eine vorläufige Fertigstellung bis Ende 2030 geplant ist. Der Park umfasst rund 384 Mu und eine geplante Gesamtgeschossfläche von etwa 707.000 Quadratmetern; der Schwerpunkt liegt auf medizinischer Technologieinnovation, Inkubation der Biopharmaindustrie und Verwertung klinischer Ressourcen."
     }
   }
 }

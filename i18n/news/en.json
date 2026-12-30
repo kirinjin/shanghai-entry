@@ -84,7 +84,8 @@
     "中国电建上海电建": "PowerChina Shanghai Electric Power Construction",
     "上海土地市场": "Shanghai Land Market",
     "雪球": "Xueqiu",
-    "中国日报网": "China Daily Online"
+    "中国日报网": "China Daily Online",
+    "中国能建投资公司": "China Energy Engineering Investment Corporation"
   },
   "labels": {
     "place": "Location",
@@ -724,6 +725,34 @@
       "place": "Pudong New Area · Pilot Free Trade Zone",
       "amount": "Registered capital: RMB 100 million",
       "summary": "On December 28, Shanghai Pudong Anju Construction and Development Co., Ltd. was unveiled, 100% owned by Pufa Group with registered capital of RMB 100 million, positioned as Pudong New Area's specialized housing security operation platform. Registered at No. 1229 Dongxiu Road, China (Shanghai) Pilot Free Trade Zone, the company's business scope covers the construction, leasing and management of public rental housing in the city."
+    },
+    "2026-12-30-g7k2m9": {
+      "type": "Production start",
+      "title": "Shanghai's first green power direct-connection project goes online in Chongming",
+      "place": "Chongming District",
+      "amount": "",
+      "summary": "On December 30, the Guanhua Chongming wind green power direct-connection project, built by Shanghai Guanhua Stainless Steel Products Co., Ltd., completed grid connection, becoming Shanghai's first implemented green power direct-connection project. With 16.68 MW of installed wind capacity and a single-user grid-connected direct-connection model, it is expected to generate about 40 million kWh annually and cut CO2 emissions by about 21,200 tonnes per year. After commissioning, about 60% of the wind power can be consumed directly in the company's production processes, while surplus power sold to the grid is expected to bring nearly RMB 10 million in annual revenue."
+    },
+    "2026-12-29-r4t8wx": {
+      "type": "Production start",
+      "title": "China Energy Engineering connects 100 MW Chongming fishery-solar project to grid",
+      "place": "Chongming District · Zhongxing",
+      "amount": "",
+      "summary": "On December 29, China Energy Engineering Investment Corporation's Chongming photovoltaic project began grid-connected power generation, its first new energy project in Shanghai. Located in Zhongxing Town, Chongming District, it has 100 MW of DC-side installed capacity and a new 110 kV step-up substation, built on a fishery-solar complementary model of \"power generation above water, aquaculture below water\" using local crab ponds. Average annual generation is about 108 million kWh, saving about 35,100 tonnes of standard coal and cutting about 84,900 tonnes of CO2 annually."
+    },
+    "2026-12-28-d6n3pq": {
+      "type": "Construction start",
+      "title": "Shanghai International Medical Innovation Center tops out in Xuhui",
+      "place": "Xuhui District · Xietu Road",
+      "amount": "",
+      "summary": "On December 28, the main structure of the National Medical Center — Shanghai International Medical Innovation Center and the Xietu Road bus parking functional upgrade project topped out, built by Shanghai Construction Group Wujian. The two projects have a total gross floor area of about 175,000 square meters, including 89,600 square meters for the innovation center, with 26 above-ground and 3 underground floors and a height of 120 meters. The center is a key part of the comprehensive National Medical Center at Zhongshan Hospital Affiliated to Fudan University, plans 500 research beds, focuses on medicine-engineering convergence, frontier clinical diagnosis and treatment technologies, clinical research on major diseases and smart hospital development, and targets operation by the end of October 2027."
+    },
+    "2026-12-28-7e7f354e": {
+      "type": "Construction start",
+      "title": "Fudan University Hongqiao Medical Innovation Park breaks ground; Phase 1 due by end-2030",
+      "place": "Hongqiao International Central Business District · Hongqiao",
+      "amount": "About 384 mu",
+      "summary": "The Fudan University Hongqiao Medical Innovation Park project broke ground on the 28th. Phase 1 will initially build three sections—research and public platforms, teaching support, and supporting services—with 10 projects launched simultaneously and preliminary completion planned for end-2030. The park covers about 384 mu with a total planned gross floor area of about 707,000 square meters, focusing on medical technology innovation, biopharma incubation, and clinical resource translation."
     }
   }
 }

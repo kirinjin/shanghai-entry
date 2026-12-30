@@ -83,7 +83,8 @@
     "睿思网": "Ruisinet",
     "中国电建上海电建": "PowerChina Shanghai Electric Power Construction",
     "上海土地市场": "Mercado de Terras de Xangai",
-    "雪球": "Xueqiu"
+    "雪球": "Xueqiu",
+    "中国日报网": "China Daily"
   },
   "labels": {
     "place": "Local",
@@ -709,6 +710,20 @@
       "place": "Distrito de Jing'an · Daning",
       "amount": "Área da primeira fase: mais de 4.200 metros quadrados",
       "summary": "Em 16 de dezembro de 2026, a Gaoge Office Space assinou contrato com o Grupo Lifestyle China para desenvolver em conjunto o Shanghai Jiuguang Center · Gaoge Office Space, com a Cushman & Wakefield como consultora de canais. O projeto está localizado no núcleo comercial de Daning, distrito de Jing'an, na Gonghexin Road, nº 2188; a primeira fase tem mais de 4.200 metros quadrados e previsão de lançamento em março de 2027, oferecendo produtos de escritório de pequenas e médias áreas, entregues com acabamento e flexíveis para empresas."
+    },
+    "2026-12-29-6429f74a": {
+      "type": "Instalação",
+      "title": "Nova sede da Tianyike chega ao Parque de Economia de Baixa Altitude de Hongqiao, Changning",
+      "place": "Distrito de Changning · Parque Internacional de Economia de Baixa Altitude de Hongqiao",
+      "amount": "",
+      "summary": "A nova sede da Shanghai Tianyike Aviation Technology Service Co., Ltd. foi instalada no Centro Hongqiao Yunqi, em Changning, segunda fase do Parque Internacional de Economia de Baixa Altitude de Hongqiao. No evento, foram inauguradas quatro plataformas do Centro Conjunto de Inovação de Baixa Altitude — inspeção de equipamentos de nova energia, robótica de inteligência incorporada, comunicações de baixa altitude e formação de talentos —, foram assinados acordos de cooperação com cinco instituições e empresas, incluindo a Universidade Tsinghua e a Shanghai Electric Wind Power, e foi apresentado um plano estratégico focado em manutenção inteligente de energia eólica, inspeção de galerias, logística de baixa altitude e integração indústria-educação."
+    },
+    "2026-12-28-aa54a1fa": {
+      "type": "Descerramento",
+      "title": "Empresa de habitação de Pudong é inaugurada, com 100% de participação do Pufa Group",
+      "place": "Distrito de Pudong · Zona Piloto de Livre Comércio",
+      "amount": "Capital registrado: 100 milhões de yuans",
+      "summary": "Em 28 de dezembro, foi inaugurada a Shanghai Pudong Anju Construction and Development Co., Ltd., com 100% de participação do Pufa Group, capital registrado de 100 milhões de yuans e posicionada como plataforma especializada de gestão de habitação garantida do distrito de Pudong. A empresa está registrada no nº 1229 da Dongxiu Road, Zona Piloto de Livre Comércio da China (Xangai), e seu objeto social abrange a construção, o arrendamento e a gestão de habitação pública para aluguel na cidade."
     }
   }
 }

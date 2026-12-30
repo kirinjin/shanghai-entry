@@ -83,7 +83,8 @@
     "睿思网": "Ruisinet",
     "中国电建上海电建": "PowerChina Shanghai Electric Power Construction",
     "上海土地市场": "Shanghai Land Market",
-    "雪球": "Xueqiu"
+    "雪球": "Xueqiu",
+    "中国日报网": "China Daily Online"
   },
   "labels": {
     "place": "Location",
@@ -709,6 +710,20 @@
       "place": "Jing'an District · Daning",
       "amount": "First-phase area: over 4,200 square meters",
       "summary": "On December 16, 2026, Gaoge Office Space signed an agreement with Lifestyle China Group to jointly develop Shanghai Jiuguang Center · Gaoge Office Space, with Cushman & Wakefield as channel advisor. Located at No. 2188 Gonghexin Road in the core Daning commercial area of Jing'an District, the first phase covers over 4,200 square meters and is expected to launch in March 2027, offering small and medium-sized, fully fitted and flexible office products for businesses."
+    },
+    "2026-12-29-6429f74a": {
+      "type": "Landing",
+      "title": "Tianyike New HQ Opens in Changning Hongqiao Low-Altitude Economy Park",
+      "place": "Changning District · Hongqiao International Low-Altitude Economy Industrial Park",
+      "amount": "",
+      "summary": "Shanghai Tianyike Aviation Technology Service Co., Ltd. has moved its new headquarters into the Hongqiao Yunqi Center in Changning District, Phase II of the Hongqiao International Low-Altitude Economy Industrial Park. At the event, four platforms under the Low-Altitude Joint Innovation Center—new energy equipment testing, embodied intelligent robotics, low-altitude communications and talent development—were unveiled, cooperation agreements were signed with five institutions and companies including Tsinghua University and Shanghai Electric Wind Power, and a strategic blueprint was released focusing on smart wind power O&M, utility tunnel inspection, low-altitude logistics and industry-education integration."
+    },
+    "2026-12-28-aa54a1fa": {
+      "type": "Unveiling",
+      "title": "Pudong Anju Construction and Development Co. unveiled, wholly owned by Pufa Group",
+      "place": "Pudong New Area · Pilot Free Trade Zone",
+      "amount": "Registered capital: RMB 100 million",
+      "summary": "On December 28, Shanghai Pudong Anju Construction and Development Co., Ltd. was unveiled, 100% owned by Pufa Group with registered capital of RMB 100 million, positioned as Pudong New Area's specialized housing security operation platform. Registered at No. 1229 Dongxiu Road, China (Shanghai) Pilot Free Trade Zone, the company's business scope covers the construction, leasing and management of public rental housing in the city."
     }
   }
 }

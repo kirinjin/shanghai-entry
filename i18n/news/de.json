@@ -85,7 +85,8 @@
     "上海土地市场": "Shanghaier Grundstücksmarkt",
     "雪球": "Xueqiu",
     "中国日报网": "China Daily",
-    "中国能建投资公司": "China Energy Engineering Investment Corporation"
+    "中国能建投资公司": "China Energy Engineering Investment Corporation",
+    "青浦区人民政府": "Volksregierung des Bezirks Qingpu"
   },
   "labels": {
     "place": "Ort",
@@ -767,6 +768,20 @@
       "place": "Bezirk Jiading · Jiangqiao",
       "amount": "375 Mio. Yuan",
       "summary": "Das Projekt des Shanghaier Kaiyi Innovationszentrums für Bau-Neuenergietechnik mit Gesamtinvestitionen von 375 Mio. Yuan wurde in Jiangqiao, Jiading, gestartet. Es umfasst eine Grundstücksfläche von 9745 Quadratmetern und eine geplante oberirdische Bruttogeschossfläche von 19490 Quadratmetern; entstehen soll ein Zentrum für F&E, Design, Bau und Betrieb mit einem erwarteten Jahresumsatz von 1,2 Mrd. Yuan und 558 neuen Mitarbeitenden bei voller Produktion."
+    },
+    "2026-12-31-spc7hd": {
+      "type": "Baubeginn",
+      "title": "Shanghai Petrochemical: Ethylenanlage des 20-Mrd.-Yuan-Umbauprojekts geht in die Montagephase",
+      "place": "Bezirk Jinshan · Werksgelände Shanghai Petrochemical",
+      "amount": "Rund 20 Mrd. Yuan",
+      "summary": "Im Projekt zur umfassenden technischen Modernisierung und Qualitätssteigerung von Shanghai Petrochemical wurde die Propylenkolonne Nr. 1 der Ethylenanlage mit 1,2 Mio. Tonnen Jahreskapazität gehoben und eingebaut; damit ist der „erste Hub“ von Großkomponenten abgeschlossen, und der Bau der Ethylenanlage geht offiziell von den Tiefbauarbeiten in die Montagephase über. Die Gesamtinvestition beträgt rund 20 Mrd. Yuan; auf dem bestehenden Werksgelände werden 15 Anlagen neu errichtet, 5 modernisiert und 18 stillgelegt. Nach Fertigstellung steigt die jährliche Ethylenkapazität von 700.000 auf 1,2 Mio. Tonnen und kann der nachgelagerten Industrie rund 3 Mio. Tonnen hochwertige Chemieprodukte und Feinchemikalien-Rohstoffe liefern."
+    },
+    "2026-12-31-q9m4xw": {
+      "type": "Enthüllung",
+      "title": "Von Midea und Shanghai HiSilicon gegründetes Shanghai-SparkLink-Offenlabor in Qingpu eröffnet",
+      "place": "Bezirk Qingpu · Xujing (Globaler Innovationspark von Midea)",
+      "amount": "",
+      "summary": "Das Shanghai-SparkLink-Offenlabor wurde im Globalen Innovationspark von Midea in Shanghai eröffnet. Es wurde von der Midea Group und Shanghai HiSilicon gemeinsam gegründet und ist der zentrale Träger der Internationalen SparkLink-Allianz für den Aufbau des Industrieökosystems. Das Labor konzentriert sich auf die drahtlose Kurzstreckenkommunikationstechnologie SparkLink (NearLink) und vereint gemeinsame Technologieentwicklung, Prüf- und Zertifizierungsdienste sowie Ökosystemförderung und -befähigung. Es arbeitet nach dem Modell „Hauptsitz + Zweigstelle“: Der Hauptsitz befindet sich im Gemeinsamen Innovationszentrum AI+ des Jangtse-Deltas, die Zweigstelle im Midea-Park. Die Größe der Branche für Informations- und Kommunikationstechnologien der neuen Generation in Qingpu überschritt in diesem Jahr erstmals 100 Milliarden Yuan und wächst seit 35 Monaten in Folge zweistellig."
     }
   }
 }

@@ -85,7 +85,8 @@
     "上海土地市场": "Shanghai Land Market",
     "雪球": "Xueqiu",
     "中国日报网": "China Daily Online",
-    "中国能建投资公司": "China Energy Engineering Investment Corporation"
+    "中国能建投资公司": "China Energy Engineering Investment Corporation",
+    "青浦区人民政府": "Qingpu District People's Government"
   },
   "labels": {
     "place": "Location",
@@ -767,6 +768,20 @@
       "place": "Jiading District · Jiangqiao",
       "amount": "RMB 375 million",
       "summary": "The Shanghai Kaiyi Building New Energy Technology Innovation Center project, with total investment of RMB 375 million, has broken ground in Jiangqiao, Jiading. Covering 9,745 square meters with 19,490 square meters of planned above-ground floor area, it will integrate R&D, design, construction and operations, with projected annual revenue of RMB 1.2 billion and 558 new team members at full capacity."
+    },
+    "2026-12-31-spc7hd": {
+      "type": "Construction start",
+      "title": "Shanghai Petrochemical's RMB 20bn revamp: ethylene unit moves to equipment installation",
+      "place": "Jinshan District · Shanghai Petrochemical Plant",
+      "amount": "About RMB 20 billion",
+      "summary": "In Shanghai Petrochemical's comprehensive technical revamp and quality-upgrade project, the No. 1 propylene tower of the 1.2 million t/y ethylene unit has been lifted into place, completing the first major lift; construction of the ethylene unit has officially moved from civil works to equipment installation. Total investment is about RMB 20 billion, with 15 new units, 5 revamped and 18 shut down at the existing site; once completed, annual ethylene capacity will rise from 700,000 to 1.2 million tonnes, supplying downstream users with nearly 3 million tonnes of high-end chemical products and fine-chemical feedstocks."
+    },
+    "2026-12-31-q9m4xw": {
+      "type": "Unveiling",
+      "title": "Midea and Shanghai HiSilicon Launch Shanghai SparkLink Open Lab in Qingpu",
+      "place": "Qingpu District · Xujing (Midea Global Innovation Park)",
+      "amount": "",
+      "summary": "The Shanghai SparkLink Open Lab was inaugurated at Midea's Global Innovation Park in Shanghai. Co-founded by Midea Group and Shanghai HiSilicon, it is the core vehicle of the International SparkLink Alliance for building the industry ecosystem. Centered on SparkLink (NearLink) short-range wireless communication technology, the lab integrates common technology R&D, testing and certification services, and ecosystem cultivation and empowerment, operating under a \"headquarters + branch\" model: the headquarters is at the Yangtze River Delta AI+ Joint Innovation Center and the branch at Midea's park. Qingpu District's next-generation information technology industry scale exceeded RMB 100 billion for the first time this year and has maintained double-digit growth for 35 consecutive months."
     }
   }
 }

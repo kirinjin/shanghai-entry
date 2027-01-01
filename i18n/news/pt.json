@@ -85,7 +85,8 @@
     "上海土地市场": "Mercado de Terras de Xangai",
     "雪球": "Xueqiu",
     "中国日报网": "China Daily",
-    "中国能建投资公司": "China Energy Engineering Investment Corporation"
+    "中国能建投资公司": "China Energy Engineering Investment Corporation",
+    "青浦区人民政府": "Governo Popular do Distrito de Qingpu"
   },
   "labels": {
     "place": "Local",
@@ -767,6 +768,20 @@
       "place": "Distrito de Jiading · Jiangqiao",
       "amount": "375 milhões de yuans",
       "summary": "O projeto do Centro de Inovação Tecnológica em Nova Energia de Kaiyi de Xangai, com investimento total de 375 milhões de yuans, iniciou sua construção em Jiangqiao, Jiading. Ocupa uma área de 9745 metros quadrados e prevê 19490 metros quadrados de área construída acima do solo; reunirá P&D, design, construção e operação, com receita anual estimada de 1,2 bilhão de yuans e 558 novos integrantes de equipe ao atingir plena produção."
+    },
+    "2026-12-31-spc7hd": {
+      "type": "Início das obras",
+      "title": "Shanghai Petrochemical: unidade de etileno do projeto de modernização integral de 20 bilhões de yuans entra na fase de instalação de equipamentos",
+      "place": "Distrito de Jinshan · Planta da Shanghai Petrochemical",
+      "amount": "Aprox. 20 bilhões de yuans",
+      "summary": "No projeto de modernização técnica integral e melhoria de qualidade da Shanghai Petrochemical, a torre de propileno nº 1 da unidade de etileno de 1,2 milhão de toneladas/ano foi içada e posicionada, concluindo o «primeiro içamento» de equipamentos de grande porte; a construção da unidade de etileno passa oficialmente das obras civis para a fase de instalação de equipamentos. O investimento total do projeto é de cerca de 20 bilhões de yuans e prevê a construção de 15 unidades novas, a reforma de 5 e o descomissionamento de 18 na planta existente; após a conclusão, a capacidade anual de etileno subirá de 700 mil para 1,2 milhão de toneladas, podendo fornecer à indústria downstream cerca de 3 milhões de toneladas de produtos químicos de alto valor agregado e matérias-primas para química fina."
+    },
+    "2026-12-31-q9m4xw": {
+      "type": "Descerramento",
+      "title": "Laboratório Aberto Shanghai SparkLink da Midea e Shanghai HiSilicon é inaugurado em Qingpu",
+      "place": "Distrito de Qingpu · Xujing (Parque Global de Inovação da Midea)",
+      "amount": "",
+      "summary": "O Laboratório Aberto Shanghai SparkLink foi inaugurado no Parque Global de Inovação da Midea em Xangai, cofundado pelo Midea Group e pela Shanghai HiSilicon, e é o veículo central da Aliança Internacional SparkLink para construir o ecossistema industrial. O laboratório tem como foco a tecnologia de comunicação sem fio de curto alcance SparkLink (NearLink) e integra P&D de tecnologias comuns, serviços de testes e certificação e desenvolvimento e capacitação do ecossistema, com modelo operacional de «sede + filial»: a sede fica no Centro Conjunto de Inovação AI+ do Delta do Yangtzé e a filial no parque da Midea. A escala da indústria de tecnologias da informação de nova geração de Qingpu ultrapassou 100 bilhões de yuans pela primeira vez este ano e mantém crescimento de dois dígitos por 35 meses consecutivos."
     }
   }
 }

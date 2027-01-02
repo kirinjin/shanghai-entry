@@ -86,7 +86,9 @@
     "雪球": "Xueqiu",
     "中国日报网": "China Daily",
     "中国能建投资公司": "China Energy Engineering Investment Corporation",
-    "青浦区人民政府": "Gobierno Popular del Distrito de Qingpu"
+    "青浦区人民政府": "Gobierno Popular del Distrito de Qingpu",
+    "中石化第十建设": "Sinopec Décima Construcción",
+    "汽车之家": "Autohome"
   },
   "labels": {
     "place": "Ubicación",
@@ -789,6 +791,20 @@
       "place": "Distrito de Songjiang",
       "amount": "",
       "summary": "La línea dedicada de energía espacial en tándem de perovskita y silicio cristalino construida por Shanghai Anputai Space Power System Co., Ltd. en Songjiang ha entrado en producción de prueba, con una capacidad anual diseñada de 20 megavatios y un suministro en pequeños lotes previsto para enero de 2027; según los cálculos de la empresa, tras alcanzar plena capacidad la superficie anual de células solares será de unos 60.000 metros cuadrados, suficiente para satisfacer la demanda de células solares de unos 2.000 satélites comerciales. La línea cuenta con una sala limpia de clase 1.000 y fabrica capa por capa películas funcionales sobre células de silicio cristalino mediante procesos como impresión por inyección de tinta, con equipos y materias primas ya nacionalizados. La empresa se fundó en 2023, ha establecido un laboratorio conjunto con el Instituto de Energía Espacial de Shanghái, completó en julio una ronda de financiación Serie A de casi 100 millones de yuanes y firmó el 24 de diciembre la inversión de la Serie B; dos células de prueba fueron puestas en órbita el 2 de diciembre a bordo del vehículo de pruebas espaciales «Di'er 6»."
+    },
+    "2026-12-30-k7m2qx": {
+      "type": "Inicio de producción",
+      "title": "Finalización mecánica de la fase I de la base de catalizadores de Sinopec en Shanghái",
+      "place": "Distrito de Jinshan · Zona de Industria Química de Shanghái",
+      "amount": "",
+      "summary": "El 30 de diciembre se celebró la ceremonia de finalización mecánica del proyecto de construcción de la base de producción de catalizadores orgánicos básicos (fase I) de Sinopec Catalyst (Shanghái) Co., Ltd., pasando la obra de la fase de construcción a la de corrección de remates y preparación de las pruebas de funcionamiento conjunto. El proyecto, ubicado en la Zona de Industria Química de Shanghái, comprende principalmente instalaciones de producción de catalizadores de acrilonitrilo y de óxido de propileno, así como pasillos de tuberías auxiliares, una subestación de 35 kV y una sala de control central, y se inició oficialmente el 31 de diciembre de 2025. El equipo del proyecto prevé completar de forma concentrada en enero y febrero de 2027 la corrección de remates y las pruebas de funcionamiento conjunto, preparando la puesta en marcha con carga de las instalaciones."
+    },
+    "2026-09-20-3bfdfb96": {
+      "type": "Firma",
+      "title": "Hisense firma con Jiading la creación de su centro global de I+D de tres eléctricos y sede de China",
+      "place": "Distrito de Jiading · Ciudad Internacional del Automóvil de Shanghái",
+      "amount": "",
+      "summary": "El 20 de septiembre de 2026, Jiading (Shanghái) y Hisense Group Holdings firmaron un acuerdo de cooperación estratégica. Hisense instalará en Jiading su Centro de Innovación de Shanghái y sede regional de China Oriental, y establecerá simultáneamente el Centro Global de I+D de Tres Eléctricos y sede de China. La cooperación abarca cuatro ámbitos: actualización de la industria automotriz, impulso a nuevos escenarios de consumo, avance en tecnología de chips e importación bidireccional de industrias; la electrónica automotriz se define como sector central y se prevé profundizar la innovación colaborativa con universidades e institutos de investigación del delta del río Yangtsé."
     }
   }
 }

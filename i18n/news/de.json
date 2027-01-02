@@ -86,7 +86,9 @@
     "雪球": "Xueqiu",
     "中国日报网": "China Daily",
     "中国能建投资公司": "China Energy Engineering Investment Corporation",
-    "青浦区人民政府": "Volksregierung des Bezirks Qingpu"
+    "青浦区人民政府": "Volksregierung des Bezirks Qingpu",
+    "中石化第十建设": "Sinopec Zehnter Bau",
+    "汽车之家": "Autohome"
   },
   "labels": {
     "place": "Ort",
@@ -789,6 +791,20 @@
       "place": "Bezirk Songjiang",
       "amount": "",
       "summary": "Die von Shanghai Anputai Space Power System Co., Ltd. in Songjiang errichtete Spezialproduktionslinie für Perowskit-Dünnschicht-Tandem-Raumstromquellen auf kristallinem Silizium hat den Testbetrieb aufgenommen; die ausgelegte Jahreskapazität beträgt 20 Megawatt, die Lieferung in kleinen Mengen ist für Januar 2027 geplant. Nach Berechnungen des Unternehmens werden bei voller Auslastung jährlich rund 60.000 Quadratmeter Solarzellenfläche gefertigt, womit der Solarzellenbedarf von etwa 2.000 kommerziellen Satelliten gedeckt werden kann. Die Linie verfügt über einen Reinraum der Klasse 1.000 und stellt mittels Verfahren wie Tintenstrahldruck funktionale Dünnschichten Schicht für Schicht auf Siliziumzellen her; Anlagen und Rohstoffe sind bereits vollständig lokalisiert. Das Unternehmen wurde 2023 gegründet, betreibt mit dem Shanghaier Institut für Raumstromquellen ein gemeinsames Labor, schloss im Juli eine Serie-A-Finanzierung von knapp 100 Millionen Yuan ab und unterzeichnete am 24. Dezember die Serie-B-Investitionsvereinbarung; zwei Testzellen wurden am 2. Dezember an Bord des Raumtestgeräts „Di'er 6“ in die Umlaufbahn gebracht."
+    },
+    "2026-12-30-k7m2qx": {
+      "type": "Produktionsstart",
+      "title": "Mechanische Fertigstellung der Phase I des Sinopec-Katalysatorstandorts Shanghai",
+      "place": "Bezirk Jinshan · Chemieindustriegebiet Shanghai",
+      "amount": "",
+      "summary": "Am 30. Dezember fand die Zeremonie zur mechanischen Fertigstellung des Bauprojekts für die Produktionsbasis für basische organische Katalysatoren (Phase I) der Sinopec Catalyst (Shanghai) Co., Ltd. statt; das Projekt wechselte von der Bauphase in die Phase der Mängelbeseitigung und der Vorbereitung des gekoppelten Probelaufs. Das Projekt im Chemieindustriegebiet Shanghai umfasst hauptsächlich Anlagen zur Herstellung von Acrylnitril-Katalysatoren und Propylenoxid-Katalysatoren sowie zugehörige Rohrbrücken, eine 35-kV-Schaltanlage und eine zentrale Leitwarte und wurde am 31. Dezember 2025 offiziell begonnen. Das Projektteam plant, im Januar und Februar 2027 die Mängelbeseitigung und den gekoppelten Probelauf konzentriert abzuschließen, um die Anlagen für die Beschickung und Inbetriebnahme vorzubereiten."
+    },
+    "2026-09-20-3bfdfb96": {
+      "type": "Vertragsunterzeichnung",
+      "title": "Hisense unterzeichnet mit Jiading Gründung des globalen F&E-Zentrums für Drei-Elektrik und China-Zentrale",
+      "place": "Bezirk Jiading · Internationale Automobilstadt Shanghai",
+      "amount": "",
+      "summary": "Am 20. September 2026 unterzeichneten Jiading (Shanghai) und die Hisense Group Holdings eine strategische Kooperationsvereinbarung. Hisense wird in Jiading das Innovationszentrum Shanghai samt Regionalzentrale Ostchina einrichten und zugleich das globale F&E-Zentrum für Drei-Elektrik samt China-Zentrale gründen. Die Kooperation umfasst vier Bereiche: Modernisierung der Automobilindustrie, Stärkung neuer Konsumszenarien, Fortschritte bei der Chip-Technologie und bidirektionale Industrieansiedlung; die Automobilelektronik wurde als Kernsegment festgelegt, zudem ist eine vertiefte Zusammenarbeit mit Hochschulen und Forschungseinrichtungen im Jangtse-Delta geplant."
     }
   }
 }

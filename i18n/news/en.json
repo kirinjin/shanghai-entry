@@ -86,7 +86,9 @@
     "雪球": "Xueqiu",
     "中国日报网": "China Daily Online",
     "中国能建投资公司": "China Energy Engineering Investment Corporation",
-    "青浦区人民政府": "Qingpu District People's Government"
+    "青浦区人民政府": "Qingpu District People's Government",
+    "中石化第十建设": "Sinopec Tenth Construction",
+    "汽车之家": "Autohome"
   },
   "labels": {
     "place": "Location",
@@ -789,6 +791,20 @@
       "place": "Songjiang District",
       "amount": "",
       "summary": "The dedicated perovskite–crystalline silicon tandem space power production line built by Shanghai Anputai Space Power System Co., Ltd. in Songjiang has entered trial production, with a designed annual capacity of 20 MW and small-batch supply expected to begin in January 2027; by the company's estimates, full ramp-up will yield about 60,000 square meters of solar cells per year, enough to meet the solar cell demand of roughly 2,000 commercial satellites. The line features a Class 1,000 cleanroom and deposits functional thin films layer by layer on crystalline silicon cells via processes such as inkjet printing, with equipment and raw materials already localized. Founded in 2023, the company has set up a joint laboratory with the Shanghai Institute of Space Power Sources, closed a nearly RMB 100 million Series A round in July and signed its Series B investment on December 24; two test cells were launched into orbit on December 2 aboard the “Di'er 6” space test vehicle."
+    },
+    "2026-12-30-k7m2qx": {
+      "type": "Production start",
+      "title": "Sinopec Catalyst Shanghai Base Phase I Mechanically Completed in Shanghai Chemical Industry Park",
+      "place": "Jinshan District · Shanghai Chemical Industry Park",
+      "amount": "",
+      "summary": "On December 30, the mechanical completion ceremony was held for the Phase I construction project of the basic organic catalyst production base of Sinopec Catalyst (Shanghai) Co., Ltd., marking the transition from construction to punch-list clearance and preparation for integrated commissioning. Located in the Shanghai Chemical Industry Park, the project mainly comprises acrylonitrile catalyst and propylene oxide catalyst production units, along with supporting pipe racks, a 35 kV switch station and a central control room, and officially broke ground on December 31, 2025. The project team plans to complete punch-list rectification and integrated commissioning in a concentrated period from January to February 2027, preparing the units for feed-in and startup."
+    },
+    "2026-09-20-3bfdfb96": {
+      "type": "Signing",
+      "title": "Hisense signs with Jiading for global three-electric R&D center and China HQ",
+      "place": "Jiading District · Shanghai International Automobile City",
+      "amount": "",
+      "summary": "On September 20, 2026, Jiading, Shanghai and Hisense Group Holdings signed a strategic cooperation agreement. Hisense will set up its Shanghai Innovation Center and East China regional headquarters in Jiading, alongside a global R&D center for three-electric systems and its China headquarters. Cooperation covers four areas: automotive industry upgrading, enabling new consumption scenarios, chip technology breakthroughs and two-way industry introduction; automotive electronics is designated a core segment, with plans to deepen collaborative innovation with universities and research institutes in the Yangtze River Delta."
     }
   }
 }

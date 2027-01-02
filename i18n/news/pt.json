@@ -86,7 +86,9 @@
     "雪球": "Xueqiu",
     "中国日报网": "China Daily",
     "中国能建投资公司": "China Energy Engineering Investment Corporation",
-    "青浦区人民政府": "Governo Popular do Distrito de Qingpu"
+    "青浦区人民政府": "Governo Popular do Distrito de Qingpu",
+    "中石化第十建设": "Sinopec Décima Construção",
+    "汽车之家": "Autohome"
   },
   "labels": {
     "place": "Local",
@@ -789,6 +791,20 @@
       "place": "Distrito de Songjiang",
       "amount": "",
       "summary": "A linha dedicada de energia espacial em tandem de perovskita e silício cristalino construída pela Shanghai Anputai Space Power System Co., Ltd. em Songjiang entrou em produção de teste, com capacidade anual projetada de 20 megawatts e fornecimento em pequenos lotes previsto para janeiro de 2027; segundo cálculos da empresa, após atingir plena capacidade a área anual de células solares será de cerca de 60 mil metros quadrados, suficiente para atender à demanda de células solares de cerca de 2.000 satélites comerciais. A linha conta com sala limpa classe 1.000 e fabrica camada por camada filmes funcionais sobre células de silício cristalino por meio de processos como impressão a jato de tinta, com equipamentos e matérias-primas já nacionalizados. A empresa foi fundada em 2023, estabeleceu laboratório conjunto com o Instituto de Energia Espacial de Xangai, concluiu em julho uma rodada de financiamento Série A de quase 100 milhões de yuans e assinou em 24 de dezembro o investimento da Série B; duas células de teste foram colocadas em órbita em 2 de dezembro a bordo do veículo de testes espaciais “Di'er 6”."
+    },
+    "2026-12-30-k7m2qx": {
+      "type": "Início da produção",
+      "title": "Conclusão mecânica da fase I da base de catalisadores da Sinopec em Xangai",
+      "place": "Distrito de Jinshan · Zona de Indústria Química de Xangai",
+      "amount": "",
+      "summary": "Em 30 de dezembro, foi realizada a cerimônia de conclusão mecânica do projeto de construção da base de produção de catalisadores orgânicos básicos (fase I) da Sinopec Catalyst (Xangai) Co., Ltd., com a obra passando da fase de construção para a de correção de pendências e preparação dos testes de operação conjunta. O projeto, localizado na Zona de Indústria Química de Xangai, compreende principalmente unidades de produção de catalisadores de acrilonitrila e de óxido de propileno, além de galerias de tubulações auxiliares, subestação de 35 kV e sala de controle central, tendo sido oficialmente iniciado em 31 de dezembro de 2025. A equipe do projeto planeja concluir de forma concentrada, em janeiro e fevereiro de 2027, a correção de pendências e os testes de operação conjunta, preparando a partida com carga das unidades."
+    },
+    "2026-09-20-3bfdfb96": {
+      "type": "Assinatura",
+      "title": "Hisense assina com Jiading a criação de centro global de P&D de três elétricos e sede da China",
+      "place": "Distrito de Jiading · Cidade Internacional do Automóvel de Xangai",
+      "amount": "",
+      "summary": "Em 20 de setembro de 2026, Jiading (Xangai) e a Hisense Group Holdings assinaram um acordo de cooperação estratégica. A Hisense instalará em Jiading seu Centro de Inovação de Xangai e sede regional do Leste da China, e estabelecerá simultaneamente o Centro Global de P&D de Três Elétricos e sede da China. A cooperação abrange quatro frentes: modernização da indústria automotiva, impulso a novos cenários de consumo, avanço em tecnologia de chips e importação bidirecional de indústrias; a eletrônica automotiva foi definida como setor central, e está previsto aprofundar a inovação colaborativa com universidades e institutos de pesquisa do delta do rio Yangtzé."
     }
   }
 }
